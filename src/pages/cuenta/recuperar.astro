@@ -1,0 +1,24 @@
+---
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { FormRecuperar } from '@/features/cuenta/FormRecuperar';
+
+export const prerender = false;
+---
+
+<BaseLayout
+  title="Recuperar contraseña"
+  description="Solicita un enlace para restablecer tu contraseña de Plan Híbrido 12 Semanas."
+>
+  <section class="mx-auto max-w-xl py-4">
+    <div class="mb-6 text-center">
+      <h1 class="text-navy text-2xl font-extrabold tracking-tight sm:text-3xl">
+        Recuperar contraseña
+      </h1>
+      <p class="text-muted mt-2 text-sm sm:text-base">
+        Te generaremos un enlace temporal para definir una nueva contraseña.
+      </p>
+    </div>
+
+    <FormRecuperar client:load />
+  </section>
+</BaseLayout>

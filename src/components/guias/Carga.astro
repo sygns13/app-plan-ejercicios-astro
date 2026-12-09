@@ -1,0 +1,22 @@
+---
+import { formatLoadRange, getLoad } from '@/data/plan/cargas';
+import type { ExerciseId } from '@/data/plan/enlaces';
+import type { PhaseNumber } from '@/data/plan/cargas';
+
+interface Props {
+  id: ExerciseId;
+  fase?: PhaseNumber;
+  desde?: PhaseNumber;
+  hasta?: PhaseNumber;
+  compacto?: 'none' | 'suffix' | 'full';
+}
+
+const { id, fase, desde = 1, hasta = 3, compacto = 'none' } = Astro.props;
+
+const text =
+  fase !== undefined
+    ? getLoad(id, fase)
+    : formatLoadRange(id, desde, hasta, { compactUnit: compacto });
+---
+
+<span>{text}</span>

@@ -1,0 +1,32 @@
+---
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { Banner } from '@/components/ui';
+import { NutricionTabs } from '@/features/nutricion/NutricionTabs';
+---
+
+<BaseLayout
+  title="Plan Nutricional Peruano, Suplementación y Descargas"
+  description="Menú semanal peruano (Sierra y Costa, 7 días), protocolo de proteína hidrolizada y creatina, y descargas musculares / deloads."
+>
+  <div class="space-y-5">
+    <Banner variant="warning" title="Guía nutricional inicial para validación profesional:">
+      Este plan está adaptado a productos peruanos de la sierra y la costa y a tu entrenamiento
+      híbrido a 3000 msnm. Compártelo con tu nutricionista o médico deportivo para ajustar gramos
+      exactos según tus análisis clínicos.
+    </Banner>
+
+    <div class="flex flex-wrap items-baseline justify-between gap-2">
+      <h1 class="text-navy text-xl font-extrabold sm:text-2xl">
+        🥗 Plan Nutricional Peruano, Suplementación y Descargas Musculares
+      </h1>
+      <a
+        href="/guia/05-nutricion-recuperacion-validacion"
+        class="text-teal-dark hover:text-navy text-sm font-bold underline underline-offset-2"
+      >
+        Ver guía completa y ficha de validación →
+      </a>
+    </div>
+
+    <NutricionTabs client:load />
+  </div>
+</BaseLayout>

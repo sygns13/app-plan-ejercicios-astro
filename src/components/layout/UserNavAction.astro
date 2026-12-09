@@ -1,0 +1,23 @@
+---
+const currentUser = Astro.locals.user;
+const shortName = currentUser?.name?.trim().split(/\s+/)[0] || 'Mi perfil';
+---
+
+{currentUser ? (
+  <a
+    href="/perfil"
+    data-testid="user-nav-action"
+    class="inline-flex items-center gap-1.5 rounded-full border border-teal bg-teal-dark px-3.5 py-1.5 text-sm font-bold text-white no-underline transition-colors hover:bg-[#115E59]"
+  >
+    <span aria-hidden="true">👤</span>
+    <span class="max-w-[120px] truncate">{shortName}</span>
+  </a>
+) : (
+  <a
+    href="/cuenta/ingresar"
+    data-testid="user-nav-action"
+    class="inline-flex items-center rounded-full border border-white/25 bg-white/10 px-3.5 py-1.5 text-sm font-bold text-white no-underline transition-colors hover:bg-white/20"
+  >
+    Ingresar
+  </a>
+)}

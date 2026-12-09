@@ -1,0 +1,30 @@
+---
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { FormIngresar } from '@/features/cuenta/FormIngresar';
+import { sanitizeReturnUrl } from '@/lib/returnUrl';
+
+export const prerender = false;
+
+const rawVolver = Astro.url.searchParams.get('volver') ?? undefined;
+const safeReturnTo = sanitizeReturnUrl(rawVolver, '/perfil');
+
+if (Astro.locals.user) {
+  return Astro.redirect(safeReturnTo, 302);
+}
+---
+
+<BaseLayout
+  title="Ingresar"
+  description="Inicia sesión en Plan Híbrido 12 Semanas para acceder a tu perfil, checklist semanal y registro de progreso."
+>
+  <section class="mx-auto max-w-xl py-4">
+    <div class="mb-6 text-center">
+      <h1 class="text-navy text-2xl font-extrabold tracking-tight sm:text-3xl">Iniciar sesión</h1>
+      <p class="text-muted mt-2 text-sm sm:text-base">
+        Accede a tu perfil de atleta, progreso semanal y preferencias del estudio 3D.
+      </p>
+    </div>
+
+    <FormIngresar client:load volver={rawVolver} />
+  </section>
+</BaseLayout>

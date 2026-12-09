@@ -1,0 +1,60 @@
+---
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { Banner } from '@/components/ui';
+import { Formulario } from '@/features/progreso/Formulario';
+import { getRegistroById } from '@/lib/db/registro';
+
+export const prerender = false;
+
+const currentUser = Astro.locals.user;
+if (!currentUser) {
+  const target = encodeURIComponent(`${Astro.url.pathname}${Astro.url.search}`);
+  return Astro.redirect(`/cuenta/ingresar?volver=${target}`, 302);
+}
+
+const rawId = Astro.params.id ?? '';
+const parsedId = /^\d+$/.test(rawId) ? Number(rawId) : NaN;
+const record =
+  Number.isInteger(parsedId) && parsedId > 0
+    ? await getRegistroById(currentUser.id, parsedId)
+    : null;
+
+if (!record) {
+  Astro.response.status = 404;
+}
+---
+
+<BaseLayout
+  title={record ? `Editar registro #${record.id}` : 'Registro no encontrado'}
+  description="Edita los datos de un registro de entrenamiento guardado en tu cuenta."
+>
+  <section class="mx-auto max-w-4xl space-y-5">
+    {record ? (
+      <>
+        <div>
+          <h1 class="text-navy text-xl font-extrabold sm:text-2xl">
+            ✏️ Editar registro de entrenamiento
+          </h1>
+          <p class="text-muted mt-1 text-sm">
+            Semana {record.semanaNum} · Fase {record.fase} · {record.tipoSesion}
+          </p>
+        </div>
+
+        <Formulario client:load mode="editar" recordId={record.id} initialValues={record} />
+      </>
+    ) : (
+      <div class="space-y-4">
+        <h1 class="text-navy text-xl font-extrabold sm:text-2xl">Registro no encontrado</h1>
+        <Banner variant="error" title="No disponible:">
+          <span>El registro que intentas abrir no existe o no pertenece a tu cuenta.</span>
+        </Banner>
+        <a
+          href="/progreso"
+          class="text-teal-dark hover:text-navy inline-block text-sm font-bold underline underline-offset-2"
+        >
+          ← Volver a mi registro de progreso
+        </a>
+      </div>
+    )}
+  </section>
+</BaseLayout>

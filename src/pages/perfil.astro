@@ -1,0 +1,36 @@
+---
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { FormPerfil } from '@/features/cuenta/FormPerfil';
+import { getPerfilAtleta } from '@/lib/db/perfil';
+
+export const prerender = false;
+
+const currentUser = Astro.locals.user;
+if (!currentUser) {
+  return Astro.redirect('/cuenta/ingresar?volver=%2Fperfil', 302);
+}
+
+const profile = await getPerfilAtleta(currentUser.id);
+if (!profile) {
+  return Astro.redirect('/cuenta/ingresar?volver=%2Fperfil', 302);
+}
+---
+
+<BaseLayout
+  title="Mi perfil"
+  description="Configura tus datos de atleta, fechas del plan de 12 semanas y preferencias del estudio 3D."
+>
+  <section class="mx-auto max-w-3xl py-2">
+    <div class="mb-6">
+      <h1 class="text-navy text-2xl font-extrabold tracking-tight sm:text-3xl">
+        Perfil del atleta
+      </h1>
+      <p class="text-muted mt-1.5 text-sm sm:text-base">
+        Personaliza tus datos para calcular tu semana actual, ajustar tus insignias del encabezado y
+        guardar tus preferencias del estudio 3D.
+      </p>
+    </div>
+
+    <FormPerfil client:load initialProfile={profile} />
+  </section>
+</BaseLayout>

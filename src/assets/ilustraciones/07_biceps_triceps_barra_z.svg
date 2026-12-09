@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <filter id="glow-orange" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bg-grad)"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="960" height="68" fill="#0F172A"/>
+  <rect x="0" y="64" width="960" height="4" fill="#0D9488"/>
+  <text x="36" y="42" fill="#FFFFFF" font-size="22" font-weight="800" letter-spacing="0.4">07. BÍCEPS Y TRÍCEPS CON BARRA Z</text>
+  <rect x="692" y="18" width="236" height="30" rx="15" fill="#0D9488"/>
+  <text x="810" y="38" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">EQUIPO: BARRA Z + COLCHONETA</text>
+
+  <!-- Panel 1: CURL DE BÍCEPS CON BARRA Z -->
+  <rect x="32" y="88" width="436" height="422" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="52" y="106" width="184" height="28" rx="14" fill="#0D9488"/>
+  <text x="144" y="125" fill="#FFFFFF" font-size="12.5" font-weight="800" text-anchor="middle">CURL CON BARRA Z</text>
+  <text x="248" y="125" fill="#475569" font-size="12.5" font-weight="600">Cuida tus muñecas</text>
+
+  <line x1="68" y1="436" x2="432" y2="436" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Front-3/4 Athlete curling EZ bar -->
+  <!-- Legs -->
+  <path d="M 226 312 L 222 374 L 220 426" stroke="#E5AA7E" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M 274 312 L 278 374 L 280 426" stroke="#E5AA7E" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M 222 306 L 278 306 L 284 356 L 256 356 L 250 332 L 244 356 L 216 356 Z" fill="#334155"/>
+  <ellipse cx="216" cy="430" rx="16" ry="6.5" fill="#0F172A"/>
+  <ellipse cx="284" cy="430" rx="16" ry="6.5" fill="#0F172A"/>
+
+  <!-- Torso -->
+  <path d="M 218 226 L 282 226 L 274 308 L 226 308 Z" fill="#1E3A5F"/>
+  <rect x="244" y="210" width="12" height="16" rx="4" fill="#E5AA7E"/>
+  <circle cx="250" cy="196" r="17" fill="#E5AA7E"/>
+  <path d="M 233 194 C 233 178, 267 178, 267 194 C 258 186, 242 186, 233 194 Z" fill="#1E293B"/>
+
+  <!-- Upper arms pinned gently at sides, forearms curled up -->
+  <path d="M 220 232 L 212 282 L 224 258" stroke="#E5AA7E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M 280 232 L 288 282 L 276 258" stroke="#E5AA7E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M 220 232 L 216 254" stroke="#1E3A5F" stroke-width="17" stroke-linecap="round" fill="none"/>
+  <path d="M 280 232 L 284 254" stroke="#1E3A5F" stroke-width="17" stroke-linecap="round" fill="none"/>
+
+  <!-- Biceps Highlight -->
+  <ellipse cx="214" cy="264" rx="10" ry="14" fill="#EA580C" opacity="0.78" filter="url(#glow-orange)"/>
+  <ellipse cx="286" cy="264" rx="10" ry="14" fill="#EA580C" opacity="0.78" filter="url(#glow-orange)"/>
+
+  <!-- Distinctive Zigzag EZ Curl Bar (Barra Z) -->
+  <path d="M 164 258 L 204 258 L 218 250 L 234 262 L 250 254 L 266 262 L 282 250 L 296 258 L 336 258" stroke="#64748B" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Weight Plates on EZ bar -->
+  <rect x="156" y="236" width="12" height="44" rx="4" fill="#1E293B"/>
+  <rect x="170" y="242" width="9" height="32" rx="3" fill="#334155"/>
+  <rect x="332" y="236" width="12" height="44" rx="4" fill="#1E293B"/>
+  <rect x="321" y="242" width="9" height="32" rx="3" fill="#334155"/>
+  <!-- Hands gripping angled segments -->
+  <circle cx="224" cy="256" r="7" fill="#E5AA7E"/>
+  <circle cx="276" cy="256" r="7" fill="#E5AA7E"/>
+
+  <!-- Curved Curl Arrows -->
+  <path d="M 178 320 A 56 56 0 0 1 182 284" stroke="#0D9488" stroke-width="3.5" fill="none" marker-end="url(#arrow-teal)"/>
+  <path d="M 322 320 A 56 56 0 0 0 318 284" stroke="#0D9488" stroke-width="3.5" fill="none" marker-end="url(#arrow-teal)"/>
+
+  <text x="148" y="314" fill="#0D9488" font-size="11.5" font-weight="800" text-anchor="end">Codos fijos</text>
+  <text x="148" y="329" fill="#0D9488" font-size="11" font-weight="600" text-anchor="end">a los costados</text>
+
+  <rect x="52" y="458" width="396" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="250" y="481" fill="#334155" font-size="12" font-weight="600" text-anchor="middle">Baja controlado en 2-3 s • Sin balancear la espalda</text>
+
+  <!-- Panel 2: PRESS FRANCÉS EN SUELO (BARRA Z) -->
+  <rect x="492" y="88" width="436" height="422" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="512" y="106" width="224" height="28" rx="14" fill="#0D9488"/>
+  <text x="624" y="125" fill="#FFFFFF" font-size="12.5" font-weight="800" text-anchor="middle">PRESS FRANCÉS EN SUELO</text>
+  <text x="748" y="125" fill="#475569" font-size="12.5" font-weight="600">Tríceps con Barra Z</text>
+
+  <!-- Mat -->
+  <line x1="528" y1="436" x2="892" y2="436" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+  <rect x="542" y="424" width="336" height="12" rx="6" fill="#0F766E"/>
+  <rect x="542" y="424" width="336" height="5" rx="3" fill="#14B8A6"/>
+
+  <!-- Athlete lying flat on mat, knees bent -->
+  <circle cx="628" cy="406" r="16" fill="#E5AA7E"/>
+  <path d="M 612 404 C 612 390, 634 386, 642 396 C 630 395, 620 398, 612 404 Z" fill="#1E293B"/>
+  <path d="M 646 398 L 752 402 L 752 424 L 646 424 Z" fill="#1E3A5F"/>
+  <!-- Bent legs -->
+  <path d="M 750 414 L 814 348 L 844 416" stroke="#E5AA7E" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M 750 414 L 796 364" stroke="#334155" stroke-width="25" stroke-linecap="round" fill="none"/>
+  <ellipse cx="856" cy="418" rx="19" ry="7" fill="#0F172A"/>
+  <path d="M 837 422 L 875 422" stroke="#0D9488" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Upper arm fixed angled slightly back (~15 deg behind vertical) -->
+  <path d="M 664 402 L 642 346" stroke="#E5AA7E" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <path d="M 664 402 L 653 376" stroke="#1E3A5F" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <!-- Target Muscle Highlight: Triceps -->
+  <ellipse cx="648" cy="376" rx="9" ry="18" fill="#EA580C" opacity="0.78" filter="url(#glow-orange)" transform="rotate(-22 648 376)"/>
+
+  <!-- Ghosted Extended Top Forearm -->
+  <path d="M 642 346 L 622 292" stroke="#94A3B8" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.45"/>
+  <circle cx="622" cy="292" r="20" fill="#94A3B8" opacity="0.32"/>
+
+  <!-- Lowered Forearm behind head (Skullcrusher bottom position) -->
+  <path d="M 642 346 L 594 378" stroke="#E5AA7E" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <!-- EZ Bar side plate behind forehead -->
+  <circle cx="590" cy="380" r="20" fill="#1E293B" stroke="#475569" stroke-width="3"/>
+  <circle cx="590" cy="380" r="8" fill="#334155" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="590" cy="380" r="3.5" fill="#94A3B8"/>
+
+  <!-- Curved hinge arrow showing ONLY elbow moves -->
+  <path d="M 578 344 A 62 62 0 0 1 602 290" stroke="#0D9488" stroke-width="3.5" fill="none" marker-start="url(#arrow-teal)" marker-end="url(#arrow-teal)"/>
+  <text x="530" y="294" fill="#0D9488" font-size="11.5" font-weight="800">Solo se mueve</text>
+  <text x="530" y="309" fill="#0D9488" font-size="11.5" font-weight="800">el codo</text>
+
+  <!-- Muscle badge -->
+  <rect x="688" y="160" width="214" height="52" rx="10" fill="#FFF7ED" stroke="#FDBA74"/>
+  <circle cx="704" cy="178" r="5" fill="#EA580C"/>
+  <text x="715" y="182" fill="#9A3412" font-size="11.5" font-weight="800">MÚSCULOS CLAVE</text>
+  <text x="700" y="200" fill="#C2410C" font-size="11.5" font-weight="600">Tríceps (cabeza larga y lateral)</text>
+
+  <rect x="512" y="458" width="396" height="36" rx="8" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="710" y="481" fill="#115E59" font-size="12" font-weight="700" text-anchor="middle">Baja detrás de la frente hacia la colchoneta • Extiende firme</text>
+</svg>

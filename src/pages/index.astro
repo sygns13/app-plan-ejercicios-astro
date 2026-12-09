@@ -1,0 +1,195 @@
+---
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { Banner, Card } from '@/components/ui';
+import { EXERCISE_IDS, GUIDE_NAV_ITEMS } from '@/data/plan/enlaces';
+
+const principles = [
+  {
+    number: '1',
+    title: 'Primero articulaciones y tendones, luego ego',
+    body: 'Aunque tus pulmones a 3000 msnm y tu "memoria muscular" responderán rápido, los tendones, ligamentos y articulaciones (rodillas, tobillos, zona lumbar) tardan más en readaptarse tras 3 años de sedentarismo y con ~12 kg adicionales. Las primeras 4 semanas son clave para construir una base indestructible.',
+  },
+  {
+    number: '2',
+    title: 'Arquitectura anti-fricción para tus viajes',
+    body: 'El calendario semanal está diseñado para que nunca pierdas sesiones de fuerza cuando viajas a la costa los miércoles y jueves. La fuerza se concentra en Lunes, Martes y Viernes (en casa), dejando Miércoles para correr (en la sierra o a nivel del mar) y Jueves para descanso activo / movilidad o trote regenerativo.',
+  },
+  {
+    number: '3',
+    title: 'Equilibrio real entre fuerza y running',
+    body: 'Separamos el estímulo pesado de piernas (Lunes) del primer día de carrera (Miércoles, +48h de recuperación) y de la sesión Full Body (Viernes), dejando el Sábado para la tirada más larga o la progresión hacia tu montaña de +400 m D+.',
+  },
+  {
+    number: '4',
+    title: 'Constancia sobre perfección',
+    body: 'Cumplir el 85-90% del plan de forma constante durante 12 semanas transformará tu salud, tu estética y tu capacidad aeróbica mucho más que entrenar al 110% dos semanas y lesionarte.',
+  },
+];
+
+const equipmentList = [
+  'Mancuernas de varios pesos (discos 2, 3, 4 y 5 kg + combinaciones)',
+  'Barra plana',
+  'Barra Z',
+  'Colchoneta',
+  'Rodillo para abdominales (Ab Wheel)',
+  'Indumentaria y calzado deportivo para calle/montaña',
+];
+---
+
+<BaseLayout title="Plan Híbrido 12 Semanas — Inicio">
+  <script is:inline define:vars={{ validIds: EXERCISE_IDS }}>
+    (function redirectLegacyExerciseHash() {
+      const hash = window.location.hash || '';
+      const match = /^#ej-([a-z0-9_]+)$/i.exec(hash);
+      if (match && validIds.includes(match[1])) {
+        window.location.replace('/ejercicios/' + match[1]);
+      }
+    })();
+  </script>
+
+  <div class="space-y-7">
+    <Banner variant="warning" title="Guía inicial para validación profesional:">
+      Este programa es una guía inicial de entrenamiento diseñada para retomar la actividad física
+      de forma progresiva, segura y estructurada en casa y al aire libre. Debe ser revisada y
+      validada por un médico deportólogo, fisioterapeuta o entrenador certificado antes o durante
+      las primeras semanas de ejecución.
+    </Banner>
+
+    <!-- Accesos principales -->
+    <section aria-labelledby="titulo-accesos" class="space-y-4">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h1 id="titulo-accesos" class="text-navy text-xl font-extrabold sm:text-2xl">
+          🏔️ Plan Híbrido 12 Semanas: Fuerza + Running (3000 msnm / Costa)
+        </h1>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <Card accent="navy" className="flex flex-col justify-between gap-3">
+          <div>
+            <h2 class="text-navy text-base font-extrabold">📅 Calendario Interactivo</h2>
+            <p class="text-muted mt-1 text-sm">
+              12 semanas divididas en 3 fases, ciclo quincenal Semana A (Sierra 3000 m) / Semana B
+              (Viaje Costa 0 m), semanas de descarga (Deload 4, 8 y 12) y enlaces a cada ejercicio.
+            </p>
+          </div>
+          <div>
+            <a
+              href="/calendario"
+              class="bg-teal-dark hover:bg-navy inline-flex min-h-9 items-center rounded-full px-4 py-1.5 text-sm font-bold text-white no-underline transition-colors"
+            >
+              Abrir calendario →
+            </a>
+          </div>
+        </Card>
+
+        <Card accent="teal" className="flex flex-col justify-between gap-3">
+          <div>
+            <h2 class="text-navy text-base font-extrabold">🥗 Nutrición y Descargas</h2>
+            <p class="text-muted mt-1 text-sm">
+              Menú peruano semanal de 7 días (Sierra y Costa), protocolo de proteína hidrolizada +
+              creatina y calendario de descargas musculares con fisioterapia y autoliberación.
+            </p>
+          </div>
+          <div>
+            <a
+              href="/nutricion"
+              class="bg-teal-dark hover:bg-navy inline-flex min-h-9 items-center rounded-full px-4 py-1.5 text-sm font-bold text-white no-underline transition-colors"
+            >
+              Ver plan nutricional →
+            </a>
+          </div>
+        </Card>
+
+        <Card accent="coral" className="flex flex-col justify-between gap-3">
+          <div>
+            <h2 class="text-navy text-base font-extrabold">📚 Guías Completas (01–05)</h2>
+            <p class="text-muted mt-1 text-sm">
+              Los 5 documentos completos del programa con tablas de cargas desde fuente única,
+              láminas técnicas ilustradas, progresión de running y ficha de validación profesional.
+            </p>
+          </div>
+          <div>
+            <a
+              href="/guia/01-plan-12-semanas"
+              class="bg-coral-dark hover:bg-navy inline-flex min-h-9 items-center rounded-full px-4 py-1.5 text-sm font-bold text-white no-underline transition-colors"
+            >
+              Leer guía 01 →
+            </a>
+          </div>
+        </Card>
+      </div>
+    </section>
+
+    <!-- Índice rápido de las 5 guías -->
+    <section aria-labelledby="titulo-guias" class="space-y-3">
+      <h2 id="titulo-guias" class="text-navy text-lg font-extrabold sm:text-xl">
+        📂 Documentos del Programa
+      </h2>
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+        {GUIDE_NAV_ITEMS.map((guide) => (
+          <a
+            href={`/guia/${guide.slug}`}
+            class="bg-card border-border hover:border-teal-dark group flex flex-col justify-between rounded-[var(--radius-card)] border-[1.5px] p-4 no-underline shadow-[0_2px_8px_rgba(15,23,42,0.04)] transition-colors"
+          >
+            <span aria-hidden="true" class="text-2xl">
+              {guide.icon}
+            </span>
+            <span class="text-navy group-hover:text-teal-dark mt-2 text-sm font-extrabold">
+              {guide.shortTitle}
+            </span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <!-- 4 Principios Clave (README.md legacy — acuerdo Puerta F0) -->
+    <section aria-labelledby="titulo-principios" class="space-y-4">
+      <h2 id="titulo-principios" class="text-navy text-lg font-extrabold sm:text-xl">
+        🎯 4 Principios Clave para Empezar Bien
+      </h2>
+      <div class="grid gap-4 md:grid-cols-2">
+        {principles.map((item) => (
+          <Card accent="teal">
+            <div class="flex items-start gap-3">
+              <span class="bg-teal-dark flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-extrabold text-white">
+                {item.number}
+              </span>
+              <div>
+                <h3 class="text-navy text-base font-extrabold">{item.title}</h3>
+                <p class="text-muted mt-1 text-sm leading-relaxed">{item.body}</p>
+              </div>
+            </div>
+          </Card>
+        ))}
+      </div>
+    </section>
+
+    <!-- Equipo disponible (README.md legacy — acuerdo Puerta F0) -->
+    <section aria-labelledby="titulo-equipo" class="space-y-3">
+      <h2 id="titulo-equipo" class="text-navy text-lg font-extrabold sm:text-xl">
+        🏋️ Equipo Disponible (Entrenamiento 100% en Casa + Aire Libre)
+      </h2>
+      <Card accent="navy">
+        <p class="text-text text-sm">
+          Todo el programa está diseñado{' '}
+          <strong>sin necesidad de gimnasio, rack ni banco de pesas</strong>, utilizando
+          exclusivamente tu equipamiento:
+        </p>
+        <ul class="mt-3 grid gap-2 text-sm sm:grid-cols-2">
+          {equipmentList.map((item) => (
+            <li class="flex items-center gap-2 font-semibold text-slate-800">
+              <span aria-hidden="true" class="text-teal-dark font-extrabold">
+                ✓
+              </span>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="text-muted mt-3 text-xs">
+          Opcional si dispones en casa: una silla muy firme o un escalón estable para variantes como
+          zancada búlgara o elevación de talones, aunque el plan base no depende de ello.
+        </p>
+      </Card>
+    </section>
+  </div>
+</BaseLayout>

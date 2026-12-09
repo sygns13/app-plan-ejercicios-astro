@@ -1,0 +1,435 @@
+{
+  "id": "mujer",
+  "heightMeters": 1.62,
+  "hipHeight": 0.85808,
+  "bones": {
+    "hips": {
+      "name": "hips",
+      "parent": null,
+      "localOffset": [0, 0.85808, 0],
+      "restRotation": [0.78797, 0, 0, 0.615714],
+      "restWorldRotation": [0.121803, 0, 0, 0.992554],
+      "radius": 0.103605
+    },
+    "spine": {
+      "name": "spine",
+      "parent": "hips",
+      "localOffset": [0, 0.112073, 0.027927],
+      "restRotation": [-0.063932, 0.00005, -0.000003, 0.997954],
+      "restWorldRotation": [0.058098, 0.00005, 0.000003, 0.998311],
+      "radius": 0.094186
+    },
+    "chest": {
+      "name": "chest",
+      "parent": "spine",
+      "localOffset": [0, 0.100027, 0.011682],
+      "restRotation": [-0.055729, -0.00005, -0.000003, 0.998446],
+      "restWorldRotation": [0.002373, 0, 0, 0.999997],
+      "radius": 0.103605
+    },
+    "upperChest": {
+      "name": "upperChest",
+      "parent": "chest",
+      "localOffset": [0, 0.115359, 0.000548],
+      "restRotation": [-0.100997, 0, 0, 0.994887],
+      "restWorldRotation": [-0.098636, 0, 0, 0.995124],
+      "radius": 0.103605
+    },
+    "neck": {
+      "name": "neck",
+      "parent": "upperChest",
+      "localOffset": [0, 0.177327, -0.035502],
+      "restRotation": [0.308837, 0, 0, 0.951115],
+      "restWorldRotation": [0.213517, 0, 0, 0.976939],
+      "radius": 0.051802
+    },
+    "head": {
+      "name": "head",
+      "parent": "neck",
+      "localOffset": [0, 0.059049, 0.027105],
+      "restRotation": [-0.204675, 0, 0, 0.97883],
+      "restWorldRotation": [0.009042, 0, 0, 0.999959],
+      "radius": 0.089477
+    },
+    "leftShoulder": {
+      "name": "leftShoulder",
+      "parent": "upperChest",
+      "localOffset": [0.026741, 0.127679, 0.016154],
+      "restRotation": [-0.547132, -0.320427, -0.391278, 0.666989],
+      "restWorldRotation": [-0.610253, -0.357459, -0.357764, 0.609769],
+      "radius": 0.042384
+    },
+    "leftUpperArm": {
+      "name": "leftUpperArm",
+      "parent": "leftShoulder",
+      "localOffset": [0.111617, -0.011317, -0.06416],
+      "restRotation": [0.178738, 0.68422, -0.17821, 0.684205],
+      "restWorldRotation": [-0.000057, -0.000057, -0.707107, 0.707107],
+      "radius": 0.043326
+    },
+    "leftLowerArm": {
+      "name": "leftLowerArm",
+      "parent": "leftUpperArm",
+      "localOffset": [0.219348, 0, 0],
+      "restRotation": [0, 0.000082, 0, 1],
+      "restWorldRotation": [0.000001, 0.000001, -0.707107, 0.707107],
+      "radius": 0.033907
+    },
+    "leftHand": {
+      "name": "leftHand",
+      "parent": "leftLowerArm",
+      "localOffset": [0.227527, 0, 0],
+      "restRotation": [-0.007936, -0.000002, 0, 0.999969],
+      "restWorldRotation": [-0.005612, 0.005611, -0.707085, 0.707084],
+      "radius": 0.018837
+    },
+    "leftThumbMetacarpal": {
+      "name": "leftThumbMetacarpal",
+      "parent": "leftHand",
+      "localOffset": [-0.00219, -0.009126, 0.02738],
+      "restRotation": [0.263997, 0.945014, 0.188274, 0.042508],
+      "restWorldRotation": [0.855691, 0.482831, 0.096284, 0.159361],
+      "radius": 0.007723
+    },
+    "leftThumbProximal": {
+      "name": "leftThumbProximal",
+      "parent": "leftThumbMetacarpal",
+      "localOffset": [0.02601, -0.015789, 0.011956],
+      "restRotation": [0.001913, 0.000193, -0.000449, 0.999998],
+      "restWorldRotation": [0.855759, 0.483429, 0.095454, 0.157674],
+      "radius": 0.006781
+    },
+    "leftThumbDistal": {
+      "name": "leftThumbDistal",
+      "parent": "leftThumbProximal",
+      "localOffset": [0.02592, -0.015697, 0.011773],
+      "restRotation": [-0.001282, 0.000058, 0.000254, 0.999999],
+      "restWorldRotation": [0.855674, 0.483098, 0.096163, 0.158719],
+      "distalLengthMeters": 0.028541,
+      "radius": 0.00584
+    },
+    "leftIndexProximal": {
+      "name": "leftIndexProximal",
+      "parent": "leftHand",
+      "localOffset": [0.081044, -0.003833, 0.031761],
+      "restRotation": [-0.00331, 0.707102, -0.003308, 0.707096],
+      "restWorldRotation": [0.493654, 0.50627, -0.506266, 0.493651],
+      "radius": 0.006781
+    },
+    "leftIndexIntermediate": {
+      "name": "leftIndexIntermediate",
+      "parent": "leftIndexProximal",
+      "localOffset": [0.028931, 0, -0.000731],
+      "restRotation": [0, 0, -0.00214, 0.999998],
+      "restWorldRotation": [0.49257, 0.507325, -0.507321, 0.492566],
+      "radius": 0.00584
+    },
+    "leftIndexDistal": {
+      "name": "leftIndexDistal",
+      "parent": "leftIndexIntermediate",
+      "localOffset": [0.024732, 0, -0.00073],
+      "restRotation": [0, 0, -0.000134, 1],
+      "restWorldRotation": [0.492502, 0.507391, -0.507387, 0.492498],
+      "distalLengthMeters": 0.021458,
+      "radius": 0.004898
+    },
+    "leftMiddleProximal": {
+      "name": "leftMiddleProximal",
+      "parent": "leftHand",
+      "localOffset": [0.078944, -0.001734, 0.008488],
+      "restRotation": [-0.00798, 0.707064, -0.007979, 0.707059],
+      "restWorldRotation": [0.490299, 0.509519, -0.509516, 0.490296],
+      "radius": 0.007158
+    },
+    "leftMiddleIntermediate": {
+      "name": "leftMiddleIntermediate",
+      "parent": "leftMiddleProximal",
+      "localOffset": [0.033221, 0, -0.001278],
+      "restRotation": [0.000001, 0.000001, 0.003868, 0.999993],
+      "restWorldRotation": [0.492267, 0.507619, -0.507616, 0.492263],
+      "radius": 0.006216
+    },
+    "leftMiddleDistal": {
+      "name": "leftMiddleDistal",
+      "parent": "leftMiddleIntermediate",
+      "localOffset": [0.026741, 0, -0.000821],
+      "restRotation": [0, 0, -0.003219, 0.999995],
+      "restWorldRotation": [0.49063, 0.509201, -0.509198, 0.490626],
+      "distalLengthMeters": 0.027033,
+      "radius": 0.005274
+    },
+    "leftRingProximal": {
+      "name": "leftRingProximal",
+      "parent": "leftHand",
+      "localOffset": [0.073195, -0.002007, -0.013781],
+      "restRotation": [0.00258, 0.707105, 0.002581, 0.707099],
+      "restWorldRotation": [0.497854, 0.50214, -0.502137, 0.497851],
+      "radius": 0.006781
+    },
+    "leftRingIntermediate": {
+      "name": "leftRingIntermediate",
+      "parent": "leftRingProximal",
+      "localOffset": [0.031942, 0, -0.000273],
+      "restRotation": [-0.000001, 0, 0.002475, 0.999997],
+      "restWorldRotation": [0.499095, 0.500907, -0.500903, 0.499092],
+      "radius": 0.00584
+    },
+    "leftRingDistal": {
+      "name": "leftRingDistal",
+      "parent": "leftRingIntermediate",
+      "localOffset": [0.02519, 0, -0.000092],
+      "restRotation": [0, 0, -0.003488, 0.999994],
+      "restWorldRotation": [0.497345, 0.502645, -0.502641, 0.497341],
+      "distalLengthMeters": 0.025829,
+      "radius": 0.004898
+    },
+    "leftLittleProximal": {
+      "name": "leftLittleProximal",
+      "parent": "leftHand",
+      "localOffset": [0.063338, -0.003468, -0.032034],
+      "restRotation": [-0.010448, 0.707033, -0.010447, 0.707026],
+      "restWorldRotation": [0.488518, 0.511228, -0.511224, 0.488514],
+      "radius": 0.00584
+    },
+    "leftLittleIntermediate": {
+      "name": "leftLittleIntermediate",
+      "parent": "leftLittleProximal",
+      "localOffset": [0.02811, 0, -0.001277],
+      "restRotation": [0, 0, -0.001705, 0.999999],
+      "restWorldRotation": [0.487646, 0.51206, -0.512056, 0.487642],
+      "radius": 0.00518
+    },
+    "leftLittleDistal": {
+      "name": "leftLittleDistal",
+      "parent": "leftLittleIntermediate",
+      "localOffset": [0.024276, 0.000001, -0.001187],
+      "restRotation": [0, 0, 0.002899, 0.999996],
+      "restWorldRotation": [0.489128, 0.510644, -0.51064, 0.489124],
+      "distalLengthMeters": 0.019093,
+      "radius": 0.004521
+    },
+    "rightShoulder": {
+      "name": "rightShoulder",
+      "parent": "upperChest",
+      "localOffset": [-0.026741, 0.127679, 0.016154],
+      "restRotation": [-0.547132, 0.320427, 0.391278, 0.666989],
+      "restWorldRotation": [-0.610253, 0.357459, 0.357764, 0.609769],
+      "radius": 0.042384
+    },
+    "rightUpperArm": {
+      "name": "rightUpperArm",
+      "parent": "rightShoulder",
+      "localOffset": [-0.111617, -0.011317, -0.06416],
+      "restRotation": [0.178738, -0.68422, 0.17821, 0.684205],
+      "restWorldRotation": [-0.000057, 0.000057, 0.707107, 0.707107],
+      "radius": 0.043326
+    },
+    "rightLowerArm": {
+      "name": "rightLowerArm",
+      "parent": "rightUpperArm",
+      "localOffset": [-0.219348, 0, 0],
+      "restRotation": [0, -0.000082, 0, 1],
+      "restWorldRotation": [0.000001, -0.000001, 0.707107, 0.707107],
+      "radius": 0.033907
+    },
+    "rightHand": {
+      "name": "rightHand",
+      "parent": "rightLowerArm",
+      "localOffset": [-0.227527, 0, 0],
+      "restRotation": [-0.007936, 0.000002, 0, 0.999969],
+      "restWorldRotation": [-0.005612, -0.005611, 0.707085, 0.707084],
+      "radius": 0.018837
+    },
+    "rightThumbMetacarpal": {
+      "name": "rightThumbMetacarpal",
+      "parent": "rightHand",
+      "localOffset": [0.00219, -0.009126, 0.02738],
+      "restRotation": [-0.263997, 0.945014, 0.188274, -0.042508],
+      "restWorldRotation": [0.855691, -0.482831, -0.096284, 0.159361],
+      "radius": 0.007723
+    },
+    "rightThumbProximal": {
+      "name": "rightThumbProximal",
+      "parent": "rightThumbMetacarpal",
+      "localOffset": [-0.02601, -0.015789, 0.011956],
+      "restRotation": [0.001913, -0.000193, 0.000449, 0.999998],
+      "restWorldRotation": [0.855759, -0.483429, -0.095454, 0.157674],
+      "radius": 0.006781
+    },
+    "rightThumbDistal": {
+      "name": "rightThumbDistal",
+      "parent": "rightThumbProximal",
+      "localOffset": [-0.02592, -0.015697, 0.011773],
+      "restRotation": [-0.001282, -0.000058, -0.000254, 0.999999],
+      "restWorldRotation": [0.855674, -0.483098, -0.096163, 0.158719],
+      "distalLengthMeters": 0.028541,
+      "radius": 0.00584
+    },
+    "rightIndexProximal": {
+      "name": "rightIndexProximal",
+      "parent": "rightHand",
+      "localOffset": [-0.081044, -0.003833, 0.031761],
+      "restRotation": [-0.00331, -0.707102, 0.003308, 0.707096],
+      "restWorldRotation": [-0.493654, 0.50627, -0.506266, -0.493651],
+      "radius": 0.006781
+    },
+    "rightIndexIntermediate": {
+      "name": "rightIndexIntermediate",
+      "parent": "rightIndexProximal",
+      "localOffset": [-0.028931, 0, -0.000731],
+      "restRotation": [0, 0, 0.00214, 0.999998],
+      "restWorldRotation": [-0.49257, 0.507325, -0.507321, -0.492566],
+      "radius": 0.00584
+    },
+    "rightIndexDistal": {
+      "name": "rightIndexDistal",
+      "parent": "rightIndexIntermediate",
+      "localOffset": [-0.024732, 0, -0.00073],
+      "restRotation": [0, 0, 0.000134, 1],
+      "restWorldRotation": [-0.492502, 0.507391, -0.507387, -0.492498],
+      "distalLengthMeters": 0.021458,
+      "radius": 0.004898
+    },
+    "rightMiddleProximal": {
+      "name": "rightMiddleProximal",
+      "parent": "rightHand",
+      "localOffset": [-0.078944, -0.001734, 0.008488],
+      "restRotation": [-0.00798, -0.707064, 0.007979, 0.707059],
+      "restWorldRotation": [-0.490299, 0.509519, -0.509516, -0.490296],
+      "radius": 0.007158
+    },
+    "rightMiddleIntermediate": {
+      "name": "rightMiddleIntermediate",
+      "parent": "rightMiddleProximal",
+      "localOffset": [-0.033221, 0, -0.001278],
+      "restRotation": [0.000001, -0.000001, -0.003868, 0.999993],
+      "restWorldRotation": [-0.492267, 0.507619, -0.507616, -0.492263],
+      "radius": 0.006216
+    },
+    "rightMiddleDistal": {
+      "name": "rightMiddleDistal",
+      "parent": "rightMiddleIntermediate",
+      "localOffset": [-0.026741, 0, -0.000821],
+      "restRotation": [0, 0, 0.003219, 0.999995],
+      "restWorldRotation": [-0.49063, 0.509201, -0.509198, -0.490626],
+      "distalLengthMeters": 0.027033,
+      "radius": 0.005274
+    },
+    "rightRingProximal": {
+      "name": "rightRingProximal",
+      "parent": "rightHand",
+      "localOffset": [-0.073195, -0.002007, -0.013781],
+      "restRotation": [0.00258, -0.707105, -0.002581, 0.707099],
+      "restWorldRotation": [-0.497854, 0.50214, -0.502137, -0.497851],
+      "radius": 0.006781
+    },
+    "rightRingIntermediate": {
+      "name": "rightRingIntermediate",
+      "parent": "rightRingProximal",
+      "localOffset": [-0.031942, 0, -0.000273],
+      "restRotation": [-0.000001, 0, -0.002475, 0.999997],
+      "restWorldRotation": [-0.499095, 0.500907, -0.500903, -0.499092],
+      "radius": 0.00584
+    },
+    "rightRingDistal": {
+      "name": "rightRingDistal",
+      "parent": "rightRingIntermediate",
+      "localOffset": [-0.02519, 0, -0.000092],
+      "restRotation": [0, 0, 0.003488, 0.999994],
+      "restWorldRotation": [-0.497345, 0.502645, -0.502641, -0.497341],
+      "distalLengthMeters": 0.025829,
+      "radius": 0.004898
+    },
+    "rightLittleProximal": {
+      "name": "rightLittleProximal",
+      "parent": "rightHand",
+      "localOffset": [-0.063338, -0.003468, -0.032034],
+      "restRotation": [-0.010448, -0.707033, 0.010447, 0.707026],
+      "restWorldRotation": [-0.488518, 0.511228, -0.511224, -0.488514],
+      "radius": 0.00584
+    },
+    "rightLittleIntermediate": {
+      "name": "rightLittleIntermediate",
+      "parent": "rightLittleProximal",
+      "localOffset": [-0.02811, 0, -0.001277],
+      "restRotation": [0, 0, 0.001705, 0.999999],
+      "restWorldRotation": [-0.487646, 0.51206, -0.512056, -0.487642],
+      "radius": 0.00518
+    },
+    "rightLittleDistal": {
+      "name": "rightLittleDistal",
+      "parent": "rightLittleIntermediate",
+      "localOffset": [-0.024276, 0.000001, -0.001187],
+      "restRotation": [0, 0, -0.002899, 0.999996],
+      "restWorldRotation": [-0.489128, 0.510644, -0.51064, -0.489124],
+      "distalLengthMeters": 0.019093,
+      "radius": 0.004521
+    },
+    "leftUpperLeg": {
+      "name": "leftUpperLeg",
+      "parent": "hips",
+      "localOffset": [0.101669, 0.011225, -0.005567],
+      "restRotation": [0.992554, 0, 0, 0.121803],
+      "restWorldRotation": [1, 0, 0, 0],
+      "radius": 0.077233
+    },
+    "leftLowerLeg": {
+      "name": "leftLowerLeg",
+      "parent": "leftUpperLeg",
+      "localOffset": [0, -0.374062, 0],
+      "restRotation": [0, 0, 0, 1],
+      "restWorldRotation": [1, 0, 0, 0],
+      "radius": 0.052744
+    },
+    "leftFoot": {
+      "name": "leftFoot",
+      "parent": "leftLowerLeg",
+      "localOffset": [0, -0.423046, 0],
+      "restRotation": [-0.559133, 0, 0, 0.829078],
+      "restWorldRotation": [0.829078, 0, 0, 0.559133],
+      "radius": 0.033907
+    },
+    "leftToes": {
+      "name": "leftToes",
+      "parent": "leftFoot",
+      "localOffset": [0, -0.051017, 0.126219],
+      "restRotation": [-0.000033, 0.981613, -0.19088, 0.000169],
+      "restWorldRotation": [0.000122, 0.707107, 0.707107, 0.000122],
+      "distalLengthMeters": 0.062152,
+      "radius": 0.02118
+    },
+    "rightUpperLeg": {
+      "name": "rightUpperLeg",
+      "parent": "hips",
+      "localOffset": [-0.101669, 0.011225, -0.005567],
+      "restRotation": [0.992554, 0, 0, 0.121803],
+      "restWorldRotation": [1, 0, 0, 0],
+      "radius": 0.077233
+    },
+    "rightLowerLeg": {
+      "name": "rightLowerLeg",
+      "parent": "rightUpperLeg",
+      "localOffset": [0, -0.374062, 0],
+      "restRotation": [0, 0, 0, 1],
+      "restWorldRotation": [1, 0, 0, 0],
+      "radius": 0.052744
+    },
+    "rightFoot": {
+      "name": "rightFoot",
+      "parent": "rightLowerLeg",
+      "localOffset": [0, -0.423046, 0],
+      "restRotation": [-0.559133, 0, 0, 0.829078],
+      "restWorldRotation": [0.829078, 0, 0, 0.559133],
+      "radius": 0.033907
+    },
+    "rightToes": {
+      "name": "rightToes",
+      "parent": "rightFoot",
+      "localOffset": [0, -0.051017, 0.126219],
+      "restRotation": [-0.000033, 0.981613, -0.19088, 0.000169],
+      "restWorldRotation": [0.000122, 0.707107, 0.707107, 0.000122],
+      "distalLengthMeters": 0.062152,
+      "radius": 0.02118
+    }
+  }
+}

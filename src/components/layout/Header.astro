@@ -1,0 +1,97 @@
+---
+import UserBadge from './UserBadge.astro';
+import UserNavAction from './UserNavAction.astro';
+
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+
+const navLinks = [
+  { href: '/', label: 'Inicio', match: (p: string) => p === '/' },
+  { href: '/guia/01-plan-12-semanas', label: 'Guías', match: (p: string) => p.startsWith('/guia') },
+  { href: '/calendario', label: 'Calendario', match: (p: string) => p.startsWith('/calendario') },
+  {
+    href: '/ejercicios',
+    label: 'Ejercicios 3D',
+    match: (p: string) => p.startsWith('/ejercicios'),
+  },
+  { href: '/comparar', label: 'Comparar', match: (p: string) => p.startsWith('/comparar') },
+  { href: '/nutricion', label: 'Nutrición', match: (p: string) => p.startsWith('/nutricion') },
+  { href: '/progreso', label: 'Progreso', match: (p: string) => p.startsWith('/progreso') },
+];
+---
+
+<header class="border-teal border-b-4 bg-gradient-to-br from-[#0F172A] to-[#1E3A5F] px-3.5 pt-[calc(18px+env(safe-area-inset-top))] pb-5 text-white md:px-6 md:pt-7 md:pb-6">
+  <div class="mx-auto max-w-[1200px]">
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <a href="/" class="inline-flex items-center gap-2.5 text-white no-underline hover:opacity-95">
+        <img src="/icons/favicon.svg" alt="" width="34" height="34" class="h-8 w-8 rounded-lg" />
+        <span class="text-lg font-extrabold tracking-tight sm:text-2xl">
+          Plan Híbrido 12 Semanas
+        </span>
+      </a>
+
+      <div class="flex items-center gap-1.5">
+        <nav
+          aria-label="Navegación principal"
+          class="hidden flex-wrap items-center gap-1.5 md:flex"
+        >
+          {navLinks.map((item) => {
+            const isActive = item.match(currentPath);
+            return (
+              <a
+                href={item.href}
+                aria-current={isActive ? 'page' : undefined}
+                class:list={[
+                  'rounded-full px-3 py-1.5 text-sm font-semibold transition-colors',
+                  isActive
+                    ? 'bg-teal-dark text-white shadow-sm'
+                    : 'text-slate-200 hover:bg-white/10 hover:text-white',
+                ]}
+              >
+                {item.label}
+              </a>
+            );
+          })}
+        </nav>
+
+        <div class="ml-1">
+          <UserNavAction server:defer>
+            <a
+              slot="fallback"
+              href="/cuenta/ingresar"
+              class="inline-flex items-center rounded-full border border-white/25 bg-white/10 px-3.5 py-1.5 text-sm font-bold text-white no-underline transition-colors hover:bg-white/20"
+            >
+              Ingresar
+            </a>
+          </UserNavAction>
+        </div>
+      </div>
+    </div>
+
+    <p class="mt-2.5 max-w-[780px] text-sm text-slate-300 sm:text-base">
+      Fuerza en casa + Running (3000 msnm, montaña +400 m D+ y viajes quincenales a la costa
+      Mié-Jue). Cada ejercicio incluye <strong class="text-white">simulación 3D interactiva</strong>{' '}
+      con cámara orbital 360°, cámara lenta y herramientas técnicas.
+    </p>
+
+    <div class="mt-3.5 flex flex-wrap gap-2" aria-label="Resumen del programa">
+      <UserBadge server:defer>
+        <span
+          slot="fallback"
+          class="bg-teal-dark border-teal inline-flex items-center rounded-full border px-3 py-1 text-xs font-semibold text-white sm:text-[0.82rem]"
+        >
+          Atleta híbrido • Plan 12 semanas
+        </span>
+      </UserBadge>
+      <span class="bg-coral-dark border-coral inline-flex items-center rounded-full border px-3 py-1 text-xs font-semibold text-white sm:text-[0.82rem]">
+        🎬 38 Simulaciones 3D Interactivas
+      </span>
+      <span class="inline-flex items-center rounded-full border border-white/20 bg-white/12 px-3 py-1 text-xs font-semibold text-slate-100 sm:text-[0.82rem]">
+        🏋️ Mancuernas • Barra Plana • Barra Z • Colchoneta • Rodillo
+      </span>
+    </div>
+  </div>
+</header>

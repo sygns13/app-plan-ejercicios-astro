@@ -1,0 +1,52 @@
+---
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { Lista } from '@/features/progreso/Lista';
+import { listRegistros } from '@/lib/db/registro';
+
+export const prerender = false;
+
+const currentUser = Astro.locals.user;
+if (!currentUser) {
+  return Astro.redirect('/cuenta/ingresar?volver=%2Fprogreso', 302);
+}
+
+const records = await listRegistros(currentUser.id);
+const guardadoParam = Astro.url.searchParams.get('guardado');
+const importadasParam = Astro.url.searchParams.get('importadas');
+
+let flashMessage: string | null = null;
+if (guardadoParam === 'creado') {
+  flashMessage = 'Registro guardado correctamente en tu historial.';
+} else if (guardadoParam === 'actualizado') {
+  flashMessage = 'Registro actualizado correctamente.';
+} else if (importadasParam && /^\d+$/.test(importadasParam)) {
+  flashMessage = `Se importaron ${importadasParam} registros desde CSV en una sola transacción.`;
+}
+---
+
+<BaseLayout
+  title="Registro de progreso"
+  description="Historial personal de sesiones de fuerza, running, cargas, RPE, peso corporal y dolor articular con exportación e importación CSV."
+>
+  <section class="space-y-5">
+    <div class="flex flex-wrap items-baseline justify-between gap-2">
+      <div>
+        <h1 class="text-navy text-xl font-extrabold sm:text-2xl">
+          📈 Registro de progreso (12 Semanas)
+        </h1>
+        <p class="text-muted mt-1 text-sm">
+          Registra tus sesiones, controla tu RPE, cargas, peso corporal y dolor articular, o
+          exporta/importa tu historial en formato CSV compatible con la plantilla del plan.
+        </p>
+      </div>
+      <a
+        href="/calendario"
+        class="text-teal-dark hover:text-navy text-sm font-bold underline underline-offset-2"
+      >
+        Ir al calendario semanal →
+      </a>
+    </div>
+
+    <Lista client:load initialRecords={records} flashMessage={flashMessage} />
+  </section>
+</BaseLayout>

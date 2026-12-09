@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <filter id="glow-orange" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bg-grad)"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="960" height="68" fill="#0F172A"/>
+  <rect x="0" y="64" width="960" height="4" fill="#0D9488"/>
+  <text x="36" y="42" fill="#FFFFFF" font-size="21.5" font-weight="800" letter-spacing="0.4">05. PRESS MILITAR Y ELEVACIONES LATERALES</text>
+  <rect x="698" y="18" width="230" height="30" rx="15" fill="#0D9488"/>
+  <text x="813" y="38" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">EQUIPO: MANCUERNAS / BARRA</text>
+
+  <!-- Panel 1: PRESS MILITAR DE PIE -->
+  <rect x="32" y="88" width="436" height="422" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="52" y="106" width="184" height="28" rx="14" fill="#0D9488"/>
+  <text x="144" y="125" fill="#FFFFFF" font-size="12.5" font-weight="800" text-anchor="middle">PRESS MILITAR DE PIE</text>
+  <text x="248" y="125" fill="#475569" font-size="12.5" font-weight="600">Hombros y core</text>
+
+  <line x1="68" y1="436" x2="432" y2="436" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Front view athlete pressing overhead -->
+  <!-- Legs -->
+  <path d="M 228 312 L 224 374 L 222 426" stroke="#E5AA7E" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M 272 312 L 276 374 L 278 426" stroke="#E5AA7E" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M 224 306 L 276 306 L 282 356 L 256 356 L 250 332 L 244 356 L 218 356 Z" fill="#334155"/>
+  <ellipse cx="218" cy="430" rx="16" ry="6.5" fill="#0F172A"/>
+  <ellipse cx="282" cy="430" rx="16" ry="6.5" fill="#0F172A"/>
+
+  <!-- Torso -->
+  <path d="M 218 228 L 282 228 L 274 308 L 226 308 Z" fill="#1E3A5F"/>
+  <rect x="244" y="212" width="12" height="16" rx="4" fill="#E5AA7E"/>
+  <circle cx="250" cy="198" r="17" fill="#E5AA7E"/>
+  <path d="M 233 196 C 233 180, 267 180, 267 196 C 258 188, 242 188, 233 196 Z" fill="#1E293B"/>
+
+  <!-- Ghosted Start Position (at shoulders) -->
+  <path d="M 218 234 L 194 246 L 192 212" stroke="#94A3B8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.4"/>
+  <path d="M 282 234 L 306 246 L 308 212" stroke="#94A3B8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.4"/>
+
+  <!-- Pressed Top Arms -->
+  <path d="M 222 232 L 212 194 L 214 156" stroke="#E5AA7E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M 278 232 L 288 194 L 286 156" stroke="#E5AA7E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M 222 232 L 217 212" stroke="#1E3A5F" stroke-width="17" stroke-linecap="round" fill="none"/>
+  <path d="M 278 232 L 283 212" stroke="#1E3A5F" stroke-width="17" stroke-linecap="round" fill="none"/>
+
+  <!-- Target Muscle Highlight: Deltoids -->
+  <circle cx="220" cy="232" r="13" fill="#EA580C" opacity="0.72" filter="url(#glow-orange)"/>
+  <circle cx="280" cy="232" r="13" fill="#EA580C" opacity="0.72" filter="url(#glow-orange)"/>
+
+  <!-- Dumbbells overhead -->
+  <g transform="translate(212, 152)">
+    <rect x="-18" y="-4" width="36" height="8" rx="3" fill="#64748B"/>
+    <rect x="-22" y="-11" width="9" height="22" rx="3" fill="#1E293B"/>
+    <rect x="13" y="-11" width="9" height="22" rx="3" fill="#1E293B"/>
+  </g>
+  <g transform="translate(288, 152)">
+    <rect x="-18" y="-4" width="36" height="8" rx="3" fill="#64748B"/>
+    <rect x="-22" y="-11" width="9" height="22" rx="3" fill="#1E293B"/>
+    <rect x="13" y="-11" width="9" height="22" rx="3" fill="#1E293B"/>
+  </g>
+
+  <!-- Upward Arrows -->
+  <line x1="166" y1="226" x2="166" y2="156" stroke="#0D9488" stroke-width="3.5" marker-end="url(#arrow-teal)"/>
+  <line x1="334" y1="226" x2="334" y2="156" stroke="#0D9488" stroke-width="3.5" marker-end="url(#arrow-teal)"/>
+  <text x="346" y="192" fill="#0D9488" font-size="11.5" font-weight="800">Empuja</text>
+  <text x="346" y="207" fill="#0D9488" font-size="11.5" font-weight="800">vertical</text>
+
+  <!-- Core bracing cue -->
+  <text x="150" y="294" fill="#475569" font-size="11" font-weight="700" text-anchor="end">Abdomen y</text>
+  <text x="150" y="308" fill="#475569" font-size="11" font-weight="700" text-anchor="end">glúteos firmes</text>
+  <line x1="156" y1="298" x2="220" y2="298" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3,3"/>
+
+  <rect x="52" y="458" width="396" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="250" y="481" fill="#334155" font-size="12" font-weight="600" text-anchor="middle">Costillas abajo • No arquees la espalda baja al subir</text>
+
+  <!-- Panel 2: ELEVACIONES LATERALES -->
+  <rect x="492" y="88" width="436" height="422" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="512" y="106" width="204" height="28" rx="14" fill="#0D9488"/>
+  <text x="614" y="125" fill="#FFFFFF" font-size="12.5" font-weight="800" text-anchor="middle">ELEVACIONES LATERALES</text>
+  <text x="728" y="125" fill="#475569" font-size="12.5" font-weight="600">Deltoide lateral</text>
+
+  <line x1="528" y1="436" x2="892" y2="436" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Front view athlete raising dumbbells to shoulder height -->
+  <path d="M 688 312 L 684 374 L 682 426" stroke="#E5AA7E" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M 732 312 L 736 374 L 738 426" stroke="#E5AA7E" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M 684 306 L 736 306 L 742 356 L 716 356 L 710 332 L 704 356 L 678 356 Z" fill="#334155"/>
+  <ellipse cx="678" cy="430" rx="16" ry="6.5" fill="#0F172A"/>
+  <ellipse cx="742" cy="430" rx="16" ry="6.5" fill="#0F172A"/>
+
+  <!-- Torso -->
+  <path d="M 678 228 L 742 228 L 734 308 L 686 308 Z" fill="#1E3A5F"/>
+  <rect x="704" y="212" width="12" height="16" rx="4" fill="#E5AA7E"/>
+  <circle cx="710" cy="198" r="17" fill="#E5AA7E"/>
+  <path d="M 693 196 C 693 180, 727 180, 727 196 C 718 188, 702 188, 693 196 Z" fill="#1E293B"/>
+
+  <!-- Arms raised out to sides (slight soft elbow bend) -->
+  <path d="M 682 234 L 636 242 L 594 238" stroke="#E5AA7E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M 738 234 L 784 242 L 826 238" stroke="#E5AA7E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M 682 234 L 660 238" stroke="#1E3A5F" stroke-width="17" stroke-linecap="round" fill="none"/>
+  <path d="M 738 234 L 760 238" stroke="#1E3A5F" stroke-width="17" stroke-linecap="round" fill="none"/>
+
+  <!-- Target Muscle Highlight: Lateral Deltoids -->
+  <ellipse cx="678" cy="232" rx="15" ry="11" fill="#EA580C" opacity="0.78" filter="url(#glow-orange)"/>
+  <ellipse cx="742" cy="232" rx="15" ry="11" fill="#EA580C" opacity="0.78" filter="url(#glow-orange)"/>
+
+  <!-- Lighter Dumbbells -->
+  <g transform="translate(588, 238)">
+    <rect x="-4" y="-14" width="8" height="28" rx="3" fill="#64748B"/>
+    <rect x="-9" y="-18" width="18" height="8" rx="3" fill="#1E293B"/>
+    <rect x="-9" y="10" width="18" height="8" rx="3" fill="#1E293B"/>
+  </g>
+  <g transform="translate(832, 238)">
+    <rect x="-4" y="-14" width="8" height="28" rx="3" fill="#64748B"/>
+    <rect x="-9" y="-18" width="18" height="8" rx="3" fill="#1E293B"/>
+    <rect x="-9" y="10" width="18" height="8" rx="3" fill="#1E293B"/>
+  </g>
+
+  <!-- Curved Raising Arrows -->
+  <path d="M 642 320 A 84 84 0 0 1 592 262" stroke="#0D9488" stroke-width="3.5" fill="none" marker-end="url(#arrow-teal)"/>
+  <path d="M 778 320 A 84 84 0 0 0 828 262" stroke="#0D9488" stroke-width="3.5" fill="none" marker-end="url(#arrow-teal)"/>
+
+  <!-- Shoulder height dashed line -->
+  <line x1="564" y1="226" x2="856" y2="226" stroke="#0D9488" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="710" y="166" fill="#0D9488" font-size="11.5" font-weight="800" text-anchor="middle">Sube solo hasta la altura de los hombros</text>
+
+  <rect x="512" y="458" width="396" height="36" rx="8" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="710" y="481" fill="#115E59" font-size="12" font-weight="700" text-anchor="middle">Peso ligero-moderado • Baja lento en 2-3 s • Sin balanceo</text>
+</svg>

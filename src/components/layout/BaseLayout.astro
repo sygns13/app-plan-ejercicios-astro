@@ -1,0 +1,54 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import '../../styles/global.css';
+import Footer from './Footer.astro';
+import Header from './Header.astro';
+import MobileNav from './MobileNav.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const {
+  title,
+  description = 'Plan Híbrido 12 Semanas: fuerza en casa, running (3000 msnm / costa), nutrición peruana y simulaciones 3D interactivas.',
+} = Astro.props;
+
+const currentPath = Astro.url.pathname;
+const fullTitle = title.includes('Plan Híbrido') ? title : `${title} — Plan Híbrido 12 Semanas`;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#0F172A" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Plan Híbrido 3D" />
+    <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg" />
+    <title>{fullTitle}</title>
+    <ClientRouter />
+  </head>
+  <body class="bg-bg text-text flex min-h-dvh flex-col pb-[calc(76px+env(safe-area-inset-bottom))] md:pb-0">
+    <a
+      href="#contenido-principal"
+      class="bg-navy text-card focus:border-teal sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[1000] focus:rounded-lg focus:border-2 focus:px-4 focus:py-2 focus:font-bold"
+    >
+      Saltar al contenido principal
+    </a>
+
+    <Header currentPath={currentPath} />
+
+    <main id="contenido-principal" class="mx-auto w-full max-w-[1200px] flex-1 px-3.5 py-6 sm:px-5">
+      <slot />
+    </main>
+
+    <Footer />
+
+    <MobileNav currentPath={currentPath} />
+  </body>
+</html>

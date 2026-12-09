@@ -1,0 +1,216 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Paleta legacy (guia_visual_interactiva.html + design.md §11) */
+  --color-navy: #0f172a;
+  --color-navy-soft: #1e293b;
+  --color-navy-mid: #1e3a5f;
+  --color-teal: #0d9488;
+  --color-teal-dark: #0f766e;
+  --color-teal-light: #ccfbf1;
+  --color-coral: #ea580c;
+  --color-coral-dark: #c2410c;
+  --color-coral-light: #ffedd5;
+  --color-bg: #f8fafc;
+  --color-card: #ffffff;
+  --color-border: #e2e8f0;
+  --color-text: #1e293b;
+  --color-muted: #64748b;
+
+  /* Colores de fase del motor 3D (design.md §5.10) */
+  --color-phase-eccentric: #0d9488;
+  --color-phase-hold: #ea580c;
+  --color-phase-concentric: #0f766e;
+  --color-phase-initial: #475569;
+
+  /* Radio y tipografía del sistema (sin CDN — RNF-14) */
+  --radius-card: 14px;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    font-family: var(--font-sans);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+  }
+
+  body {
+    min-height: 100dvh;
+    line-height: 1.55;
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body.modal-open {
+    overflow: hidden;
+  }
+
+  :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: 3px solid var(--color-teal);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Tipografía y tablas editoriales para guías MDX (RF-CON-01, RNF-06) */
+.prose-guia h1 {
+  color: var(--color-navy);
+  font-size: clamp(1.4rem, 2.8vw, 1.95rem);
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 1rem;
+}
+
+.prose-guia h2 {
+  color: var(--color-navy);
+  font-size: clamp(1.18rem, 2.2vw, 1.45rem);
+  font-weight: 800;
+  line-height: 1.3;
+  margin-top: 1.85rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.prose-guia h3 {
+  color: var(--color-navy-soft);
+  font-size: clamp(1.03rem, 1.8vw, 1.18rem);
+  font-weight: 800;
+  line-height: 1.35;
+  margin-top: 1.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.prose-guia p {
+  margin-top: 0.65rem;
+  margin-bottom: 0.75rem;
+}
+
+.prose-guia hr {
+  border: 0;
+  border-top: 1.5px solid var(--color-border);
+  margin: 1.65rem 0;
+}
+
+.prose-guia ul,
+.prose-guia ol {
+  margin: 0.65rem 0 0.9rem 1.35rem;
+  padding: 0;
+}
+
+.prose-guia ul {
+  list-style-type: disc;
+}
+
+.prose-guia ol {
+  list-style-type: decimal;
+}
+
+.prose-guia li {
+  margin-bottom: 0.4rem;
+}
+
+.prose-guia li > ul,
+.prose-guia li > ol {
+  margin-top: 0.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.prose-guia blockquote {
+  border-left: 4px solid var(--color-teal);
+  background-color: #f0fdfa;
+  color: #115e59;
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  margin: 1rem 0;
+}
+
+.prose-guia blockquote p {
+  margin: 0.25rem 0;
+}
+
+.prose-guia a {
+  color: var(--color-teal-dark);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--color-teal) 55%, transparent);
+  text-underline-offset: 2px;
+}
+
+.prose-guia a:hover {
+  color: var(--color-navy);
+}
+
+.prose-guia code {
+  background-color: #f1f5f9;
+  color: var(--color-navy);
+  border-radius: 5px;
+  padding: 0.1rem 0.35rem;
+  font-size: 0.88em;
+}
+
+.prose-guia table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 1.1rem 0;
+  font-size: 0.9rem;
+}
+
+.prose-guia thead th {
+  background-color: var(--color-navy);
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #334155;
+  white-space: nowrap;
+}
+
+.prose-guia tbody td {
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--color-border);
+  vertical-align: top;
+}
+
+.prose-guia tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.prose-guia .checklist-validacion ul {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.prose-guia .checklist-validacion li {
+  position: relative;
+  padding-left: 1.55rem;
+}
+
+.prose-guia .checklist-validacion li::before {
+  content: '☐';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--color-teal-dark);
+  font-weight: 800;
+}

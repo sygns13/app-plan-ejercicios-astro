@@ -1,0 +1,23 @@
+# Dependencias y build
+node_modules/
+dist/
+.astro/
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Pruebas y reportes
+test-results/
+playwright-report/
+blob-report/
+coverage/
+
+# Temporales del sistema
+.DS_Store
+Thumbs.db
+npm-debug.log*
+
+
+assets-src/avatares/UniversalBaseCharacters-Standard.zip

@@ -1,0 +1,48 @@
+---
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { Formulario } from '@/features/progreso/Formulario';
+import { buildSessionPrefill, parsePrefillQueryParams } from '@/features/progreso/prefill';
+import { getPerfilAtleta } from '@/lib/db/perfil';
+
+export const prerender = false;
+
+const currentUser = Astro.locals.user;
+if (!currentUser) {
+  const target = encodeURIComponent(`${Astro.url.pathname}${Astro.url.search}`);
+  return Astro.redirect(`/cuenta/ingresar?volver=${target}`, 302);
+}
+
+const prefillParams = parsePrefillQueryParams(Astro.url.searchParams);
+let prefillResult = null;
+
+if (prefillParams) {
+  const perfil = await getPerfilAtleta(currentUser.id);
+  prefillResult = buildSessionPrefill({
+    ...prefillParams,
+    fechaInicioPlan: perfil?.fechaInicioPlan ?? null,
+  });
+}
+---
+
+<BaseLayout
+  title="Nuevo registro de entrenamiento"
+  description="Registra una sesión de fuerza, running o movilidad con cargas, RPE y seguimiento corporal."
+>
+  <section class="mx-auto max-w-4xl space-y-5">
+    <div>
+      <h1 class="text-navy text-xl font-extrabold sm:text-2xl">
+        📝 Nuevo registro de entrenamiento
+      </h1>
+      <p class="text-muted mt-1 text-sm">
+        Completa los datos de tu sesión. La fase se deriva automáticamente de la semana elegida.
+      </p>
+    </div>
+
+    <Formulario
+      client:load
+      mode="crear"
+      initialValues={prefillResult?.initialValues}
+      prefillSummary={prefillResult?.summary ?? null}
+    />
+  </section>
+</BaseLayout>

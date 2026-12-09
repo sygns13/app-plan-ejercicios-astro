@@ -1,0 +1,27 @@
+---
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { FormRestablecer } from '@/features/cuenta/FormRestablecer';
+
+export const prerender = false;
+
+const token = Astro.url.searchParams.get('token') ?? '';
+const tokenError = Astro.url.searchParams.get('error') ?? undefined;
+---
+
+<BaseLayout
+  title="Restablecer contraseña"
+  description="Define una nueva contraseña para tu cuenta de Plan Híbrido 12 Semanas."
+>
+  <section class="mx-auto max-w-xl py-4">
+    <div class="mb-6 text-center">
+      <h1 class="text-navy text-2xl font-extrabold tracking-tight sm:text-3xl">
+        Restablecer contraseña
+      </h1>
+      <p class="text-muted mt-2 text-sm sm:text-base">
+        Elige una nueva contraseña de al menos 8 caracteres.
+      </p>
+    </div>
+
+    <FormRestablecer client:load token={token} tokenError={tokenError} />
+  </section>
+</BaseLayout>

@@ -1,0 +1,30 @@
+---
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { FormCrearCuenta } from '@/features/cuenta/FormCrearCuenta';
+import { sanitizeReturnUrl } from '@/lib/returnUrl';
+
+export const prerender = false;
+
+const rawVolver = Astro.url.searchParams.get('volver') ?? undefined;
+const safeReturnTo = sanitizeReturnUrl(rawVolver, '/perfil');
+
+if (Astro.locals.user) {
+  return Astro.redirect(safeReturnTo, 302);
+}
+---
+
+<BaseLayout
+  title="Crear cuenta"
+  description="Crea tu cuenta en Plan Híbrido 12 Semanas para guardar tu perfil, checklist y registro de entrenamiento."
+>
+  <section class="mx-auto max-w-xl py-4">
+    <div class="mb-6 text-center">
+      <h1 class="text-navy text-2xl font-extrabold tracking-tight sm:text-3xl">Crear cuenta</h1>
+      <p class="text-muted mt-2 text-sm sm:text-base">
+        Guarda tus datos de entrenamiento, preferencias de avatar 3D y progreso por semana.
+      </p>
+    </div>
+
+    <FormCrearCuenta client:load volver={rawVolver} />
+  </section>
+</BaseLayout>

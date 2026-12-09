@@ -1,0 +1,326 @@
+{
+  "id": "prueba",
+  "heightMeters": 1.72,
+  "hipHeight": 0.91,
+  "bones": {
+    "hips": { "name": "hips", "parent": null, "localOffset": [0, 0.91, 0], "radius": 0.11 },
+    "spine": { "name": "spine", "parent": "hips", "localOffset": [0, 0.12, 0], "radius": 0.1 },
+    "chest": { "name": "chest", "parent": "spine", "localOffset": [0, 0.14, 0], "radius": 0.11 },
+    "upperChest": {
+      "name": "upperChest",
+      "parent": "chest",
+      "localOffset": [0, 0.13, 0],
+      "radius": 0.11
+    },
+    "neck": {
+      "name": "neck",
+      "parent": "upperChest",
+      "localOffset": [0, 0.13, 0],
+      "radius": 0.055
+    },
+    "head": { "name": "head", "parent": "neck", "localOffset": [0, 0.1, 0], "radius": 0.095 },
+    "jaw": { "name": "jaw", "parent": "head", "localOffset": [0, 0.03, 0.06], "radius": 0.03 },
+    "leftEye": {
+      "name": "leftEye",
+      "parent": "head",
+      "localOffset": [0.032, 0.08, 0.085],
+      "radius": 0.012
+    },
+    "rightEye": {
+      "name": "rightEye",
+      "parent": "head",
+      "localOffset": [-0.032, 0.08, 0.085],
+      "radius": 0.012
+    },
+
+    "leftShoulder": {
+      "name": "leftShoulder",
+      "parent": "upperChest",
+      "localOffset": [0.05, 0.09, -0.01],
+      "radius": 0.045
+    },
+    "leftUpperArm": {
+      "name": "leftUpperArm",
+      "parent": "leftShoulder",
+      "localOffset": [0.13, 0, 0],
+      "radius": 0.048
+    },
+    "leftLowerArm": {
+      "name": "leftLowerArm",
+      "parent": "leftUpperArm",
+      "localOffset": [0.29, 0, 0],
+      "radius": 0.038
+    },
+    "leftHand": {
+      "name": "leftHand",
+      "parent": "leftLowerArm",
+      "localOffset": [0.26, 0, 0],
+      "radius": 0.022
+    },
+
+    "leftThumbMetacarpal": {
+      "name": "leftThumbMetacarpal",
+      "parent": "leftHand",
+      "localOffset": [0.024, -0.01, 0.026],
+      "radius": 0.0085
+    },
+    "leftThumbProximal": {
+      "name": "leftThumbProximal",
+      "parent": "leftThumbMetacarpal",
+      "localOffset": [0.03, 0, 0.016],
+      "radius": 0.0075
+    },
+    "leftThumbDistal": {
+      "name": "leftThumbDistal",
+      "parent": "leftThumbProximal",
+      "localOffset": [0.024, 0, 0.01],
+      "radius": 0.0065
+    },
+
+    "leftIndexProximal": {
+      "name": "leftIndexProximal",
+      "parent": "leftHand",
+      "localOffset": [0.084, 0, 0.028],
+      "radius": 0.0075
+    },
+    "leftIndexIntermediate": {
+      "name": "leftIndexIntermediate",
+      "parent": "leftIndexProximal",
+      "localOffset": [0.038, 0, 0],
+      "radius": 0.0065
+    },
+    "leftIndexDistal": {
+      "name": "leftIndexDistal",
+      "parent": "leftIndexIntermediate",
+      "localOffset": [0.024, 0, 0],
+      "radius": 0.0055
+    },
+
+    "leftMiddleProximal": {
+      "name": "leftMiddleProximal",
+      "parent": "leftHand",
+      "localOffset": [0.088, 0, 0.009],
+      "radius": 0.008
+    },
+    "leftMiddleIntermediate": {
+      "name": "leftMiddleIntermediate",
+      "parent": "leftMiddleProximal",
+      "localOffset": [0.042, 0, 0],
+      "radius": 0.007
+    },
+    "leftMiddleDistal": {
+      "name": "leftMiddleDistal",
+      "parent": "leftMiddleIntermediate",
+      "localOffset": [0.026, 0, 0],
+      "radius": 0.006
+    },
+
+    "leftRingProximal": {
+      "name": "leftRingProximal",
+      "parent": "leftHand",
+      "localOffset": [0.083, 0, -0.01],
+      "radius": 0.0075
+    },
+    "leftRingIntermediate": {
+      "name": "leftRingIntermediate",
+      "parent": "leftRingProximal",
+      "localOffset": [0.039, 0, 0],
+      "radius": 0.0065
+    },
+    "leftRingDistal": {
+      "name": "leftRingDistal",
+      "parent": "leftRingIntermediate",
+      "localOffset": [0.024, 0, 0],
+      "radius": 0.0055
+    },
+
+    "leftLittleProximal": {
+      "name": "leftLittleProximal",
+      "parent": "leftHand",
+      "localOffset": [0.075, 0, -0.027],
+      "radius": 0.0065
+    },
+    "leftLittleIntermediate": {
+      "name": "leftLittleIntermediate",
+      "parent": "leftLittleProximal",
+      "localOffset": [0.031, 0, 0],
+      "radius": 0.0058
+    },
+    "leftLittleDistal": {
+      "name": "leftLittleDistal",
+      "parent": "leftLittleIntermediate",
+      "localOffset": [0.02, 0, 0],
+      "radius": 0.005
+    },
+
+    "rightShoulder": {
+      "name": "rightShoulder",
+      "parent": "upperChest",
+      "localOffset": [-0.05, 0.09, -0.01],
+      "radius": 0.045
+    },
+    "rightUpperArm": {
+      "name": "rightUpperArm",
+      "parent": "rightShoulder",
+      "localOffset": [-0.13, 0, 0],
+      "radius": 0.048
+    },
+    "rightLowerArm": {
+      "name": "rightLowerArm",
+      "parent": "rightUpperArm",
+      "localOffset": [-0.29, 0, 0],
+      "radius": 0.038
+    },
+    "rightHand": {
+      "name": "rightHand",
+      "parent": "rightLowerArm",
+      "localOffset": [-0.26, 0, 0],
+      "radius": 0.022
+    },
+
+    "rightThumbMetacarpal": {
+      "name": "rightThumbMetacarpal",
+      "parent": "rightHand",
+      "localOffset": [-0.024, -0.01, 0.026],
+      "radius": 0.0085
+    },
+    "rightThumbProximal": {
+      "name": "rightThumbProximal",
+      "parent": "rightThumbMetacarpal",
+      "localOffset": [-0.03, 0, 0.016],
+      "radius": 0.0075
+    },
+    "rightThumbDistal": {
+      "name": "rightThumbDistal",
+      "parent": "rightThumbProximal",
+      "localOffset": [-0.024, 0, 0.01],
+      "radius": 0.0065
+    },
+
+    "rightIndexProximal": {
+      "name": "rightIndexProximal",
+      "parent": "rightHand",
+      "localOffset": [-0.084, 0, 0.028],
+      "radius": 0.0075
+    },
+    "rightIndexIntermediate": {
+      "name": "rightIndexIntermediate",
+      "parent": "rightIndexProximal",
+      "localOffset": [-0.038, 0, 0],
+      "radius": 0.0065
+    },
+    "rightIndexDistal": {
+      "name": "rightIndexDistal",
+      "parent": "rightIndexIntermediate",
+      "localOffset": [-0.024, 0, 0],
+      "radius": 0.0055
+    },
+
+    "rightMiddleProximal": {
+      "name": "rightMiddleProximal",
+      "parent": "rightHand",
+      "localOffset": [-0.088, 0, 0.009],
+      "radius": 0.008
+    },
+    "rightMiddleIntermediate": {
+      "name": "rightMiddleIntermediate",
+      "parent": "rightMiddleProximal",
+      "localOffset": [-0.042, 0, 0],
+      "radius": 0.007
+    },
+    "rightMiddleDistal": {
+      "name": "rightMiddleDistal",
+      "parent": "rightMiddleIntermediate",
+      "localOffset": [-0.026, 0, 0],
+      "radius": 0.006
+    },
+
+    "rightRingProximal": {
+      "name": "rightRingProximal",
+      "parent": "rightHand",
+      "localOffset": [-0.083, 0, -0.01],
+      "radius": 0.0075
+    },
+    "rightRingIntermediate": {
+      "name": "rightRingIntermediate",
+      "parent": "rightRingProximal",
+      "localOffset": [-0.039, 0, 0],
+      "radius": 0.0065
+    },
+    "rightRingDistal": {
+      "name": "rightRingDistal",
+      "parent": "rightRingIntermediate",
+      "localOffset": [-0.024, 0, 0],
+      "radius": 0.0055
+    },
+
+    "rightLittleProximal": {
+      "name": "rightLittleProximal",
+      "parent": "rightHand",
+      "localOffset": [-0.075, 0, -0.027],
+      "radius": 0.0065
+    },
+    "rightLittleIntermediate": {
+      "name": "rightLittleIntermediate",
+      "parent": "rightLittleProximal",
+      "localOffset": [-0.031, 0, 0],
+      "radius": 0.0058
+    },
+    "rightLittleDistal": {
+      "name": "rightLittleDistal",
+      "parent": "rightLittleIntermediate",
+      "localOffset": [-0.02, 0, 0],
+      "radius": 0.005
+    },
+
+    "leftUpperLeg": {
+      "name": "leftUpperLeg",
+      "parent": "hips",
+      "localOffset": [0.095, 0, 0],
+      "radius": 0.075
+    },
+    "leftLowerLeg": {
+      "name": "leftLowerLeg",
+      "parent": "leftUpperLeg",
+      "localOffset": [0, -0.43, 0],
+      "radius": 0.055
+    },
+    "leftFoot": {
+      "name": "leftFoot",
+      "parent": "leftLowerLeg",
+      "localOffset": [0, -0.41, 0],
+      "radius": 0.035
+    },
+    "leftToes": {
+      "name": "leftToes",
+      "parent": "leftFoot",
+      "localOffset": [0, -0.055, 0.13],
+      "radius": 0.015
+    },
+
+    "rightUpperLeg": {
+      "name": "rightUpperLeg",
+      "parent": "hips",
+      "localOffset": [-0.095, 0, 0],
+      "radius": 0.075
+    },
+    "rightLowerLeg": {
+      "name": "rightLowerLeg",
+      "parent": "rightUpperLeg",
+      "localOffset": [0, -0.43, 0],
+      "radius": 0.055
+    },
+    "rightFoot": {
+      "name": "rightFoot",
+      "parent": "rightLowerLeg",
+      "localOffset": [0, -0.41, 0],
+      "radius": 0.035
+    },
+    "rightToes": {
+      "name": "rightToes",
+      "parent": "rightFoot",
+      "localOffset": [0, -0.055, 0.13],
+      "radius": 0.015
+    }
+  }
+}

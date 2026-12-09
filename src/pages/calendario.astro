@@ -1,0 +1,65 @@
+---
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { Calendario } from '@/features/calendario/Calendario';
+import { calculateCurrentPlanWeek } from '@/features/calendario/week';
+import { getChecklistSemana } from '@/lib/db/checklist';
+import { getPerfilAtleta } from '@/lib/db/perfil';
+import type { SessionDayId, WeekCycleType, WeekNumber } from '@/data/plan';
+
+export const prerender = false;
+
+const currentUser = Astro.locals.user;
+const isAuthenticated = Boolean(currentUser);
+
+let initialWeek: WeekNumber = 1;
+let initialCycle: WeekCycleType = 'A';
+let initialChecks: SessionDayId[] = [];
+let fechaInicioPlan: string | null = null;
+let fechaPrimerViaje: string | null = null;
+let isPersonalizedWeek = false;
+
+if (currentUser) {
+  const perfil = await getPerfilAtleta(currentUser.id);
+  fechaInicioPlan = perfil?.fechaInicioPlan ?? null;
+  fechaPrimerViaje = perfil?.fechaPrimerViaje ?? null;
+
+  const calculated = calculateCurrentPlanWeek({
+    fechaInicioPlan,
+    fechaPrimerViaje,
+  });
+  initialWeek = calculated.week;
+  initialCycle = calculated.suggestedCycle;
+  isPersonalizedWeek = calculated.isPersonalized;
+  initialChecks = await getChecklistSemana(currentUser.id, initialWeek);
+}
+---
+
+<BaseLayout
+  title="Calendario Interactivo (12 Semanas · Sierra / Costa)"
+  description="Calendario semanal de las 12 semanas del Plan Híbrido con selector de semana, ciclo Sierra/Costa, deloads en semanas 4, 8 y 12 y enlaces a simulaciones 3D."
+>
+  <div class="space-y-5">
+    <div class="flex flex-wrap items-baseline justify-between gap-2">
+      <h1 class="text-navy text-xl font-extrabold sm:text-2xl">
+        📅 Calendario Interactivo (Semanas 1–12 + Ciclo Sierra / Costa)
+      </h1>
+      <a
+        href="/guia/01-plan-12-semanas"
+        class="text-teal-dark hover:text-navy text-sm font-bold underline underline-offset-2"
+      >
+        Ver reglas del macrociclo y RPE →
+      </a>
+    </div>
+
+    <Calendario
+      client:load
+      isAuthenticated={isAuthenticated}
+      initialWeek={initialWeek}
+      initialCycle={initialCycle}
+      initialChecks={initialChecks}
+      fechaInicioPlan={fechaInicioPlan}
+      fechaPrimerViaje={fechaPrimerViaje}
+      isPersonalizedWeek={isPersonalizedWeek}
+    />
+  </div>
+</BaseLayout>

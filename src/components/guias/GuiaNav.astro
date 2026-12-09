@@ -1,0 +1,67 @@
+---
+import { GUIDE_NAV_ITEMS } from '@/data/plan/enlaces';
+import type { GuideSlug } from '@/data/plan/enlaces';
+
+interface Props {
+  currentSlug: GuideSlug;
+  variant?: 'tabs' | 'pager';
+}
+
+const { currentSlug, variant = 'tabs' } = Astro.props;
+const currentIndex = GUIDE_NAV_ITEMS.findIndex((g) => g.slug === currentSlug);
+const prevGuide = currentIndex > 0 ? GUIDE_NAV_ITEMS[currentIndex - 1] : undefined;
+const nextGuide =
+  currentIndex >= 0 && currentIndex < GUIDE_NAV_ITEMS.length - 1
+    ? GUIDE_NAV_ITEMS[currentIndex + 1]
+    : undefined;
+---
+
+{variant === 'tabs' ? (
+  <nav aria-label="Índice de guías del programa" class="mb-5 flex flex-wrap gap-2">
+    {GUIDE_NAV_ITEMS.map((item) => {
+      const isActive = item.slug === currentSlug;
+      return (
+        <a
+          href={`/guia/${item.slug}`}
+          aria-current={isActive ? 'page' : undefined}
+          class:list={[
+            'inline-flex min-h-9 items-center gap-1.5 rounded-full border-[1.5px] px-3.5 py-1.5 text-sm font-bold no-underline transition-colors',
+            isActive
+              ? 'bg-teal-dark border-teal-dark text-white shadow-sm'
+              : 'bg-card border-border text-text hover:border-teal-dark hover:text-teal-dark',
+          ]}
+        >
+          <span aria-hidden="true">{item.icon}</span>
+          <span>{item.shortTitle}</span>
+        </a>
+      );
+    })}
+  </nav>
+) : (
+  <nav
+    aria-label="Navegación entre guías"
+    class="border-border mt-8 flex flex-wrap items-center justify-between gap-3 border-t pt-5"
+  >
+    {prevGuide ? (
+      <a
+        href={`/guia/${prevGuide.slug}`}
+        class="bg-card border-border text-navy hover:border-teal-dark hover:text-teal-dark inline-flex items-center gap-2 rounded-xl border-[1.5px] px-4 py-2.5 text-sm font-bold no-underline transition-colors"
+      >
+        <span aria-hidden="true">←</span>
+        <span>{prevGuide.shortTitle}</span>
+      </a>
+    ) : (
+      <span />
+    )}
+
+    {nextGuide && (
+      <a
+        href={`/guia/${nextGuide.slug}`}
+        class="bg-teal-dark hover:bg-navy inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-bold text-white no-underline transition-colors"
+      >
+        <span>{nextGuide.shortTitle}</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    )}
+  </nav>
+)}

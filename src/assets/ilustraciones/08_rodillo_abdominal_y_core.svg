@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <filter id="glow-orange" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bg-grad)"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="960" height="68" fill="#0F172A"/>
+  <rect x="0" y="64" width="960" height="4" fill="#0D9488"/>
+  <text x="36" y="42" fill="#FFFFFF" font-size="21.5" font-weight="800" letter-spacing="0.4">08. RODILLO ABDOMINAL Y CORE EN COLCHONETA</text>
+  <rect x="668" y="18" width="260" height="30" rx="15" fill="#0D9488"/>
+  <text x="798" y="38" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">RODILLO ABDOMINAL + COLCHONETA</text>
+
+  <!-- Panel 1: RODILLO ABDOMINAL DE RODILLAS -->
+  <rect x="32" y="88" width="436" height="422" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="52" y="106" width="230" height="28" rx="14" fill="#0D9488"/>
+  <text x="167" y="125" fill="#FFFFFF" font-size="12.5" font-weight="800" text-anchor="middle">RODILLO ABDOMINAL (RODILLAS)</text>
+  <text x="292" y="125" fill="#475569" font-size="12.5" font-weight="600">Anti-extensión</text>
+
+  <!-- Mat + Floor -->
+  <line x1="60" y1="436" x2="440" y2="436" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+  <rect x="70" y="424" width="220" height="12" rx="6" fill="#0F766E"/>
+  <rect x="70" y="424" width="220" height="5" rx="3" fill="#14B8A6"/>
+
+  <!-- Wall Stopper Optional Cue on right -->
+  <line x1="422" y1="270" x2="422" y2="436" stroke="#94A3B8" stroke-width="3" stroke-dasharray="6,5"/>
+  <text x="415" y="294" fill="#64748B" font-size="10.5" font-weight="700" text-anchor="end">Pared tope</text>
+  <text x="415" y="308" fill="#64748B" font-size="10.5" text-anchor="end">(Fase 1)</text>
+
+  <!-- Athlete kneeling & rolling forward into braced diagonal line -->
+  <!-- Shins flat on mat -->
+  <path d="M 102 414 L 166 416" stroke="#E5AA7E" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <ellipse cx="96" cy="410" rx="8" ry="13" fill="#0F172A" transform="rotate(-18 96 410)"/>
+  <!-- Thighs extending diagonally up-forward from knees -->
+  <path d="M 166 416 L 222 346" stroke="#334155" stroke-width="25" stroke-linecap="round" fill="none"/>
+  <!-- Torso braced with slight posterior pelvic tilt (NO sagging lumbar!) -->
+  <path d="M 218 330 L 306 296 L 316 322 L 228 358 Z" fill="#1E3A5F"/>
+  <!-- Core Target Highlight -->
+  <ellipse cx="268" cy="334" rx="26" ry="11" fill="#EA580C" opacity="0.78" filter="url(#glow-orange)" transform="rotate(-22 268 334)"/>
+
+  <!-- Head neutral -->
+  <circle cx="332" cy="296" r="16" fill="#E5AA7E"/>
+  <path d="M 320 284 C 332 276, 348 284, 348 296 C 340 288, 330 287, 320 284 Z" fill="#1E293B"/>
+
+  <!-- Straight arms reaching forward to Ab Wheel -->
+  <path d="M 304 316 L 354 364 L 392 406" stroke="#E5AA7E" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M 304 316 L 326 336" stroke="#1E3A5F" stroke-width="17" stroke-linecap="round" fill="none"/>
+
+  <!-- Ab Wheel Roller -->
+  <circle cx="396" cy="414" r="20" fill="#1E293B" stroke="#0D9488" stroke-width="4"/>
+  <circle cx="396" cy="414" r="7" fill="#94A3B8"/>
+  <circle cx="396" cy="414" r="3" fill="#0F172A"/>
+
+  <!-- Roll Arrow -->
+  <line x1="302" y1="414" x2="366" y2="414" stroke="#0D9488" stroke-width="3.5" marker-start="url(#arrow-teal)" marker-end="url(#arrow-teal)"/>
+
+  <!-- Neutral Spine Cue -->
+  <line x1="162" y1="394" x2="322" y2="274" stroke="#0D9488" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <text x="220" y="284" fill="#0D9488" font-size="11.5" font-weight="800" text-anchor="middle">PELVIS METIDA • NO ARQUEAR LUMBAR</text>
+
+  <rect x="52" y="458" width="396" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="250" y="481" fill="#334155" font-size="12" font-weight="600" text-anchor="middle">Aprieta glúteos y abdomen • Rueda solo hasta donde controlas</text>
+
+  <!-- Panel 2: DEAD BUG (BICHO MUERTO) -->
+  <rect x="492" y="88" width="436" height="422" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="512" y="106" width="212" height="28" rx="14" fill="#0D9488"/>
+  <text x="618" y="125" fill="#FFFFFF" font-size="12.5" font-weight="800" text-anchor="middle">DEAD BUG (BICHO MUERTO)</text>
+  <text x="736" y="125" fill="#475569" font-size="12.5" font-weight="600">Estabilidad lumbar</text>
+
+  <!-- Mat -->
+  <line x1="528" y1="436" x2="892" y2="436" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+  <rect x="542" y="424" width="336" height="12" rx="6" fill="#0F766E"/>
+  <rect x="542" y="424" width="336" height="5" rx="3" fill="#14B8A6"/>
+
+  <!-- Athlete lying flat on back on mat -->
+  <circle cx="644" cy="406" r="16" fill="#E5AA7E"/>
+  <path d="M 628 404 C 628 390, 650 386, 658 396 C 646 395, 636 398, 628 404 Z" fill="#1E293B"/>
+  <!-- Torso flat, lower back pressed flush to mat -->
+  <path d="M 662 398 L 764 400 L 764 424 L 662 424 Z" fill="#1E3A5F"/>
+  <!-- Deep Core Highlight -->
+  <ellipse cx="728" cy="406" rx="28" ry="10" fill="#EA580C" opacity="0.78" filter="url(#glow-orange)"/>
+
+  <!-- Fixed 90-deg arm pointing straight up -->
+  <path d="M 680 402 L 680 318" stroke="#D99B70" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <!-- Extending opposite arm straight back behind head -->
+  <path d="M 680 404 L 580 388" stroke="#E5AA7E" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M 680 404 L 656 400" stroke="#1E3A5F" stroke-width="17" stroke-linecap="round" fill="none"/>
+
+  <!-- Fixed 90-deg bent leg (tabletop) -->
+  <path d="M 762 406 L 762 340 L 826 340" stroke="#D99B70" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M 762 406 L 762 362" stroke="#1E293B" stroke-width="23" stroke-linecap="round" fill="none"/>
+
+  <!-- Extending opposite leg straight forward hovering above mat -->
+  <path d="M 764 410 L 874 396" stroke="#E5AA7E" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <path d="M 764 410 L 814 404" stroke="#334155" stroke-width="24" stroke-linecap="round" fill="none"/>
+  <ellipse cx="882" cy="392" rx="8" ry="15" fill="#0F172A" transform="rotate(-12 882 392)"/>
+
+  <!-- Opposing Extension Arrows -->
+  <line x1="630" y1="364" x2="564" y2="364" stroke="#0D9488" stroke-width="3.5" marker-end="url(#arrow-teal)"/>
+  <line x1="816" y1="370" x2="884" y2="370" stroke="#0D9488" stroke-width="3.5" marker-end="url(#arrow-teal)"/>
+  <text x="598" y="352" fill="#0D9488" font-size="11" font-weight="800" text-anchor="middle">Brazo izq.</text>
+  <text x="850" y="358" fill="#0D9488" font-size="11" font-weight="800" text-anchor="middle">Pierna der.</text>
+
+  <!-- Lower back contact highlight -->
+  <line x1="726" y1="274" x2="726" y2="386" stroke="#EA580C" stroke-width="2" stroke-dasharray="4,4"/>
+  <rect x="646" y="242" width="164" height="32" rx="8" fill="#FFF7ED" stroke="#FDBA74"/>
+  <text x="728" y="262" fill="#9A3412" font-size="11" font-weight="800" text-anchor="middle">LUMBAR PEGADA AL SUELO</text>
+
+  <rect x="512" y="458" width="396" height="36" rx="8" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="710" y="481" fill="#115E59" font-size="12" font-weight="700" text-anchor="middle">Exhala lento al extender brazo y pierna contrarios • Alterna</text>
+</svg>

@@ -1,0 +1,39 @@
+---
+import { getCollection, render } from 'astro:content';
+import GuiaNav from '@/components/guias/GuiaNav.astro';
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { Banner } from '@/components/ui';
+
+export async function getStaticPaths() {
+  const guias = await getCollection('guias');
+  return guias.map((entry) => ({
+    params: { slug: entry.data.slug },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+
+<BaseLayout title={entry.data.titulo} description={entry.data.descripcion}>
+  <div class="space-y-5">
+    <GuiaNav currentSlug={entry.data.slug} variant="tabs" />
+
+    {entry.data.mostrarAvisoValidacion && (
+      <Banner variant="warning" title="Guía inicial para validación profesional:">
+        Comparte este programa con tu médico deportólogo, fisioterapeuta o entrenador certificado
+        para validarlo y adaptarlo a tu evaluación clínica antes o durante las primeras semanas.
+      </Banner>
+    )}
+
+    <article
+      class="bg-card border-border prose-guia rounded-[var(--radius-card)] border-[1.5px] p-5 shadow-[0_2px_8px_rgba(15,23,42,0.04)] sm:p-8"
+      data-guia-slug={entry.data.slug}
+    >
+      <Content />
+    </article>
+
+    <GuiaNav currentSlug={entry.data.slug} variant="pager" />
+  </div>
+</BaseLayout>

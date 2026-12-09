@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <filter id="glow-orange" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bg-grad)"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="960" height="68" fill="#0F172A"/>
+  <rect x="0" y="64" width="960" height="4" fill="#0D9488"/>
+  <text x="36" y="42" fill="#FFFFFF" font-size="21.5" font-weight="800" letter-spacing="0.4">03. ZANCADA ATRÁS Y PUENTE DE GLÚTEO</text>
+  <rect x="650" y="18" width="278" height="30" rx="15" fill="#0D9488"/>
+  <text x="789" y="38" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">MANCUERNAS + BARRA PLANA + COLCHONETA</text>
+
+  <!-- Panel 1: ZANCADA ATRÁS -->
+  <rect x="32" y="88" width="436" height="422" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="52" y="106" width="154" height="28" rx="14" fill="#0D9488"/>
+  <text x="129" y="125" fill="#FFFFFF" font-size="12.5" font-weight="800" text-anchor="middle">ZANCADA ATRÁS</text>
+  <text x="218" y="125" fill="#475569" font-size="12.5" font-weight="600">Protege rodillas • 2 mancuernas</text>
+
+  <line x1="64" y1="436" x2="436" y2="436" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Reverse Lunge Athlete -->
+  <!-- Back leg stepping backward, knee hovering near floor -->
+  <path d="M 226 334 L 194 416 L 128 424" stroke="#D99B70" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M 226 334 L 208 380" stroke="#1E293B" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <!-- Back shoe on toes -->
+  <ellipse cx="122" cy="422" rx="10" ry="15" fill="#0F172A" transform="rotate(-18 122 422)"/>
+
+  <!-- Front leg (90 deg angle, vertical shin) -->
+  <path d="M 244 334 L 314 344 L 312 426" stroke="#E5AA7E" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M 244 334 L 292 342" stroke="#334155" stroke-width="25" stroke-linecap="round" fill="none"/>
+  <!-- Muscle Highlight -->
+  <ellipse cx="238" cy="336" rx="16" ry="13" fill="#EA580C" opacity="0.65" filter="url(#glow-orange)"/>
+  <line x1="258" y1="334" x2="306" y2="340" stroke="#EA580C" stroke-width="9" stroke-linecap="round" opacity="0.7" filter="url(#glow-orange)"/>
+  <ellipse cx="324" cy="430" rx="20" ry="7" fill="#0F172A"/>
+  <path d="M 304 434 L 344 434" stroke="#0D9488" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Upright Torso -->
+  <path d="M 224 246 L 260 248 L 254 336 L 222 336 Z" fill="#1E3A5F"/>
+  <rect x="237" y="232" width="12" height="15" rx="4" fill="#E5AA7E"/>
+  <circle cx="245" cy="216" r="17" fill="#E5AA7E"/>
+  <path d="M 228 214 C 228 198, 260 198, 262 212 C 254 206, 238 206, 228 214 Z" fill="#1E293B"/>
+
+  <!-- Arm + Dumbbell hanging straight down -->
+  <path d="M 244 256 L 246 306 L 248 352" stroke="#E5AA7E" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M 244 256 L 245 282" stroke="#1E3A5F" stroke-width="17" stroke-linecap="round" fill="none"/>
+  <g transform="translate(248, 356)">
+    <rect x="-20" y="-5" width="40" height="10" rx="3" fill="#64748B"/>
+    <rect x="-24" y="-12" width="10" height="24" rx="3" fill="#1E293B"/>
+    <rect x="14" y="-12" width="10" height="24" rx="3" fill="#1E293B"/>
+  </g>
+
+  <!-- Vertical shin guide -->
+  <line x1="313" y1="322" x2="313" y2="434" stroke="#0D9488" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="330" y="378" fill="#0D9488" font-size="11" font-weight="700">Tibia vertical</text>
+
+  <!-- Vertical drop arrow -->
+  <line x1="176" y1="264" x2="176" y2="334" stroke="#0D9488" stroke-width="3.5" marker-start="url(#arrow-teal)" marker-end="url(#arrow-teal)"/>
+  <text x="166" y="302" fill="#0D9488" font-size="11" font-weight="700" text-anchor="end">Baja recto</text>
+
+  <rect x="52" y="458" width="396" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="250" y="481" fill="#334155" font-size="12" font-weight="600" text-anchor="middle">Paso atrás largo • Rodilla trasera casi toca el suelo • Sube con talón</text>
+
+  <!-- Panel 2: PUENTE DE GLÚTEO CON BARRA -->
+  <rect x="492" y="88" width="436" height="422" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="512" y="106" width="218" height="28" rx="14" fill="#0D9488"/>
+  <text x="621" y="125" fill="#FFFFFF" font-size="12.5" font-weight="800" text-anchor="middle">PUENTE DE GLÚTEO (BARRA)</text>
+  <text x="742" y="125" fill="#475569" font-size="12.5" font-weight="600">Seguro sin banco</text>
+
+  <!-- Exercise Mat on floor -->
+  <line x1="528" y1="436" x2="892" y2="436" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+  <rect x="542" y="424" width="336" height="12" rx="6" fill="#0F766E"/>
+  <rect x="542" y="424" width="336" height="5" rx="3" fill="#14B8A6"/>
+
+  <!-- Barbell Glute Bridge Athlete (shoulders on mat, hips lifted straight to knees) -->
+  <!-- Head & upper back resting on mat -->
+  <circle cx="586" cy="406" r="16" fill="#E5AA7E"/>
+  <path d="M 570 404 C 570 390, 594 386, 600 396 C 588 395, 578 398, 570 404 Z" fill="#1E293B"/>
+
+  <!-- Torso angled up from shoulders (612,414) to hips (712,354) -->
+  <path d="M 606 420 L 622 396 L 716 340 L 724 368 L 626 422 Z" fill="#1E3A5F"/>
+
+  <!-- Thighs from hips (716,352) to knees (798,322) -->
+  <path d="M 716 352 L 796 324" stroke="#334155" stroke-width="26" stroke-linecap="round" fill="none"/>
+  <!-- Shins vertical from knees (796,324) to feet on mat (806,416) -->
+  <path d="M 796 324 L 806 416" stroke="#E5AA7E" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <ellipse cx="818" cy="418" rx="20" ry="7" fill="#0F172A"/>
+  <path d="M 798 422 L 838 422" stroke="#0D9488" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Target Muscle Highlight: Glutes & Hamstrings -->
+  <ellipse cx="716" cy="364" rx="20" ry="14" fill="#EA580C" opacity="0.72" filter="url(#glow-orange)"/>
+  <line x1="734" y1="358" x2="782" y2="338" stroke="#EA580C" stroke-width="8" stroke-linecap="round" opacity="0.65" filter="url(#glow-orange)"/>
+
+  <!-- Arms stabilizing barbell on hips -->
+  <path d="M 626 406 L 672 372 L 710 342" stroke="#E5AA7E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M 626 406 L 648 390" stroke="#1E3A5F" stroke-width="16" stroke-linecap="round" fill="none"/>
+
+  <!-- Towel pad + Barbell Plate across hip crease -->
+  <rect x="698" y="330" width="26" height="12" rx="5" fill="#CBD5E1"/>
+  <circle cx="712" cy="332" r="24" fill="#1E293B" stroke="#475569" stroke-width="3"/>
+  <circle cx="712" cy="332" r="10" fill="#334155" stroke="#0D9488" stroke-width="2.5"/>
+  <circle cx="712" cy="332" r="4" fill="#94A3B8"/>
+
+  <!-- Straight Shoulder-Hip-Knee line -->
+  <line x1="608" y1="398" x2="812" y2="306" stroke="#0D9488" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="698" y="294" fill="#0D9488" font-size="11.5" font-weight="800" text-anchor="middle" transform="rotate(-24 698 294)">LÍNEA RECTA HOMBRO-CADERA-RODILLA</text>
+
+  <!-- Upward drive arrow beneath hips -->
+  <line x1="718" y1="418" x2="718" y2="378" stroke="#0D9488" stroke-width="4" marker-end="url(#arrow-teal)"/>
+  <text x="744" y="408" fill="#0D9488" font-size="11.5" font-weight="800">Aprieta 1 s</text>
+
+  <!-- Muscle badge -->
+  <rect x="526" y="158" width="210" height="50" rx="10" fill="#FFF7ED" stroke="#FDBA74"/>
+  <circle cx="542" cy="175" r="5" fill="#EA580C"/>
+  <text x="553" y="179" fill="#9A3412" font-size="11.5" font-weight="800">MÚSCULOS CLAVE</text>
+  <text x="538" y="197" fill="#C2410C" font-size="11.5" font-weight="600">Glúteo Mayor • Isquios • Core</text>
+
+  <rect x="512" y="458" width="396" height="36" rx="8" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="710" y="481" fill="#115E59" font-size="12" font-weight="700" text-anchor="middle">Usa toalla doblada bajo la barra • Empuja desde los talones</text>
+</svg>

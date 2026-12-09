@@ -1,0 +1,29 @@
+---
+import { getPerfilAtleta } from '@/lib/db/perfil';
+import { buildProfileBadgeText } from '@/lib/fechas';
+
+const GENERIC_BADGE = 'Atleta híbrido • Plan 12 semanas';
+
+let badgeText = GENERIC_BADGE;
+
+if (Astro.locals.user) {
+  const profile = await getPerfilAtleta(Astro.locals.user.id);
+  badgeText = buildProfileBadgeText(
+    profile?.nombre ?? Astro.locals.user.name,
+    profile
+      ? {
+          fechaNacimiento: profile.fechaNacimiento,
+          estaturaCm: profile.estaturaCm,
+          pesoInicialKg: profile.pesoInicialKg,
+        }
+      : null,
+  );
+}
+---
+
+<span
+  data-testid="user-badge"
+  class="bg-teal-dark border-teal inline-flex items-center rounded-full border px-3 py-1 text-xs font-semibold text-white sm:text-[0.82rem]"
+>
+  {badgeText}
+</span>

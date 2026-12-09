@@ -1,0 +1,61 @@
+---
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+
+const items = [
+  { href: '/', label: 'Inicio', icon: '🏠', match: (p: string) => p === '/' },
+  {
+    href: '/calendario',
+    label: 'Plan',
+    icon: '📅',
+    match: (p: string) => p.startsWith('/calendario'),
+  },
+  {
+    href: '/ejercicios',
+    label: 'Atlas 3D',
+    icon: '🎬',
+    match: (p: string) => p.startsWith('/ejercicios') || p.startsWith('/comparar'),
+  },
+  {
+    href: '/nutricion',
+    label: 'Nutrición',
+    icon: '🥗',
+    match: (p: string) => p.startsWith('/nutricion'),
+  },
+  {
+    href: '/progreso',
+    label: 'Progreso',
+    icon: '📈',
+    match: (p: string) => p.startsWith('/progreso'),
+  },
+];
+---
+
+<nav
+  aria-label="Navegación móvil"
+  class="fixed right-0 bottom-0 left-0 z-[900] grid grid-cols-5 gap-1 border-t border-slate-700 bg-[#0F172A]/96 px-1.5 pt-1.5 pb-[calc(6px+env(safe-area-inset-bottom))] backdrop-blur-md md:hidden"
+>
+  {items.map((item) => {
+    const isActive = item.match(currentPath);
+    return (
+      <a
+        href={item.href}
+        aria-current={isActive ? 'page' : undefined}
+        class:list={[
+          'flex min-w-0 flex-col items-center justify-center gap-0.5 rounded-[10px] px-1 py-1.5 text-[0.7rem] font-bold no-underline transition-colors',
+          isActive
+            ? 'bg-teal/25 text-[#5EEAD4]'
+            : 'text-slate-300 hover:bg-white/10 hover:text-white',
+        ]}
+      >
+        <span aria-hidden="true" class="text-base leading-none">
+          {item.icon}
+        </span>
+        <span class="truncate">{item.label}</span>
+      </a>
+    );
+  })}
+</nav>
