@@ -37,6 +37,12 @@ export function mirrorIdentifier(id: string): string {
   if (id.endsWith('_right')) {
     return `${id.slice(0, -6)}_left`;
   }
+  if (id.length > 4 && id.endsWith('Left')) {
+    return `${id.slice(0, -4)}Right`;
+  }
+  if (id.length > 5 && id.endsWith('Right')) {
+    return `${id.slice(0, -5)}Left`;
+  }
   return id;
 }
 
@@ -119,17 +125,58 @@ export function mirrorIKConstraint(constraint: IKConstraint): IKConstraint {
       ? (state) => mirrorIKTarget((constraint.target as (s: typeof state) => IKTarget)(state))
       : mirrorIKTarget(constraint.target);
 
-  const mirroredPole: IKConstraint['pole'] = Array.isArray(constraint.pole)
-    ? mirrorVec3Sagittal(constraint.pole)
-    : {
-        relativeTo: MIRROR_BONE_MAP[constraint.pole.relativeTo],
-        offset: mirrorVec3Sagittal(constraint.pole.offset),
-      };
+  const mirroredPole: IKConstraint['pole'] =
+    typeof constraint.pole === 'function'
+      ? (state) =>
+          mirrorVec3Sagittal(
+            (constraint.pole as (s: typeof state) => [number, number, number])(state),
+          )
+      : Array.isArray(constraint.pole)
+        ? mirrorVec3Sagittal(constraint.pole)
+        : {
+            relativeTo: MIRROR_BONE_MAP[constraint.pole.relativeTo],
+            offset: mirrorVec3Sagittal(constraint.pole.offset),
+          };
+
+  const mirroredHeading: IKConstraint['headingHint'] =
+    constraint.headingHint === undefined
+      ? undefined
+      : typeof constraint.headingHint === 'function'
+        ? (state) =>
+            mirrorVec3Sagittal(
+              (constraint.headingHint as (s: typeof state) => [number, number, number])(state),
+            )
+        : mirrorVec3Sagittal(constraint.headingHint);
+
+  const mirroredSurfaceNormal: IKConstraint['surfaceNormal'] =
+    constraint.surfaceNormal === undefined
+      ? undefined
+      : typeof constraint.surfaceNormal === 'function'
+        ? (state) =>
+            mirrorVec3Sagittal(
+              (constraint.surfaceNormal as (s: typeof state) => [number, number, number])(state),
+            )
+        : mirrorVec3Sagittal(constraint.surfaceNormal);
+
+  const mirroredFingerDir: IKConstraint['fingerDirectionHint'] =
+    constraint.fingerDirectionHint === undefined
+      ? undefined
+      : typeof constraint.fingerDirectionHint === 'function'
+        ? (state) =>
+            mirrorVec3Sagittal(
+              (constraint.fingerDirectionHint as (s: typeof state) => [number, number, number])(
+                state,
+              ),
+            )
+        : mirrorVec3Sagittal(constraint.fingerDirectionHint);
 
   return {
     ...constraint,
     chain: MIRROR_CHAIN_MAP[constraint.chain],
     target: mirroredTarget,
     pole: mirroredPole,
+    ...(mirroredHeading !== undefined ? { headingHint: mirroredHeading } : {}),
+    ...(mirroredSurfaceNormal !== undefined ? { surfaceNormal: mirroredSurfaceNormal } : {}),
+    ...(mirroredFingerDir !== undefined ? { fingerDirectionHint: mirroredFingerDir } : {}),
   };
 }

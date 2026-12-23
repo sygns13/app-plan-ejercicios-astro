@@ -1,0 +1,3517 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T04:39:31.146Z",
+  "browser": "channel:chrome (d3d11)",
+  "maxBytesLimit": 400000,
+  "totalEntries": 108,
+  "entries": {
+    "hombre/sentadilla_copa": {
+      "key": "hombre/sentadilla_copa",
+      "exerciseId": "sentadilla_copa",
+      "avatarId": "hombre",
+      "stem": "sentadilla_copa",
+      "definitionHash": "0bcbff41d4846097f4ee8696ac8814c933dfe77f48c5220a1ff7cfb050d5b777",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "4cd4a13def7b0c6d77bced6461df9dd4bc4cce154d6c7ace4c75eb00450d8076",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.5,
+      "totalFrames": 165,
+      "posterU": 0.5455,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/sentadilla_copa.webp",
+          "bytes": 6144
+        },
+        "webm": {
+          "path": "/previews/hombre/sentadilla_copa.webm",
+          "bytes": 227878,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/sentadilla_copa.mp4",
+          "bytes": 199703,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/peso_muerto_rumano": {
+      "key": "hombre/peso_muerto_rumano",
+      "exerciseId": "peso_muerto_rumano",
+      "avatarId": "hombre",
+      "stem": "peso_muerto_rumano",
+      "definitionHash": "4d05ab82fd70389a19e7e466359f2048bbee1f24469c968ca253cb512d45a035",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "20381eb32b9605a641fd3914b26d34b5ddd4e80673d4c07eae7051306702c750",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.5,
+      "totalFrames": 165,
+      "posterU": 0.5455,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/peso_muerto_rumano.webp",
+          "bytes": 8068
+        },
+        "webm": {
+          "path": "/previews/hombre/peso_muerto_rumano.webm",
+          "bytes": 231302,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/peso_muerto_rumano.mp4",
+          "bytes": 215375,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/zancada_atras": {
+      "key": "hombre/zancada_atras",
+      "exerciseId": "zancada_atras",
+      "avatarId": "hombre",
+      "stem": "zancada_atras",
+      "definitionHash": "2c6f373ee1fc7bb71a3a44928c7b514b5da2e83068f78fac4e19a764e3d09070",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "5605ecc47bdf0bac06947fbb56f199ed102e7ff5fefbcdefeb1bd702e99c920a",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.2,
+      "totalFrames": 156,
+      "posterU": 0.4808,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/zancada_atras.webp",
+          "bytes": 6178
+        },
+        "webm": {
+          "path": "/previews/hombre/zancada_atras.webm",
+          "bytes": 238701,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/zancada_atras.mp4",
+          "bytes": 207927,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/puente_gluteo--barra": {
+      "key": "hombre/puente_gluteo--barra",
+      "exerciseId": "puente_gluteo",
+      "variantId": "barra",
+      "avatarId": "hombre",
+      "stem": "puente_gluteo--barra",
+      "definitionHash": "c1d3b20738626a2a8e86c32adc281dc49d6f86b49501d4c06671e49945e6aa3f",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "0964d8688a78ef18846046a74a7d6d105b55b3a374537ef68ffc720e47e6646f",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.6,
+      "totalFrames": 138,
+      "posterU": 0.2609,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/puente_gluteo--barra.webp",
+          "bytes": 9978
+        },
+        "webm": {
+          "path": "/previews/hombre/puente_gluteo--barra.webm",
+          "bytes": 224749,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/puente_gluteo--barra.mp4",
+          "bytes": 205074,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/puente_gluteo--sin_peso": {
+      "key": "hombre/puente_gluteo--sin_peso",
+      "exerciseId": "puente_gluteo",
+      "variantId": "sin_peso",
+      "avatarId": "hombre",
+      "stem": "puente_gluteo--sin_peso",
+      "definitionHash": "23b43bd26e2c94423de822a14c4f1e66b0670023b75c72550d903bff36cff497",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "392827d367caf989cc43825d80e9a64eaddecc07abd7cd76f987d69c63ebf353",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.6,
+      "totalFrames": 138,
+      "posterU": 0.2609,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/puente_gluteo--sin_peso.webp",
+          "bytes": 9080
+        },
+        "webm": {
+          "path": "/previews/hombre/puente_gluteo--sin_peso.webm",
+          "bytes": 229122,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/puente_gluteo--sin_peso.mp4",
+          "bytes": 191490,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/puente_gluteo--una_pierna": {
+      "key": "hombre/puente_gluteo--una_pierna",
+      "exerciseId": "puente_gluteo",
+      "variantId": "una_pierna",
+      "avatarId": "hombre",
+      "stem": "puente_gluteo--una_pierna",
+      "definitionHash": "b3bae22be5c0397ace2384f4d36a3d19c11111364e2c7c6e637650937913dd2d",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "d31dec9e9c9734a388c8d4b5b8d3dbb876a7103fdebae82852cafa34ae83d632",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.6,
+      "totalFrames": 168,
+      "posterU": 0.2143,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/puente_gluteo--una_pierna.webp",
+          "bytes": 9470
+        },
+        "webm": {
+          "path": "/previews/hombre/puente_gluteo--una_pierna.webm",
+          "bytes": 225533,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/puente_gluteo--una_pierna.mp4",
+          "bytes": 173195,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/elevacion_talones--una_pierna_mancuerna": {
+      "key": "hombre/elevacion_talones--una_pierna_mancuerna",
+      "exerciseId": "elevacion_talones",
+      "variantId": "una_pierna_mancuerna",
+      "avatarId": "hombre",
+      "stem": "elevacion_talones--una_pierna_mancuerna",
+      "definitionHash": "8d5e1c37780d48505558d949e95a682821341104474b0c945b9872f1aae8865b",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "cca18deef46d0a204b9274ffc321c296312fb517de821787226346578bad104e",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5,
+      "totalFrames": 150,
+      "posterU": 0.2,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/elevacion_talones--una_pierna_mancuerna.webp",
+          "bytes": 7396
+        },
+        "webm": {
+          "path": "/previews/hombre/elevacion_talones--una_pierna_mancuerna.webm",
+          "bytes": 232799,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/elevacion_talones--una_pierna_mancuerna.mp4",
+          "bytes": 214938,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/elevacion_talones--bilateral_dinamica": {
+      "key": "hombre/elevacion_talones--bilateral_dinamica",
+      "exerciseId": "elevacion_talones",
+      "variantId": "bilateral_dinamica",
+      "avatarId": "hombre",
+      "stem": "elevacion_talones--bilateral_dinamica",
+      "definitionHash": "f9e1f7b9a87d2e20d58e5a717dd70d4e331d87d453cc3e159f2e8b2ef9de35d3",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "e281634a6b9545d1fd019e9facc6746bb722658d1010c099ecc748a3fa068817",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 3.6,
+      "totalFrames": 108,
+      "posterU": 0.3333,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/elevacion_talones--bilateral_dinamica.webp",
+          "bytes": 6312
+        },
+        "webm": {
+          "path": "/previews/hombre/elevacion_talones--bilateral_dinamica.webm",
+          "bytes": 193236,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/elevacion_talones--bilateral_dinamica.mp4",
+          "bytes": 183688,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/elevacion_talones--bilateral_lenta": {
+      "key": "hombre/elevacion_talones--bilateral_lenta",
+      "exerciseId": "elevacion_talones",
+      "variantId": "bilateral_lenta",
+      "avatarId": "hombre",
+      "stem": "elevacion_talones--bilateral_lenta",
+      "definitionHash": "6513d847be47f93afa4940a91c7aa13e297e697c74e77486a07b9187bcab5d17",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "f8d79ca6f381c92f607eac1ea916693ef1d7c9d9db0b4984a8aa702fc2041d69",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.2,
+      "totalFrames": 156,
+      "posterU": 0.1923,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/elevacion_talones--bilateral_lenta.webp",
+          "bytes": 6312
+        },
+        "webm": {
+          "path": "/previews/hombre/elevacion_talones--bilateral_lenta.webm",
+          "bytes": 228166,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/elevacion_talones--bilateral_lenta.mp4",
+          "bytes": 206588,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/peso_muerto_rumano_mancuernas": {
+      "key": "hombre/peso_muerto_rumano_mancuernas",
+      "exerciseId": "peso_muerto_rumano_mancuernas",
+      "avatarId": "hombre",
+      "stem": "peso_muerto_rumano_mancuernas",
+      "definitionHash": "9371af6fa7c72deccb6ac122c46866a5a28c61120ca0b5d538b79d21e1f0d57a",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "dcadb3cc9ca1dd78e4998ebbbd2c006c77234b76050739b0d7c161b212d671fc",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.5,
+      "totalFrames": 165,
+      "posterU": 0.5455,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/peso_muerto_rumano_mancuernas.webp",
+          "bytes": 6956
+        },
+        "webm": {
+          "path": "/previews/hombre/peso_muerto_rumano_mancuernas.webm",
+          "bytes": 230453,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/peso_muerto_rumano_mancuernas.mp4",
+          "bytes": 210303,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/split_squat": {
+      "key": "hombre/split_squat",
+      "exerciseId": "split_squat",
+      "avatarId": "hombre",
+      "stem": "split_squat",
+      "definitionHash": "d017dd49005162a9c421b18386ff8bfc04eebbad4185daa0152ce95f2ef9452d",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "a147d8e725b04c8ed81254c4f1cf2626d909fb19daf1478e875df53a34ae4389",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5,
+      "totalFrames": 150,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/split_squat.webp",
+          "bytes": 6090
+        },
+        "webm": {
+          "path": "/previews/hombre/split_squat.webm",
+          "bytes": 226364,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/split_squat.mp4",
+          "bytes": 200225,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/floor_press": {
+      "key": "hombre/floor_press",
+      "exerciseId": "floor_press",
+      "avatarId": "hombre",
+      "stem": "floor_press",
+      "definitionHash": "1461914dc91f481c51895a9724c30d734f72ddbf3a43b076293369f5e3276508",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "0483dbffdf6c4f49a409a2ac516d9e64791216b91adcae8ca4b3d3b3f50d1314",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.8,
+      "totalFrames": 144,
+      "posterU": 0.5208,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/floor_press.webp",
+          "bytes": 10298
+        },
+        "webm": {
+          "path": "/previews/hombre/floor_press.webm",
+          "bytes": 224833,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/floor_press.mp4",
+          "bytes": 200262,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/flexiones--suelo": {
+      "key": "hombre/flexiones--suelo",
+      "exerciseId": "flexiones",
+      "variantId": "suelo",
+      "avatarId": "hombre",
+      "stem": "flexiones--suelo",
+      "definitionHash": "1d3c4ececd0df0370a8b06dd200e23945a03832106539d814cbafb4c59c48853",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "7fe1ea964944e87b3c246bedf5949397f4eda94650dc610b41d1d4551bad1a24",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.3,
+      "totalFrames": 129,
+      "posterU": 0.5116,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/flexiones--suelo.webp",
+          "bytes": 8564
+        },
+        "webm": {
+          "path": "/previews/hombre/flexiones--suelo.webm",
+          "bytes": 234727,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/flexiones--suelo.mp4",
+          "bytes": 205526,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/flexiones--rodillas": {
+      "key": "hombre/flexiones--rodillas",
+      "exerciseId": "flexiones",
+      "variantId": "rodillas",
+      "avatarId": "hombre",
+      "stem": "flexiones--rodillas",
+      "definitionHash": "8af737f1fc690ac3e1f396e2911203a173b2fffa355034c2d46956b235849b0b",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "e150c463e2c7f4151b051ee1c2a0da7c34d4d325eb278b455e7a445ef9d5b720",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.3,
+      "totalFrames": 129,
+      "posterU": 0.5116,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/flexiones--rodillas.webp",
+          "bytes": 9020
+        },
+        "webm": {
+          "path": "/previews/hombre/flexiones--rodillas.webm",
+          "bytes": 237034,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/flexiones--rodillas.mp4",
+          "bytes": 208528,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/flexiones--inclinadas": {
+      "key": "hombre/flexiones--inclinadas",
+      "exerciseId": "flexiones",
+      "variantId": "inclinadas",
+      "avatarId": "hombre",
+      "stem": "flexiones--inclinadas",
+      "definitionHash": "3af81b4b95826e7be6ace175cfa454fc3d115ae8e7827bccebb21fcae0ce3ebd",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "9c90799cf05219a2499ba722429f934adea320949faa2b17e31a6093ef80ce4a",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.3,
+      "totalFrames": 129,
+      "posterU": 0.5116,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/flexiones--inclinadas.webp",
+          "bytes": 7826
+        },
+        "webm": {
+          "path": "/previews/hombre/flexiones--inclinadas.webm",
+          "bytes": 232247,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/flexiones--inclinadas.mp4",
+          "bytes": 201476,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/press_militar": {
+      "key": "hombre/press_militar",
+      "exerciseId": "press_militar",
+      "avatarId": "hombre",
+      "stem": "press_militar",
+      "definitionHash": "2c0ec129e68ac9d705f444172c341a45c81948b327f3f5575829abc1eb75d04e",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "1bc5079bc7ac5c3075547201b7b9a331c61a21731b0566f949b94c01af5d28af",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.6,
+      "totalFrames": 138,
+      "posterU": 0.2609,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/press_militar.webp",
+          "bytes": 7142
+        },
+        "webm": {
+          "path": "/previews/hombre/press_militar.webm",
+          "bytes": 221639,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/press_militar.mp4",
+          "bytes": 203021,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/elevaciones_laterales": {
+      "key": "hombre/elevaciones_laterales",
+      "exerciseId": "elevaciones_laterales",
+      "avatarId": "hombre",
+      "stem": "elevaciones_laterales",
+      "definitionHash": "990a7adfe88e4f9329282d70ecc9f73c6f8a6bf0acbb3fdaaa2ee823f07f5e24",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "87fa576f6ca9d213f5d424cef106172a1b7e2f30d6b687a3049d261fb63b9f31",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.6,
+      "totalFrames": 138,
+      "posterU": 0.2609,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/elevaciones_laterales.webp",
+          "bytes": 7276
+        },
+        "webm": {
+          "path": "/previews/hombre/elevaciones_laterales.webm",
+          "bytes": 233970,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/elevaciones_laterales.mp4",
+          "bytes": 205146,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/remo_barra": {
+      "key": "hombre/remo_barra",
+      "exerciseId": "remo_barra",
+      "avatarId": "hombre",
+      "stem": "remo_barra",
+      "definitionHash": "9b5a8d67f612cbcf7d247844247acacc2c787cb4e21677e93ebb96f36c7ea345",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "a485cf7eaafb9084d7403175d2a387053c04cf070939554d948eb06aafd8466e",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.7,
+      "totalFrames": 141,
+      "posterU": 0.234,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/remo_barra.webp",
+          "bytes": 8312
+        },
+        "webm": {
+          "path": "/previews/hombre/remo_barra.webm",
+          "bytes": 226364,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/remo_barra.mp4",
+          "bytes": 206183,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/remo_un_brazo": {
+      "key": "hombre/remo_un_brazo",
+      "exerciseId": "remo_un_brazo",
+      "avatarId": "hombre",
+      "stem": "remo_un_brazo",
+      "definitionHash": "dd0fcbaa068348b7d3dce47e9db5cec8c13f32d05ad62d8614e6dbf5075f46ce",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "18a245314139ded1e323ed612f07b25d1196d0916b8be85efa1307a76edefb4a",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.5,
+      "totalFrames": 135,
+      "posterU": 0.2444,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/remo_un_brazo.webp",
+          "bytes": 7328
+        },
+        "webm": {
+          "path": "/previews/hombre/remo_un_brazo.webm",
+          "bytes": 227590,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/remo_un_brazo.mp4",
+          "bytes": 150582,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/remo_barra_supino": {
+      "key": "hombre/remo_barra_supino",
+      "exerciseId": "remo_barra_supino",
+      "avatarId": "hombre",
+      "stem": "remo_barra_supino",
+      "definitionHash": "207d541870b4f76c00c8305fa319bce536455a14450ad98b68e3917172902353",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "7a2879a08623565aa72f68b48adc9c48b17f02e9d211396f96cde61d2f1bb8bc",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.7,
+      "totalFrames": 141,
+      "posterU": 0.234,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/remo_barra_supino.webp",
+          "bytes": 8432
+        },
+        "webm": {
+          "path": "/previews/hombre/remo_barra_supino.webm",
+          "bytes": 230052,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/remo_barra_supino.mp4",
+          "bytes": 216204,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/curl_barra_z": {
+      "key": "hombre/curl_barra_z",
+      "exerciseId": "curl_barra_z",
+      "avatarId": "hombre",
+      "stem": "curl_barra_z",
+      "definitionHash": "e17d69f8e36fe6eccaa3006ef033798fd0321e94919b326bb85aef7f02f22e1d",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "f5617d7503bcf6c5a489c45fb72b15b106a64151068dde342fa0bc9c1c58c811",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.7,
+      "totalFrames": 141,
+      "posterU": 0.2553,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/curl_barra_z.webp",
+          "bytes": 7642
+        },
+        "webm": {
+          "path": "/previews/hombre/curl_barra_z.webm",
+          "bytes": 234686,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/curl_barra_z.mp4",
+          "bytes": 218626,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/press_frances_barra_z": {
+      "key": "hombre/press_frances_barra_z",
+      "exerciseId": "press_frances_barra_z",
+      "avatarId": "hombre",
+      "stem": "press_frances_barra_z",
+      "definitionHash": "c6af98297d8c0938260f14b9593c08e18efd8c99104d4177ddbda59f75c9e576",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "11f7ea7cb0458359c22740dd459ec2c180e7e13c83cc460d1f92ec1141d8b81c",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.7,
+      "totalFrames": 141,
+      "posterU": 0.5319,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/press_frances_barra_z.webp",
+          "bytes": 10270
+        },
+        "webm": {
+          "path": "/previews/hombre/press_frances_barra_z.webm",
+          "bytes": 229783,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/press_frances_barra_z.mp4",
+          "bytes": 208809,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/rodillo_abdominal--f1_parcial": {
+      "key": "hombre/rodillo_abdominal--f1_parcial",
+      "exerciseId": "rodillo_abdominal",
+      "variantId": "f1_parcial",
+      "avatarId": "hombre",
+      "stem": "rodillo_abdominal--f1_parcial",
+      "definitionHash": "7ac8a3de66930e2aa58b2fa7facd1dc666bc9a9acb4bdc3d9bba2c2695a3a7a3",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "c533c3cf0b429389792cdfae90ec0caf435859ab54b98dda2ffe9d9dc96149d6",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.1,
+      "totalFrames": 153,
+      "posterU": 0.5098,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/rodillo_abdominal--f1_parcial.webp",
+          "bytes": 7242
+        },
+        "webm": {
+          "path": "/previews/hombre/rodillo_abdominal--f1_parcial.webm",
+          "bytes": 230210,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/rodillo_abdominal--f1_parcial.mp4",
+          "bytes": 205867,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/rodillo_abdominal--f2_75": {
+      "key": "hombre/rodillo_abdominal--f2_75",
+      "exerciseId": "rodillo_abdominal",
+      "variantId": "f2_75",
+      "avatarId": "hombre",
+      "stem": "rodillo_abdominal--f2_75",
+      "definitionHash": "75d526b44e1e3565e8648d9ebf5d94887c64f2cc356aa1f3e8750867d65a72a7",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "681a81343fdee6a6c95e9b03ada30209f1970d4b11ae0a75c8dfd549c0d3bc87",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.1,
+      "totalFrames": 153,
+      "posterU": 0.5098,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/rodillo_abdominal--f2_75.webp",
+          "bytes": 8816
+        },
+        "webm": {
+          "path": "/previews/hombre/rodillo_abdominal--f2_75.webm",
+          "bytes": 238434,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/rodillo_abdominal--f2_75.mp4",
+          "bytes": 218841,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/rodillo_abdominal--f3_completo": {
+      "key": "hombre/rodillo_abdominal--f3_completo",
+      "exerciseId": "rodillo_abdominal",
+      "variantId": "f3_completo",
+      "avatarId": "hombre",
+      "stem": "rodillo_abdominal--f3_completo",
+      "definitionHash": "52dc3c39722e6607c7219e947e0a866e1282947d21bc8fb76abed2fc867f1bd2",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "d141e08392c3769e7caf89e5fd99fc6261238ed1cf24e949564fb6b98ccab451",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.1,
+      "totalFrames": 153,
+      "posterU": 0.5098,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/rodillo_abdominal--f3_completo.webp",
+          "bytes": 8514
+        },
+        "webm": {
+          "path": "/previews/hombre/rodillo_abdominal--f3_completo.webm",
+          "bytes": 237423,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/rodillo_abdominal--f3_completo.mp4",
+          "bytes": 219028,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/dead_bug": {
+      "key": "hombre/dead_bug",
+      "exerciseId": "dead_bug",
+      "avatarId": "hombre",
+      "stem": "dead_bug",
+      "definitionHash": "790332fea869278d3c3d672c6dd9919f9793ab5f1ef46f75a08c7b286c863ce7",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "9f5615653e7ea232a5737a63f8c0a0ccd5408b985b042056421fe42454dc4082",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.9,
+      "totalFrames": 147,
+      "posterU": 0.5102,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/dead_bug.webp",
+          "bytes": 9296
+        },
+        "webm": {
+          "path": "/previews/hombre/dead_bug.webm",
+          "bytes": 229676,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/dead_bug.mp4",
+          "bytes": 203026,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/curl_martillo": {
+      "key": "hombre/curl_martillo",
+      "exerciseId": "curl_martillo",
+      "avatarId": "hombre",
+      "stem": "curl_martillo",
+      "definitionHash": "b1bb188f653cfc0440f213abff14878c52af31d0815e869c93fc80f6b181d7ee",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "08e065b13cc8987d2fb1cbeb5a9c4f0343a01b2497d677e6221329a2b164f4e3",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.7,
+      "totalFrames": 141,
+      "posterU": 0.2553,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/curl_martillo.webp",
+          "bytes": 7228
+        },
+        "webm": {
+          "path": "/previews/hombre/curl_martillo.webm",
+          "bytes": 229137,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/curl_martillo.mp4",
+          "bytes": 198889,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/running_plano": {
+      "key": "hombre/running_plano",
+      "exerciseId": "running_plano",
+      "avatarId": "hombre",
+      "stem": "running_plano",
+      "definitionHash": "89f22eca4d552659d9fa78baf9cde604c60b35dded5486fed2fcbd3e7bacb506",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "d7ad1c4149644d4ed1a50554f99a50f787805fd767ac5618f400180e4317a59b",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 2.067,
+      "totalFrames": 62,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/running_plano.webp",
+          "bytes": 10646
+        },
+        "webm": {
+          "path": "/previews/hombre/running_plano.webm",
+          "bytes": 114174,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/running_plano.mp4",
+          "bytes": 110017,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/running_subida--trote": {
+      "key": "hombre/running_subida--trote",
+      "exerciseId": "running_subida",
+      "variantId": "trote",
+      "avatarId": "hombre",
+      "stem": "running_subida--trote",
+      "definitionHash": "0d58db40bf702be70d86d5e5e14a2db50003eb27cbeb8c95d9a3ee311b4219f2",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "e0232af50f42803430b4a7f93099b073f2effb2bbf189cb59c70082ad731c98e",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 2.067,
+      "totalFrames": 62,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/running_subida--trote.webp",
+          "bytes": 9166
+        },
+        "webm": {
+          "path": "/previews/hombre/running_subida--trote.webm",
+          "bytes": 113833,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/running_subida--trote.mp4",
+          "bytes": 111952,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/running_subida--power_hiking": {
+      "key": "hombre/running_subida--power_hiking",
+      "exerciseId": "running_subida",
+      "variantId": "power_hiking",
+      "avatarId": "hombre",
+      "stem": "running_subida--power_hiking",
+      "definitionHash": "775207b6828dd2f46024cfb35a01afeea94e8086c572c57c4bcd26314b401498",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "4c0253b9f844ad2c4aa472c7a2762cfc1457154d2d1e7c68300345dd694f8618",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 2.1,
+      "totalFrames": 63,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/running_subida--power_hiking.webp",
+          "bytes": 8928
+        },
+        "webm": {
+          "path": "/previews/hombre/running_subida--power_hiking.webm",
+          "bytes": 111345,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/running_subida--power_hiking.mp4",
+          "bytes": 109930,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/running_bajada": {
+      "key": "hombre/running_bajada",
+      "exerciseId": "running_bajada",
+      "avatarId": "hombre",
+      "stem": "running_bajada",
+      "definitionHash": "db4fc9fa9343e8aa1ce426fa86b285ff6ba17f29b39c8e917fe8ac8eb97ac3b7",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "112b7ec694d0a4011f77d4e291d7cc5f0ee2f56d083c8ee5d8ab3d66519a2a23",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 2.6,
+      "totalFrames": 78,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/running_bajada.webp",
+          "bytes": 11786
+        },
+        "webm": {
+          "path": "/previews/hombre/running_bajada.webm",
+          "bytes": 140575,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/running_bajada.mp4",
+          "bytes": 142985,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/movilidad_articular--secuencia_completa": {
+      "key": "hombre/movilidad_articular--secuencia_completa",
+      "exerciseId": "movilidad_articular",
+      "variantId": "secuencia_completa",
+      "avatarId": "hombre",
+      "stem": "movilidad_articular--secuencia_completa",
+      "definitionHash": "b2fb23ec445b62383a0d56e5d58a006bf8e0ac9813d9904f01c9aacf06b7c953",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "dc90f837958f0059e2c66b6330216b86307530cdb00286ca0e763cb7cdbe8d96",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 12,
+      "totalFrames": 360,
+      "posterU": 0.1667,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/movilidad_articular--secuencia_completa.webp",
+          "bytes": 5744
+        },
+        "webm": {
+          "path": "/previews/hombre/movilidad_articular--secuencia_completa.webm",
+          "bytes": 240743,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/movilidad_articular--secuencia_completa.mp4",
+          "bytes": 233937,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/movilidad_articular--hombros": {
+      "key": "hombre/movilidad_articular--hombros",
+      "exerciseId": "movilidad_articular",
+      "variantId": "hombros",
+      "avatarId": "hombre",
+      "stem": "movilidad_articular--hombros",
+      "definitionHash": "5a0ff105406de359388b694d185627fe968208b9e31f94879d7c38272ac81ac9",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "13fc58c80f57d010917523d0b9943ba6d444df8d653fb3904a9278bd46058dc0",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.4,
+      "totalFrames": 132,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/movilidad_articular--hombros.webp",
+          "bytes": 6106
+        },
+        "webm": {
+          "path": "/previews/hombre/movilidad_articular--hombros.webm",
+          "bytes": 237211,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/movilidad_articular--hombros.mp4",
+          "bytes": 230450,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/movilidad_articular--cadera": {
+      "key": "hombre/movilidad_articular--cadera",
+      "exerciseId": "movilidad_articular",
+      "variantId": "cadera",
+      "avatarId": "hombre",
+      "stem": "movilidad_articular--cadera",
+      "definitionHash": "4fea4107b59d735630803f2461b60b0b2549d1ef2c79980802472e89cd0a4012",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "872c2be090e0030e88def9a37498d5a8d6e55c67065cccd10805ddb6e81235ae",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.4,
+      "totalFrames": 132,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/movilidad_articular--cadera.webp",
+          "bytes": 5996
+        },
+        "webm": {
+          "path": "/previews/hombre/movilidad_articular--cadera.webm",
+          "bytes": 239187,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/movilidad_articular--cadera.mp4",
+          "bytes": 231716,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/movilidad_articular--tobillos": {
+      "key": "hombre/movilidad_articular--tobillos",
+      "exerciseId": "movilidad_articular",
+      "variantId": "tobillos",
+      "avatarId": "hombre",
+      "stem": "movilidad_articular--tobillos",
+      "definitionHash": "5115edbc5c0b0eae060ce56a9d88808b767830f7b929523a86ddf1a0bb0fe3f8",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "3c87aa25181c86b59378cda17bfd3827da4b6d47dc4a478c74966d0ef291c7b4",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.2,
+      "totalFrames": 126,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/movilidad_articular--tobillos.webp",
+          "bytes": 5884
+        },
+        "webm": {
+          "path": "/previews/hombre/movilidad_articular--tobillos.webm",
+          "bytes": 165449,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/movilidad_articular--tobillos.mp4",
+          "bytes": 69596,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/gato_camello": {
+      "key": "hombre/gato_camello",
+      "exerciseId": "gato_camello",
+      "avatarId": "hombre",
+      "stem": "gato_camello",
+      "definitionHash": "cad60828d0be9d7a149293dbc5dba21b3fc0e8236bf82d5fa61c7cc9de6c4cdc",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "a99df3e1aee2cc3eae2a1aa13c32edaee18414169ffe8db22c5bf8fc3438b80d",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.2,
+      "totalFrames": 156,
+      "posterU": 0.3846,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/gato_camello.webp",
+          "bytes": 9148
+        },
+        "webm": {
+          "path": "/previews/hombre/gato_camello.webm",
+          "bytes": 233132,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/gato_camello.mp4",
+          "bytes": 202175,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/estiramiento_mundo": {
+      "key": "hombre/estiramiento_mundo",
+      "exerciseId": "estiramiento_mundo",
+      "avatarId": "hombre",
+      "stem": "estiramiento_mundo",
+      "definitionHash": "8f93481d8bb20d99a3758357698f213719534a9cc5390937498faf6423b0bb38",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "a51fcdb42985189870e54d7fdb2ccc632df8bc8aaae37c79d19365284e790346",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.1,
+      "totalFrames": 153,
+      "posterU": 0.3529,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/estiramiento_mundo.webp",
+          "bytes": 9416
+        },
+        "webm": {
+          "path": "/previews/hombre/estiramiento_mundo.webm",
+          "bytes": 233559,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/estiramiento_mundo.mp4",
+          "bytes": 182576,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/sentadilla_aire--normal": {
+      "key": "hombre/sentadilla_aire--normal",
+      "exerciseId": "sentadilla_aire",
+      "variantId": "normal",
+      "avatarId": "hombre",
+      "stem": "sentadilla_aire--normal",
+      "definitionHash": "0684362d5fa1722c33ddd75a4b54cb30e27f692218ebbd1a1108fe0f09238f31",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "8ec92f164d9ae7d7644676e3a012c804e90d1c904af4a3d8b81850be03e23d72",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 3.6,
+      "totalFrames": 108,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/sentadilla_aire--normal.webp",
+          "bytes": 6864
+        },
+        "webm": {
+          "path": "/previews/hombre/sentadilla_aire--normal.webm",
+          "bytes": 185158,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/sentadilla_aire--normal.mp4",
+          "bytes": 177922,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/sentadilla_aire--tempo_3_1_1": {
+      "key": "hombre/sentadilla_aire--tempo_3_1_1",
+      "exerciseId": "sentadilla_aire",
+      "variantId": "tempo_3_1_1",
+      "avatarId": "hombre",
+      "stem": "sentadilla_aire--tempo_3_1_1",
+      "definitionHash": "a9f50c564ac7d498340fe105c5f0ef6d817d03aeccec49fe4b85f0e36a956ada",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "8c11dc06a96388f297dc41f661930a15a7da617c5ace927045d33da59421fbc7",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.5,
+      "totalFrames": 165,
+      "posterU": 0.5455,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/sentadilla_aire--tempo_3_1_1.webp",
+          "bytes": 6864
+        },
+        "webm": {
+          "path": "/previews/hombre/sentadilla_aire--tempo_3_1_1.webm",
+          "bytes": 228004,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/sentadilla_aire--tempo_3_1_1.mp4",
+          "bytes": 201118,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/retraccion_escapular": {
+      "key": "hombre/retraccion_escapular",
+      "exerciseId": "retraccion_escapular",
+      "avatarId": "hombre",
+      "stem": "retraccion_escapular",
+      "definitionHash": "0919b9244d90d15bb51d9e128333c556cc33bc198dc927f2e45a3655a0a340b4",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "f9ad15142d95cd8b069e1d121ef5d6b7885e58d61ed53f9d3f0d3358dd5c1a7e",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.2,
+      "totalFrames": 126,
+      "posterU": 0.3333,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/retraccion_escapular.webp",
+          "bytes": 6786
+        },
+        "webm": {
+          "path": "/previews/hombre/retraccion_escapular.webm",
+          "bytes": 189268,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/retraccion_escapular.mp4",
+          "bytes": 162253,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/caminata_energica": {
+      "key": "hombre/caminata_energica",
+      "exerciseId": "caminata_energica",
+      "avatarId": "hombre",
+      "stem": "caminata_energica",
+      "definitionHash": "01b759deecb8e52470163d1f3611474973d8004344aeba76c39d34a564881882",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "343c7080bbd33a2344df50b55525fd011e1a952ca6fbaedcf752d126220a5204",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 2,
+      "totalFrames": 60,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/caminata_energica.webp",
+          "bytes": 10346
+        },
+        "webm": {
+          "path": "/previews/hombre/caminata_energica.webm",
+          "bytes": 104637,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/caminata_energica.mp4",
+          "bytes": 107315,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/balanceo_pierna--frontal": {
+      "key": "hombre/balanceo_pierna--frontal",
+      "exerciseId": "balanceo_pierna",
+      "variantId": "frontal",
+      "avatarId": "hombre",
+      "stem": "balanceo_pierna--frontal",
+      "definitionHash": "e085e14c8a3395b04a8fe353166fa2f3f2f2283c8a3c75c769fa647923f88998",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "61d805643159fbd493cb2d9efa5d70d4f355b9cccb56ed8e21cb713043bdd465",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 1.8,
+      "totalFrames": 54,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/balanceo_pierna--frontal.webp",
+          "bytes": 8564
+        },
+        "webm": {
+          "path": "/previews/hombre/balanceo_pierna--frontal.webm",
+          "bytes": 92443,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/balanceo_pierna--frontal.mp4",
+          "bytes": 91880,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/balanceo_pierna--lateral": {
+      "key": "hombre/balanceo_pierna--lateral",
+      "exerciseId": "balanceo_pierna",
+      "variantId": "lateral",
+      "avatarId": "hombre",
+      "stem": "balanceo_pierna--lateral",
+      "definitionHash": "1d945e86625d2e6b28aedcb55791dc1a95c61352562a537486c141f34c05a363",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "520375eae5df52735400a1a67fa115ff040e53e36050b417d801d4c0f920c38f",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 1.8,
+      "totalFrames": 54,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/balanceo_pierna--lateral.webp",
+          "bytes": 4976
+        },
+        "webm": {
+          "path": "/previews/hombre/balanceo_pierna--lateral.webm",
+          "bytes": 88462,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/balanceo_pierna--lateral.mp4",
+          "bytes": 49219,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/zancada_dinamica": {
+      "key": "hombre/zancada_dinamica",
+      "exerciseId": "zancada_dinamica",
+      "avatarId": "hombre",
+      "stem": "zancada_dinamica",
+      "definitionHash": "35dab9b3936b6a9269bdee1f851daaad3c7617d8df1d9f33cdd2ac31db4c4bf7",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "5abdbb1ab32567c29759da8a425c4b20d7a03e76aeded649971913e64dacc6c8",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 3.2,
+      "totalFrames": 96,
+      "posterU": 0.4063,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/zancada_dinamica.webp",
+          "bytes": 7818
+        },
+        "webm": {
+          "path": "/previews/hombre/zancada_dinamica.webm",
+          "bytes": 168994,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/zancada_dinamica.mp4",
+          "bytes": 156749,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/skipping_bajo": {
+      "key": "hombre/skipping_bajo",
+      "exerciseId": "skipping_bajo",
+      "avatarId": "hombre",
+      "stem": "skipping_bajo",
+      "definitionHash": "f37a933845a09c7731a1d24ad97628f22bd2383242560286fc2aa97baea2bf96",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "8d2a710005d729eac7e822fb4845ef930e5734f76d19efed4cb02e52b194a0e1",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 2.467,
+      "totalFrames": 74,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/skipping_bajo.webp",
+          "bytes": 10464
+        },
+        "webm": {
+          "path": "/previews/hombre/skipping_bajo.webm",
+          "bytes": 130596,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/skipping_bajo.mp4",
+          "bytes": 136489,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/estiramiento_gemelos--rodilla_extendida": {
+      "key": "hombre/estiramiento_gemelos--rodilla_extendida",
+      "exerciseId": "estiramiento_gemelos",
+      "variantId": "rodilla_extendida",
+      "avatarId": "hombre",
+      "stem": "estiramiento_gemelos--rodilla_extendida",
+      "definitionHash": "7c3d1b34e5b15dacdcd86fac86ec02cb9e55c2a11003b647368657fce219ad1e",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "1c9ce7b17fd9d4e629277c4499c379b225a7ef9e28cf56753238fe5e4b2a4cdc",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/estiramiento_gemelos--rodilla_extendida.webp",
+          "bytes": 3552
+        },
+        "webm": {
+          "path": "/previews/hombre/estiramiento_gemelos--rodilla_extendida.webm",
+          "bytes": 241772,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/estiramiento_gemelos--rodilla_extendida.mp4",
+          "bytes": 97895,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/estiramiento_gemelos--rodilla_flexionada": {
+      "key": "hombre/estiramiento_gemelos--rodilla_flexionada",
+      "exerciseId": "estiramiento_gemelos",
+      "variantId": "rodilla_flexionada",
+      "avatarId": "hombre",
+      "stem": "estiramiento_gemelos--rodilla_flexionada",
+      "definitionHash": "26fe3208fabc87c9758278dd57ccd0f31f9f63455de29962d324db4a82289fd1",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "54f17e4472bc92147d72b31df3b7bd338c58b31a9c826c5fd7b2084e4bc62cbe",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/estiramiento_gemelos--rodilla_flexionada.webp",
+          "bytes": 3610
+        },
+        "webm": {
+          "path": "/previews/hombre/estiramiento_gemelos--rodilla_flexionada.webm",
+          "bytes": 240730,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/estiramiento_gemelos--rodilla_flexionada.mp4",
+          "bytes": 93813,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/estiramiento_psoas": {
+      "key": "hombre/estiramiento_psoas",
+      "exerciseId": "estiramiento_psoas",
+      "avatarId": "hombre",
+      "stem": "estiramiento_psoas",
+      "definitionHash": "9e4bfbf493910da17f6900c0186182ee42311958d2f024b657f2e23edeac1def",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "ad77809e81e0a4228c991586a2c7b04193e5180074e2cde87f3820188d0cf5b0",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/estiramiento_psoas.webp",
+          "bytes": 9770
+        },
+        "webm": {
+          "path": "/previews/hombre/estiramiento_psoas.webm",
+          "bytes": 238501,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/estiramiento_psoas.mp4",
+          "bytes": 236476,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/estiramiento_isquios": {
+      "key": "hombre/estiramiento_isquios",
+      "exerciseId": "estiramiento_isquios",
+      "avatarId": "hombre",
+      "stem": "estiramiento_isquios",
+      "definitionHash": "473f4d83658d391c480e33753a23e4845f8dae4f56062a92ddba58af006e6264",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "b48a08f840e0ad5edca5fe3c1644dbc9d3666ce9d24ab87bbb994c9f4c517252",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/estiramiento_isquios.webp",
+          "bytes": 7040
+        },
+        "webm": {
+          "path": "/previews/hombre/estiramiento_isquios.webm",
+          "bytes": 239187,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/estiramiento_isquios.mp4",
+          "bytes": 229352,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/estiramiento_figura4": {
+      "key": "hombre/estiramiento_figura4",
+      "exerciseId": "estiramiento_figura4",
+      "avatarId": "hombre",
+      "stem": "estiramiento_figura4",
+      "definitionHash": "8f75bb9a33d40a22d78a81efef59b0ed8ba1ad5464cb7b753407597f8fe62e49",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "b14be106a5c0bc797bb8c299e1468e6d23edceeb3b43b436a4dd3624e7d05b2d",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/estiramiento_figura4.webp",
+          "bytes": 8558
+        },
+        "webm": {
+          "path": "/previews/hombre/estiramiento_figura4.webm",
+          "bytes": 233489,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/estiramiento_figura4.mp4",
+          "bytes": 160168,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/estiramiento_pectoral": {
+      "key": "hombre/estiramiento_pectoral",
+      "exerciseId": "estiramiento_pectoral",
+      "avatarId": "hombre",
+      "stem": "estiramiento_pectoral",
+      "definitionHash": "8deb8c47cc97b12924d3e22ff4848dee92fe1b5198c71fdfe8cfd81694b6fb4d",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "909008743b9b37986425c7748768147290a33614436af9a37809cb06627822aa",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/estiramiento_pectoral.webp",
+          "bytes": 7244
+        },
+        "webm": {
+          "path": "/previews/hombre/estiramiento_pectoral.webm",
+          "bytes": 238875,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/estiramiento_pectoral.mp4",
+          "bytes": 225122,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/plancha_frontal": {
+      "key": "hombre/plancha_frontal",
+      "exerciseId": "plancha_frontal",
+      "avatarId": "hombre",
+      "stem": "plancha_frontal",
+      "definitionHash": "60bccbdfec936261109a1b0f02094a81fa4f2cc11120628dc9c753ae064f84dd",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "69a95ba1ea617ca89a92e65ab257855602c927eb7f614ee3d7e640f2da3678d9",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/plancha_frontal.webp",
+          "bytes": 8458
+        },
+        "webm": {
+          "path": "/previews/hombre/plancha_frontal.webm",
+          "bytes": 238928,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/plancha_frontal.mp4",
+          "bytes": 245572,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/plancha_lateral--izquierda": {
+      "key": "hombre/plancha_lateral--izquierda",
+      "exerciseId": "plancha_lateral",
+      "variantId": "izquierda",
+      "avatarId": "hombre",
+      "stem": "plancha_lateral--izquierda",
+      "definitionHash": "f58bfb159080753883450122eb3e416fad50a39be995673263e79f4de0bd90fd",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "97da32565adfe640596917dedfde7d41a15c011f5fe6c109ca996728cc6df138",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/plancha_lateral--izquierda.webp",
+          "bytes": 10014
+        },
+        "webm": {
+          "path": "/previews/hombre/plancha_lateral--izquierda.webm",
+          "bytes": 238832,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/plancha_lateral--izquierda.mp4",
+          "bytes": 203106,
+          "codec": "avc"
+        }
+      }
+    },
+    "hombre/plancha_lateral--derecha": {
+      "key": "hombre/plancha_lateral--derecha",
+      "exerciseId": "plancha_lateral",
+      "variantId": "derecha",
+      "avatarId": "hombre",
+      "stem": "plancha_lateral--derecha",
+      "definitionHash": "e2a9cac31bbf2b2db341a4fc745884cc7482b0c3d8ea423c6483a097364027b6",
+      "glbHash": "57c67f223094dd76242fcf5adc355472819c34a754be2c45055ec4e0ac18835d",
+      "entryHash": "e19d3bd407311d66d3319fea5e912996b2a6fb1af7672f631b8bf133b9219005",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/hombre/plancha_lateral--derecha.webp",
+          "bytes": 8962
+        },
+        "webm": {
+          "path": "/previews/hombre/plancha_lateral--derecha.webm",
+          "bytes": 238292,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/hombre/plancha_lateral--derecha.mp4",
+          "bytes": 203179,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/sentadilla_copa": {
+      "key": "mujer/sentadilla_copa",
+      "exerciseId": "sentadilla_copa",
+      "avatarId": "mujer",
+      "stem": "sentadilla_copa",
+      "definitionHash": "0bcbff41d4846097f4ee8696ac8814c933dfe77f48c5220a1ff7cfb050d5b777",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "305d8fe4810e55e15901054b020e3507f7076ccd6a44cf7e3ec061c8c33f5bcd",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.5,
+      "totalFrames": 165,
+      "posterU": 0.5455,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/sentadilla_copa.webp",
+          "bytes": 5882
+        },
+        "webm": {
+          "path": "/previews/mujer/sentadilla_copa.webm",
+          "bytes": 228603,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/sentadilla_copa.mp4",
+          "bytes": 196382,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/peso_muerto_rumano": {
+      "key": "mujer/peso_muerto_rumano",
+      "exerciseId": "peso_muerto_rumano",
+      "avatarId": "mujer",
+      "stem": "peso_muerto_rumano",
+      "definitionHash": "4d05ab82fd70389a19e7e466359f2048bbee1f24469c968ca253cb512d45a035",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "3bac1d3e57a03ce4c867eade84d1cc34244e19e5d853df7d99c16de5e3459ee7",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.5,
+      "totalFrames": 165,
+      "posterU": 0.5455,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/peso_muerto_rumano.webp",
+          "bytes": 7622
+        },
+        "webm": {
+          "path": "/previews/mujer/peso_muerto_rumano.webm",
+          "bytes": 230258,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/peso_muerto_rumano.mp4",
+          "bytes": 213645,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/zancada_atras": {
+      "key": "mujer/zancada_atras",
+      "exerciseId": "zancada_atras",
+      "avatarId": "mujer",
+      "stem": "zancada_atras",
+      "definitionHash": "2c6f373ee1fc7bb71a3a44928c7b514b5da2e83068f78fac4e19a764e3d09070",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "6e299221acf00074fd35f5f391730165c7bcc22417fbbbe6f10a85d78eed7e42",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.2,
+      "totalFrames": 156,
+      "posterU": 0.4808,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/zancada_atras.webp",
+          "bytes": 5740
+        },
+        "webm": {
+          "path": "/previews/mujer/zancada_atras.webm",
+          "bytes": 225428,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/zancada_atras.mp4",
+          "bytes": 210446,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/puente_gluteo--barra": {
+      "key": "mujer/puente_gluteo--barra",
+      "exerciseId": "puente_gluteo",
+      "variantId": "barra",
+      "avatarId": "mujer",
+      "stem": "puente_gluteo--barra",
+      "definitionHash": "c1d3b20738626a2a8e86c32adc281dc49d6f86b49501d4c06671e49945e6aa3f",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "e26cc62daa00d7799ec9716c4e1c27f107a11fae3de921e0cf95e0cd50e337d8",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.6,
+      "totalFrames": 138,
+      "posterU": 0.2609,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/puente_gluteo--barra.webp",
+          "bytes": 9744
+        },
+        "webm": {
+          "path": "/previews/mujer/puente_gluteo--barra.webm",
+          "bytes": 226811,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/puente_gluteo--barra.mp4",
+          "bytes": 204910,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/puente_gluteo--sin_peso": {
+      "key": "mujer/puente_gluteo--sin_peso",
+      "exerciseId": "puente_gluteo",
+      "variantId": "sin_peso",
+      "avatarId": "mujer",
+      "stem": "puente_gluteo--sin_peso",
+      "definitionHash": "23b43bd26e2c94423de822a14c4f1e66b0670023b75c72550d903bff36cff497",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "4af767d49ab7489833e95c9ea08d2fbdeb3fa4d71e78f15c0a961601fe47f81c",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.6,
+      "totalFrames": 138,
+      "posterU": 0.2609,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/puente_gluteo--sin_peso.webp",
+          "bytes": 9146
+        },
+        "webm": {
+          "path": "/previews/mujer/puente_gluteo--sin_peso.webm",
+          "bytes": 233341,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/puente_gluteo--sin_peso.mp4",
+          "bytes": 190863,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/puente_gluteo--una_pierna": {
+      "key": "mujer/puente_gluteo--una_pierna",
+      "exerciseId": "puente_gluteo",
+      "variantId": "una_pierna",
+      "avatarId": "mujer",
+      "stem": "puente_gluteo--una_pierna",
+      "definitionHash": "b3bae22be5c0397ace2384f4d36a3d19c11111364e2c7c6e637650937913dd2d",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "41ff4c0953d800e4954acca3af40add4518ed38eda1b86f1c52f6e58fcc032e2",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.6,
+      "totalFrames": 168,
+      "posterU": 0.2143,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/puente_gluteo--una_pierna.webp",
+          "bytes": 9458
+        },
+        "webm": {
+          "path": "/previews/mujer/puente_gluteo--una_pierna.webm",
+          "bytes": 226910,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/puente_gluteo--una_pierna.mp4",
+          "bytes": 171969,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/elevacion_talones--una_pierna_mancuerna": {
+      "key": "mujer/elevacion_talones--una_pierna_mancuerna",
+      "exerciseId": "elevacion_talones",
+      "variantId": "una_pierna_mancuerna",
+      "avatarId": "mujer",
+      "stem": "elevacion_talones--una_pierna_mancuerna",
+      "definitionHash": "8d5e1c37780d48505558d949e95a682821341104474b0c945b9872f1aae8865b",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "205c6a14eec9ba816e1fc87d8cf0bbe8322e120b937197a62876bf60e4d9d053",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5,
+      "totalFrames": 150,
+      "posterU": 0.2,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/elevacion_talones--una_pierna_mancuerna.webp",
+          "bytes": 7264
+        },
+        "webm": {
+          "path": "/previews/mujer/elevacion_talones--una_pierna_mancuerna.webm",
+          "bytes": 235166,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/elevacion_talones--una_pierna_mancuerna.mp4",
+          "bytes": 214332,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/elevacion_talones--bilateral_dinamica": {
+      "key": "mujer/elevacion_talones--bilateral_dinamica",
+      "exerciseId": "elevacion_talones",
+      "variantId": "bilateral_dinamica",
+      "avatarId": "mujer",
+      "stem": "elevacion_talones--bilateral_dinamica",
+      "definitionHash": "f9e1f7b9a87d2e20d58e5a717dd70d4e331d87d453cc3e159f2e8b2ef9de35d3",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "ed3a6a33a7f1ccecf406fb6ef7e31d25b62478130e5dbaa8020b5aefb08fbc5f",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 3.6,
+      "totalFrames": 108,
+      "posterU": 0.3333,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/elevacion_talones--bilateral_dinamica.webp",
+          "bytes": 5862
+        },
+        "webm": {
+          "path": "/previews/mujer/elevacion_talones--bilateral_dinamica.webm",
+          "bytes": 193528,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/elevacion_talones--bilateral_dinamica.mp4",
+          "bytes": 182735,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/elevacion_talones--bilateral_lenta": {
+      "key": "mujer/elevacion_talones--bilateral_lenta",
+      "exerciseId": "elevacion_talones",
+      "variantId": "bilateral_lenta",
+      "avatarId": "mujer",
+      "stem": "elevacion_talones--bilateral_lenta",
+      "definitionHash": "6513d847be47f93afa4940a91c7aa13e297e697c74e77486a07b9187bcab5d17",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "c92554a292fa224162a57170f53b7a7140fbd74b9809a432ff01669be3cd0a09",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.2,
+      "totalFrames": 156,
+      "posterU": 0.1923,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/elevacion_talones--bilateral_lenta.webp",
+          "bytes": 5862
+        },
+        "webm": {
+          "path": "/previews/mujer/elevacion_talones--bilateral_lenta.webm",
+          "bytes": 233142,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/elevacion_talones--bilateral_lenta.mp4",
+          "bytes": 202488,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/peso_muerto_rumano_mancuernas": {
+      "key": "mujer/peso_muerto_rumano_mancuernas",
+      "exerciseId": "peso_muerto_rumano_mancuernas",
+      "avatarId": "mujer",
+      "stem": "peso_muerto_rumano_mancuernas",
+      "definitionHash": "9371af6fa7c72deccb6ac122c46866a5a28c61120ca0b5d538b79d21e1f0d57a",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "1965316710df66adc83a8136a4372b28cb93e71f3f47c649852c88ae4bd55838",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.5,
+      "totalFrames": 165,
+      "posterU": 0.5455,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/peso_muerto_rumano_mancuernas.webp",
+          "bytes": 6628
+        },
+        "webm": {
+          "path": "/previews/mujer/peso_muerto_rumano_mancuernas.webm",
+          "bytes": 230729,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/peso_muerto_rumano_mancuernas.mp4",
+          "bytes": 209498,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/split_squat": {
+      "key": "mujer/split_squat",
+      "exerciseId": "split_squat",
+      "avatarId": "mujer",
+      "stem": "split_squat",
+      "definitionHash": "d017dd49005162a9c421b18386ff8bfc04eebbad4185daa0152ce95f2ef9452d",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "a80df853044594dd86bf8e075aeb46944f9a8e5591bcef886989b6b7612527d3",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5,
+      "totalFrames": 150,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/split_squat.webp",
+          "bytes": 5756
+        },
+        "webm": {
+          "path": "/previews/mujer/split_squat.webm",
+          "bytes": 230660,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/split_squat.mp4",
+          "bytes": 200644,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/floor_press": {
+      "key": "mujer/floor_press",
+      "exerciseId": "floor_press",
+      "avatarId": "mujer",
+      "stem": "floor_press",
+      "definitionHash": "1461914dc91f481c51895a9724c30d734f72ddbf3a43b076293369f5e3276508",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "c2fb912dafe33dc47db52fbb4b0ad870c8bc95fd09bf23993dafd1baf6cf168b",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.8,
+      "totalFrames": 144,
+      "posterU": 0.5208,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/floor_press.webp",
+          "bytes": 9776
+        },
+        "webm": {
+          "path": "/previews/mujer/floor_press.webm",
+          "bytes": 215147,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/floor_press.mp4",
+          "bytes": 196267,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/flexiones--suelo": {
+      "key": "mujer/flexiones--suelo",
+      "exerciseId": "flexiones",
+      "variantId": "suelo",
+      "avatarId": "mujer",
+      "stem": "flexiones--suelo",
+      "definitionHash": "1d3c4ececd0df0370a8b06dd200e23945a03832106539d814cbafb4c59c48853",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "beec0d358870d4f219be820b85bfa16f65710930da0bc804793efff68ee6045b",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.3,
+      "totalFrames": 129,
+      "posterU": 0.5116,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/flexiones--suelo.webp",
+          "bytes": 8126
+        },
+        "webm": {
+          "path": "/previews/mujer/flexiones--suelo.webm",
+          "bytes": 225202,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/flexiones--suelo.mp4",
+          "bytes": 203968,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/flexiones--rodillas": {
+      "key": "mujer/flexiones--rodillas",
+      "exerciseId": "flexiones",
+      "variantId": "rodillas",
+      "avatarId": "mujer",
+      "stem": "flexiones--rodillas",
+      "definitionHash": "8af737f1fc690ac3e1f396e2911203a173b2fffa355034c2d46956b235849b0b",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "0fa9f4d4fa85cd552a58f3a9951f30658da82159e40c0fca2aadd87910baec3d",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.3,
+      "totalFrames": 129,
+      "posterU": 0.5116,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/flexiones--rodillas.webp",
+          "bytes": 8706
+        },
+        "webm": {
+          "path": "/previews/mujer/flexiones--rodillas.webm",
+          "bytes": 231610,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/flexiones--rodillas.mp4",
+          "bytes": 206975,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/flexiones--inclinadas": {
+      "key": "mujer/flexiones--inclinadas",
+      "exerciseId": "flexiones",
+      "variantId": "inclinadas",
+      "avatarId": "mujer",
+      "stem": "flexiones--inclinadas",
+      "definitionHash": "3af81b4b95826e7be6ace175cfa454fc3d115ae8e7827bccebb21fcae0ce3ebd",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "465565915464190116c813d187be9415f0afbf386f387602c7ebb9f4dbaaef27",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.3,
+      "totalFrames": 129,
+      "posterU": 0.5116,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/flexiones--inclinadas.webp",
+          "bytes": 7370
+        },
+        "webm": {
+          "path": "/previews/mujer/flexiones--inclinadas.webm",
+          "bytes": 227479,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/flexiones--inclinadas.mp4",
+          "bytes": 201359,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/press_militar": {
+      "key": "mujer/press_militar",
+      "exerciseId": "press_militar",
+      "avatarId": "mujer",
+      "stem": "press_militar",
+      "definitionHash": "2c0ec129e68ac9d705f444172c341a45c81948b327f3f5575829abc1eb75d04e",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "1e3ba07497ec4c6879fdfc3bda4b4fc40dcded7e0983b911f966ab54804453e5",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.6,
+      "totalFrames": 138,
+      "posterU": 0.2609,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/press_militar.webp",
+          "bytes": 6202
+        },
+        "webm": {
+          "path": "/previews/mujer/press_militar.webm",
+          "bytes": 216092,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/press_militar.mp4",
+          "bytes": 192881,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/elevaciones_laterales": {
+      "key": "mujer/elevaciones_laterales",
+      "exerciseId": "elevaciones_laterales",
+      "avatarId": "mujer",
+      "stem": "elevaciones_laterales",
+      "definitionHash": "990a7adfe88e4f9329282d70ecc9f73c6f8a6bf0acbb3fdaaa2ee823f07f5e24",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "fd649fa4f67a837d4122d358c3f9bf454cbcda2314c551e709f15aaad38e0759",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.6,
+      "totalFrames": 138,
+      "posterU": 0.2609,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/elevaciones_laterales.webp",
+          "bytes": 6922
+        },
+        "webm": {
+          "path": "/previews/mujer/elevaciones_laterales.webm",
+          "bytes": 221997,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/elevaciones_laterales.mp4",
+          "bytes": 194557,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/remo_barra": {
+      "key": "mujer/remo_barra",
+      "exerciseId": "remo_barra",
+      "avatarId": "mujer",
+      "stem": "remo_barra",
+      "definitionHash": "9b5a8d67f612cbcf7d247844247acacc2c787cb4e21677e93ebb96f36c7ea345",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "44a257a6f389aa2627a1164296f3a621f91b9fdd632f66e200db4b9812baaecd",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.7,
+      "totalFrames": 141,
+      "posterU": 0.234,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/remo_barra.webp",
+          "bytes": 7688
+        },
+        "webm": {
+          "path": "/previews/mujer/remo_barra.webm",
+          "bytes": 225349,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/remo_barra.mp4",
+          "bytes": 205589,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/remo_un_brazo": {
+      "key": "mujer/remo_un_brazo",
+      "exerciseId": "remo_un_brazo",
+      "avatarId": "mujer",
+      "stem": "remo_un_brazo",
+      "definitionHash": "dd0fcbaa068348b7d3dce47e9db5cec8c13f32d05ad62d8614e6dbf5075f46ce",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "f2c645964cc7868cee6c21469f4fc49a4a726685bf1257a7db21c8ee69fe4995",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.5,
+      "totalFrames": 135,
+      "posterU": 0.2444,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/remo_un_brazo.webp",
+          "bytes": 6772
+        },
+        "webm": {
+          "path": "/previews/mujer/remo_un_brazo.webm",
+          "bytes": 216605,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/remo_un_brazo.mp4",
+          "bytes": 129962,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/remo_barra_supino": {
+      "key": "mujer/remo_barra_supino",
+      "exerciseId": "remo_barra_supino",
+      "avatarId": "mujer",
+      "stem": "remo_barra_supino",
+      "definitionHash": "207d541870b4f76c00c8305fa319bce536455a14450ad98b68e3917172902353",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "e230de325a5f483f1c6ebd81827029fada0389585a4ac99d7589c4ca3ab2f127",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.7,
+      "totalFrames": 141,
+      "posterU": 0.234,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/remo_barra_supino.webp",
+          "bytes": 7780
+        },
+        "webm": {
+          "path": "/previews/mujer/remo_barra_supino.webm",
+          "bytes": 233503,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/remo_barra_supino.mp4",
+          "bytes": 211750,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/curl_barra_z": {
+      "key": "mujer/curl_barra_z",
+      "exerciseId": "curl_barra_z",
+      "avatarId": "mujer",
+      "stem": "curl_barra_z",
+      "definitionHash": "e17d69f8e36fe6eccaa3006ef033798fd0321e94919b326bb85aef7f02f22e1d",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "e6d168632bdb6582376325d143a0ef1202bf6fd90c0dd6aff75cd3e560852cfd",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.7,
+      "totalFrames": 141,
+      "posterU": 0.2553,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/curl_barra_z.webp",
+          "bytes": 7338
+        },
+        "webm": {
+          "path": "/previews/mujer/curl_barra_z.webm",
+          "bytes": 225534,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/curl_barra_z.mp4",
+          "bytes": 216044,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/press_frances_barra_z": {
+      "key": "mujer/press_frances_barra_z",
+      "exerciseId": "press_frances_barra_z",
+      "avatarId": "mujer",
+      "stem": "press_frances_barra_z",
+      "definitionHash": "c6af98297d8c0938260f14b9593c08e18efd8c99104d4177ddbda59f75c9e576",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "24b3b4f66ec622708b4bca5ec6d12b0338c3e35cd9b4a77470f3316df49873e7",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.7,
+      "totalFrames": 141,
+      "posterU": 0.5319,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/press_frances_barra_z.webp",
+          "bytes": 9988
+        },
+        "webm": {
+          "path": "/previews/mujer/press_frances_barra_z.webm",
+          "bytes": 215454,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/press_frances_barra_z.mp4",
+          "bytes": 209593,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/rodillo_abdominal--f1_parcial": {
+      "key": "mujer/rodillo_abdominal--f1_parcial",
+      "exerciseId": "rodillo_abdominal",
+      "variantId": "f1_parcial",
+      "avatarId": "mujer",
+      "stem": "rodillo_abdominal--f1_parcial",
+      "definitionHash": "7ac8a3de66930e2aa58b2fa7facd1dc666bc9a9acb4bdc3d9bba2c2695a3a7a3",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "d07656d9fa41150433324a79a418b71c1d982091e8b70efb4f6b75641219f350",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.1,
+      "totalFrames": 153,
+      "posterU": 0.5098,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/rodillo_abdominal--f1_parcial.webp",
+          "bytes": 7122
+        },
+        "webm": {
+          "path": "/previews/mujer/rodillo_abdominal--f1_parcial.webm",
+          "bytes": 231180,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/rodillo_abdominal--f1_parcial.mp4",
+          "bytes": 203009,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/rodillo_abdominal--f2_75": {
+      "key": "mujer/rodillo_abdominal--f2_75",
+      "exerciseId": "rodillo_abdominal",
+      "variantId": "f2_75",
+      "avatarId": "mujer",
+      "stem": "rodillo_abdominal--f2_75",
+      "definitionHash": "75d526b44e1e3565e8648d9ebf5d94887c64f2cc356aa1f3e8750867d65a72a7",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "fc5db05f3d649477bf90f99897b4336782666a69671545237cfae7ab742ead19",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.1,
+      "totalFrames": 153,
+      "posterU": 0.5098,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/rodillo_abdominal--f2_75.webp",
+          "bytes": 8780
+        },
+        "webm": {
+          "path": "/previews/mujer/rodillo_abdominal--f2_75.webm",
+          "bytes": 238248,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/rodillo_abdominal--f2_75.mp4",
+          "bytes": 217822,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/rodillo_abdominal--f3_completo": {
+      "key": "mujer/rodillo_abdominal--f3_completo",
+      "exerciseId": "rodillo_abdominal",
+      "variantId": "f3_completo",
+      "avatarId": "mujer",
+      "stem": "rodillo_abdominal--f3_completo",
+      "definitionHash": "52dc3c39722e6607c7219e947e0a866e1282947d21bc8fb76abed2fc867f1bd2",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "4572f23340af38d141f2c2306be7429e8b67512dbcad55f1ada7d1a571f0daf9",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.1,
+      "totalFrames": 153,
+      "posterU": 0.5098,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/rodillo_abdominal--f3_completo.webp",
+          "bytes": 8406
+        },
+        "webm": {
+          "path": "/previews/mujer/rodillo_abdominal--f3_completo.webm",
+          "bytes": 238122,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/rodillo_abdominal--f3_completo.mp4",
+          "bytes": 216308,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/dead_bug": {
+      "key": "mujer/dead_bug",
+      "exerciseId": "dead_bug",
+      "avatarId": "mujer",
+      "stem": "dead_bug",
+      "definitionHash": "790332fea869278d3c3d672c6dd9919f9793ab5f1ef46f75a08c7b286c863ce7",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "2661cd0eaaf1fe31ee01497aad0485145893b9acfb7f00c3a2ff4bd8f34b93b3",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.9,
+      "totalFrames": 147,
+      "posterU": 0.5102,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/dead_bug.webp",
+          "bytes": 8984
+        },
+        "webm": {
+          "path": "/previews/mujer/dead_bug.webm",
+          "bytes": 227750,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/dead_bug.mp4",
+          "bytes": 202411,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/curl_martillo": {
+      "key": "mujer/curl_martillo",
+      "exerciseId": "curl_martillo",
+      "avatarId": "mujer",
+      "stem": "curl_martillo",
+      "definitionHash": "b1bb188f653cfc0440f213abff14878c52af31d0815e869c93fc80f6b181d7ee",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "d3c0cae7a077657e04451e0affbdcf58d04ecb7a1f1b708b01e2b1c7139c8eeb",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.7,
+      "totalFrames": 141,
+      "posterU": 0.2553,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/curl_martillo.webp",
+          "bytes": 6816
+        },
+        "webm": {
+          "path": "/previews/mujer/curl_martillo.webm",
+          "bytes": 225404,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/curl_martillo.mp4",
+          "bytes": 194192,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/running_plano": {
+      "key": "mujer/running_plano",
+      "exerciseId": "running_plano",
+      "avatarId": "mujer",
+      "stem": "running_plano",
+      "definitionHash": "89f22eca4d552659d9fa78baf9cde604c60b35dded5486fed2fcbd3e7bacb506",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "ae982cf2907752ab6a0e8f23f03e55a4cbadbbbd28170b660c72310b6b72f654",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 2.067,
+      "totalFrames": 62,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/running_plano.webp",
+          "bytes": 10656
+        },
+        "webm": {
+          "path": "/previews/mujer/running_plano.webm",
+          "bytes": 111316,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/running_plano.mp4",
+          "bytes": 111082,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/running_subida--trote": {
+      "key": "mujer/running_subida--trote",
+      "exerciseId": "running_subida",
+      "variantId": "trote",
+      "avatarId": "mujer",
+      "stem": "running_subida--trote",
+      "definitionHash": "0d58db40bf702be70d86d5e5e14a2db50003eb27cbeb8c95d9a3ee311b4219f2",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "196b41a5bbaa1e1c6736d5eb3eb49c75b568083732b145da6a41812dc6f3e06f",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 2.067,
+      "totalFrames": 62,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/running_subida--trote.webp",
+          "bytes": 9198
+        },
+        "webm": {
+          "path": "/previews/mujer/running_subida--trote.webm",
+          "bytes": 111622,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/running_subida--trote.mp4",
+          "bytes": 112601,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/running_subida--power_hiking": {
+      "key": "mujer/running_subida--power_hiking",
+      "exerciseId": "running_subida",
+      "variantId": "power_hiking",
+      "avatarId": "mujer",
+      "stem": "running_subida--power_hiking",
+      "definitionHash": "775207b6828dd2f46024cfb35a01afeea94e8086c572c57c4bcd26314b401498",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "10efa6604c5456e912a145fe65e7ca52f5e9975ec48fdb9b0c1f974f705bdd39",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 2.1,
+      "totalFrames": 63,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/running_subida--power_hiking.webp",
+          "bytes": 8454
+        },
+        "webm": {
+          "path": "/previews/mujer/running_subida--power_hiking.webm",
+          "bytes": 112169,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/running_subida--power_hiking.mp4",
+          "bytes": 109028,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/running_bajada": {
+      "key": "mujer/running_bajada",
+      "exerciseId": "running_bajada",
+      "avatarId": "mujer",
+      "stem": "running_bajada",
+      "definitionHash": "db4fc9fa9343e8aa1ce426fa86b285ff6ba17f29b39c8e917fe8ac8eb97ac3b7",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "23e57f08ea5c25de48a1eb5e562407ff5aaf7a9b5c35cd09d9a6a94af297d636",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 2.6,
+      "totalFrames": 78,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/running_bajada.webp",
+          "bytes": 11120
+        },
+        "webm": {
+          "path": "/previews/mujer/running_bajada.webm",
+          "bytes": 137580,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/running_bajada.mp4",
+          "bytes": 140963,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/movilidad_articular--secuencia_completa": {
+      "key": "mujer/movilidad_articular--secuencia_completa",
+      "exerciseId": "movilidad_articular",
+      "variantId": "secuencia_completa",
+      "avatarId": "mujer",
+      "stem": "movilidad_articular--secuencia_completa",
+      "definitionHash": "b2fb23ec445b62383a0d56e5d58a006bf8e0ac9813d9904f01c9aacf06b7c953",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "5844fefc15264400b98c712c1e7869928a50e789ab683315d08129523552cde9",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 12,
+      "totalFrames": 360,
+      "posterU": 0.1667,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/movilidad_articular--secuencia_completa.webp",
+          "bytes": 5148
+        },
+        "webm": {
+          "path": "/previews/mujer/movilidad_articular--secuencia_completa.webm",
+          "bytes": 241070,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/movilidad_articular--secuencia_completa.mp4",
+          "bytes": 233169,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/movilidad_articular--hombros": {
+      "key": "mujer/movilidad_articular--hombros",
+      "exerciseId": "movilidad_articular",
+      "variantId": "hombros",
+      "avatarId": "mujer",
+      "stem": "movilidad_articular--hombros",
+      "definitionHash": "5a0ff105406de359388b694d185627fe968208b9e31f94879d7c38272ac81ac9",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "c8fb64483a7210b5c96fba90e9807945bb912a617b1a35987d7d57651e47ff70",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.4,
+      "totalFrames": 132,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/movilidad_articular--hombros.webp",
+          "bytes": 5536
+        },
+        "webm": {
+          "path": "/previews/mujer/movilidad_articular--hombros.webm",
+          "bytes": 231206,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/movilidad_articular--hombros.mp4",
+          "bytes": 210617,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/movilidad_articular--cadera": {
+      "key": "mujer/movilidad_articular--cadera",
+      "exerciseId": "movilidad_articular",
+      "variantId": "cadera",
+      "avatarId": "mujer",
+      "stem": "movilidad_articular--cadera",
+      "definitionHash": "4fea4107b59d735630803f2461b60b0b2549d1ef2c79980802472e89cd0a4012",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "314ab32191468c8ae67549b4514914e51741a089cdc1fa0f92c5823d41634ec6",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.4,
+      "totalFrames": 132,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/movilidad_articular--cadera.webp",
+          "bytes": 5610
+        },
+        "webm": {
+          "path": "/previews/mujer/movilidad_articular--cadera.webm",
+          "bytes": 238820,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/movilidad_articular--cadera.mp4",
+          "bytes": 233119,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/movilidad_articular--tobillos": {
+      "key": "mujer/movilidad_articular--tobillos",
+      "exerciseId": "movilidad_articular",
+      "variantId": "tobillos",
+      "avatarId": "mujer",
+      "stem": "movilidad_articular--tobillos",
+      "definitionHash": "5115edbc5c0b0eae060ce56a9d88808b767830f7b929523a86ddf1a0bb0fe3f8",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "6a4143283979f797874b79937c4ca125c895c740e886b9c294bc404f4bd0dfcc",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.2,
+      "totalFrames": 126,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/movilidad_articular--tobillos.webp",
+          "bytes": 5456
+        },
+        "webm": {
+          "path": "/previews/mujer/movilidad_articular--tobillos.webm",
+          "bytes": 143307,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/movilidad_articular--tobillos.mp4",
+          "bytes": 65433,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/gato_camello": {
+      "key": "mujer/gato_camello",
+      "exerciseId": "gato_camello",
+      "avatarId": "mujer",
+      "stem": "gato_camello",
+      "definitionHash": "cad60828d0be9d7a149293dbc5dba21b3fc0e8236bf82d5fa61c7cc9de6c4cdc",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "81b1a4facfca9d76fb4128b150b97519e4316cb0f3040cfb626deff6ddd6d1ff",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.2,
+      "totalFrames": 156,
+      "posterU": 0.3846,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/gato_camello.webp",
+          "bytes": 8838
+        },
+        "webm": {
+          "path": "/previews/mujer/gato_camello.webm",
+          "bytes": 219809,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/gato_camello.mp4",
+          "bytes": 200017,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/estiramiento_mundo": {
+      "key": "mujer/estiramiento_mundo",
+      "exerciseId": "estiramiento_mundo",
+      "avatarId": "mujer",
+      "stem": "estiramiento_mundo",
+      "definitionHash": "8f93481d8bb20d99a3758357698f213719534a9cc5390937498faf6423b0bb38",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "e53122943f687c0d919ff4c52a04854ae2246a2a5084b006bd0dae36294a3a5d",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.1,
+      "totalFrames": 153,
+      "posterU": 0.3529,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/estiramiento_mundo.webp",
+          "bytes": 9216
+        },
+        "webm": {
+          "path": "/previews/mujer/estiramiento_mundo.webm",
+          "bytes": 210018,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/estiramiento_mundo.mp4",
+          "bytes": 180148,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/sentadilla_aire--normal": {
+      "key": "mujer/sentadilla_aire--normal",
+      "exerciseId": "sentadilla_aire",
+      "variantId": "normal",
+      "avatarId": "mujer",
+      "stem": "sentadilla_aire--normal",
+      "definitionHash": "0684362d5fa1722c33ddd75a4b54cb30e27f692218ebbd1a1108fe0f09238f31",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "1361059202277c10410aa15a3fc66d725d3fa63d9f13fc77fb98f47fe07df6d2",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 3.6,
+      "totalFrames": 108,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/sentadilla_aire--normal.webp",
+          "bytes": 6352
+        },
+        "webm": {
+          "path": "/previews/mujer/sentadilla_aire--normal.webm",
+          "bytes": 188003,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/sentadilla_aire--normal.mp4",
+          "bytes": 175762,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/sentadilla_aire--tempo_3_1_1": {
+      "key": "mujer/sentadilla_aire--tempo_3_1_1",
+      "exerciseId": "sentadilla_aire",
+      "variantId": "tempo_3_1_1",
+      "avatarId": "mujer",
+      "stem": "sentadilla_aire--tempo_3_1_1",
+      "definitionHash": "a9f50c564ac7d498340fe105c5f0ef6d817d03aeccec49fe4b85f0e36a956ada",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "f120844250beb9d6823b9520d7afc69d8844141005cd653094dc50ca3bc6692e",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 5.5,
+      "totalFrames": 165,
+      "posterU": 0.5455,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/sentadilla_aire--tempo_3_1_1.webp",
+          "bytes": 6352
+        },
+        "webm": {
+          "path": "/previews/mujer/sentadilla_aire--tempo_3_1_1.webm",
+          "bytes": 227611,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/sentadilla_aire--tempo_3_1_1.mp4",
+          "bytes": 197703,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/retraccion_escapular": {
+      "key": "mujer/retraccion_escapular",
+      "exerciseId": "retraccion_escapular",
+      "avatarId": "mujer",
+      "stem": "retraccion_escapular",
+      "definitionHash": "0919b9244d90d15bb51d9e128333c556cc33bc198dc927f2e45a3655a0a340b4",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "ee84860552c4cafb1d995180aa6109f00a05699cb114c29825f66e4cd1a13860",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 4.2,
+      "totalFrames": 126,
+      "posterU": 0.3333,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/retraccion_escapular.webp",
+          "bytes": 6114
+        },
+        "webm": {
+          "path": "/previews/mujer/retraccion_escapular.webm",
+          "bytes": 181735,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/retraccion_escapular.mp4",
+          "bytes": 133094,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/caminata_energica": {
+      "key": "mujer/caminata_energica",
+      "exerciseId": "caminata_energica",
+      "avatarId": "mujer",
+      "stem": "caminata_energica",
+      "definitionHash": "01b759deecb8e52470163d1f3611474973d8004344aeba76c39d34a564881882",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "ae6adc16395740a1289b4f1e418a1493d020b5fc442ca8228b92a80afb5a52d2",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 2,
+      "totalFrames": 60,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/caminata_energica.webp",
+          "bytes": 9934
+        },
+        "webm": {
+          "path": "/previews/mujer/caminata_energica.webm",
+          "bytes": 103403,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/caminata_energica.mp4",
+          "bytes": 109405,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/balanceo_pierna--frontal": {
+      "key": "mujer/balanceo_pierna--frontal",
+      "exerciseId": "balanceo_pierna",
+      "variantId": "frontal",
+      "avatarId": "mujer",
+      "stem": "balanceo_pierna--frontal",
+      "definitionHash": "e085e14c8a3395b04a8fe353166fa2f3f2f2283c8a3c75c769fa647923f88998",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "5db85c481de50b1ea76bdc3b3c9b62b59ddcfa2b73ada57d5b516dee340c8113",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 1.8,
+      "totalFrames": 54,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/balanceo_pierna--frontal.webp",
+          "bytes": 8004
+        },
+        "webm": {
+          "path": "/previews/mujer/balanceo_pierna--frontal.webm",
+          "bytes": 91210,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/balanceo_pierna--frontal.mp4",
+          "bytes": 90702,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/balanceo_pierna--lateral": {
+      "key": "mujer/balanceo_pierna--lateral",
+      "exerciseId": "balanceo_pierna",
+      "variantId": "lateral",
+      "avatarId": "mujer",
+      "stem": "balanceo_pierna--lateral",
+      "definitionHash": "1d945e86625d2e6b28aedcb55791dc1a95c61352562a537486c141f34c05a363",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "242be865ce4ae55b2c602fbca6c1d3f5a8e6636d5ff8bd6839b281c4136ab17f",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 1.8,
+      "totalFrames": 54,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/balanceo_pierna--lateral.webp",
+          "bytes": 4808
+        },
+        "webm": {
+          "path": "/previews/mujer/balanceo_pierna--lateral.webm",
+          "bytes": 89622,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/balanceo_pierna--lateral.mp4",
+          "bytes": 45309,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/zancada_dinamica": {
+      "key": "mujer/zancada_dinamica",
+      "exerciseId": "zancada_dinamica",
+      "avatarId": "mujer",
+      "stem": "zancada_dinamica",
+      "definitionHash": "35dab9b3936b6a9269bdee1f851daaad3c7617d8df1d9f33cdd2ac31db4c4bf7",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "57e90d7a91b1c62524fbd7397af9b1a90cfd64a01b189592325c495b137f467b",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 3.2,
+      "totalFrames": 96,
+      "posterU": 0.4063,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/zancada_dinamica.webp",
+          "bytes": 7166
+        },
+        "webm": {
+          "path": "/previews/mujer/zancada_dinamica.webm",
+          "bytes": 170070,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/zancada_dinamica.mp4",
+          "bytes": 153414,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/skipping_bajo": {
+      "key": "mujer/skipping_bajo",
+      "exerciseId": "skipping_bajo",
+      "avatarId": "mujer",
+      "stem": "skipping_bajo",
+      "definitionHash": "f37a933845a09c7731a1d24ad97628f22bd2383242560286fc2aa97baea2bf96",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "4538a64c148bcfebaf9c1283e422480b6e6abcd1a11c4401a51fc0594f491841",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 2.467,
+      "totalFrames": 74,
+      "posterU": 0.25,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/skipping_bajo.webp",
+          "bytes": 10356
+        },
+        "webm": {
+          "path": "/previews/mujer/skipping_bajo.webm",
+          "bytes": 129052,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/skipping_bajo.mp4",
+          "bytes": 136756,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/estiramiento_gemelos--rodilla_extendida": {
+      "key": "mujer/estiramiento_gemelos--rodilla_extendida",
+      "exerciseId": "estiramiento_gemelos",
+      "variantId": "rodilla_extendida",
+      "avatarId": "mujer",
+      "stem": "estiramiento_gemelos--rodilla_extendida",
+      "definitionHash": "7c3d1b34e5b15dacdcd86fac86ec02cb9e55c2a11003b647368657fce219ad1e",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "2c69ca6a090b958d8c00c5a04f4985242832f9ae3e3cab5788f368e160d78a67",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/estiramiento_gemelos--rodilla_extendida.webp",
+          "bytes": 3470
+        },
+        "webm": {
+          "path": "/previews/mujer/estiramiento_gemelos--rodilla_extendida.webm",
+          "bytes": 227791,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/estiramiento_gemelos--rodilla_extendida.mp4",
+          "bytes": 95770,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/estiramiento_gemelos--rodilla_flexionada": {
+      "key": "mujer/estiramiento_gemelos--rodilla_flexionada",
+      "exerciseId": "estiramiento_gemelos",
+      "variantId": "rodilla_flexionada",
+      "avatarId": "mujer",
+      "stem": "estiramiento_gemelos--rodilla_flexionada",
+      "definitionHash": "26fe3208fabc87c9758278dd57ccd0f31f9f63455de29962d324db4a82289fd1",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "9a0d2985d373a35cc6e2ce7c85e3f4fbd8e45efc9ecb8ba9033e5065689b0ec0",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/estiramiento_gemelos--rodilla_flexionada.webp",
+          "bytes": 3568
+        },
+        "webm": {
+          "path": "/previews/mujer/estiramiento_gemelos--rodilla_flexionada.webm",
+          "bytes": 236126,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/estiramiento_gemelos--rodilla_flexionada.mp4",
+          "bytes": 96903,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/estiramiento_psoas": {
+      "key": "mujer/estiramiento_psoas",
+      "exerciseId": "estiramiento_psoas",
+      "avatarId": "mujer",
+      "stem": "estiramiento_psoas",
+      "definitionHash": "9e4bfbf493910da17f6900c0186182ee42311958d2f024b657f2e23edeac1def",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "12f76530ad2b94f65bf90f507774ca738934c1726a074e81a539dfa2de90e420",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/estiramiento_psoas.webp",
+          "bytes": 9238
+        },
+        "webm": {
+          "path": "/previews/mujer/estiramiento_psoas.webm",
+          "bytes": 238959,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/estiramiento_psoas.mp4",
+          "bytes": 236121,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/estiramiento_isquios": {
+      "key": "mujer/estiramiento_isquios",
+      "exerciseId": "estiramiento_isquios",
+      "avatarId": "mujer",
+      "stem": "estiramiento_isquios",
+      "definitionHash": "473f4d83658d391c480e33753a23e4845f8dae4f56062a92ddba58af006e6264",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "6bf274f48506a53d869d6ff4f27611053d08b2baa8892982e2def8fc3042c8dd",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/estiramiento_isquios.webp",
+          "bytes": 6690
+        },
+        "webm": {
+          "path": "/previews/mujer/estiramiento_isquios.webm",
+          "bytes": 239269,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/estiramiento_isquios.mp4",
+          "bytes": 227018,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/estiramiento_figura4": {
+      "key": "mujer/estiramiento_figura4",
+      "exerciseId": "estiramiento_figura4",
+      "avatarId": "mujer",
+      "stem": "estiramiento_figura4",
+      "definitionHash": "8f75bb9a33d40a22d78a81efef59b0ed8ba1ad5464cb7b753407597f8fe62e49",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "500e9e1ea5afcafac4bbaedb06bd4345bc61a45825db6681cc81c7429bd34b22",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/estiramiento_figura4.webp",
+          "bytes": 8252
+        },
+        "webm": {
+          "path": "/previews/mujer/estiramiento_figura4.webm",
+          "bytes": 232841,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/estiramiento_figura4.mp4",
+          "bytes": 160644,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/estiramiento_pectoral": {
+      "key": "mujer/estiramiento_pectoral",
+      "exerciseId": "estiramiento_pectoral",
+      "avatarId": "mujer",
+      "stem": "estiramiento_pectoral",
+      "definitionHash": "8deb8c47cc97b12924d3e22ff4848dee92fe1b5198c71fdfe8cfd81694b6fb4d",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "950d785ed99a1c22c8cf366e3c5fbe006a754fc0ced74262d5858c7bdd058cfa",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/estiramiento_pectoral.webp",
+          "bytes": 6812
+        },
+        "webm": {
+          "path": "/previews/mujer/estiramiento_pectoral.webm",
+          "bytes": 239434,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/estiramiento_pectoral.mp4",
+          "bytes": 222611,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/plancha_frontal": {
+      "key": "mujer/plancha_frontal",
+      "exerciseId": "plancha_frontal",
+      "avatarId": "mujer",
+      "stem": "plancha_frontal",
+      "definitionHash": "60bccbdfec936261109a1b0f02094a81fa4f2cc11120628dc9c753ae064f84dd",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "84e8a59e895d33de8d4c16048f8572e0886c5dd75bd72b806c6a4e298dbfa9cb",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/plancha_frontal.webp",
+          "bytes": 8106
+        },
+        "webm": {
+          "path": "/previews/mujer/plancha_frontal.webm",
+          "bytes": 239180,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/plancha_frontal.mp4",
+          "bytes": 246039,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/plancha_lateral--izquierda": {
+      "key": "mujer/plancha_lateral--izquierda",
+      "exerciseId": "plancha_lateral",
+      "variantId": "izquierda",
+      "avatarId": "mujer",
+      "stem": "plancha_lateral--izquierda",
+      "definitionHash": "f58bfb159080753883450122eb3e416fad50a39be995673263e79f4de0bd90fd",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "2574aabd7b4813be902098091321dcb38f6b0e3f58f3b314039112e2c6e0fa1b",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/plancha_lateral--izquierda.webp",
+          "bytes": 9552
+        },
+        "webm": {
+          "path": "/previews/mujer/plancha_lateral--izquierda.webm",
+          "bytes": 238639,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/plancha_lateral--izquierda.mp4",
+          "bytes": 192051,
+          "codec": "avc"
+        }
+      }
+    },
+    "mujer/plancha_lateral--derecha": {
+      "key": "mujer/plancha_lateral--derecha",
+      "exerciseId": "plancha_lateral",
+      "variantId": "derecha",
+      "avatarId": "mujer",
+      "stem": "plancha_lateral--derecha",
+      "definitionHash": "e2a9cac31bbf2b2db341a4fc745884cc7482b0c3d8ea423c6483a097364027b6",
+      "glbHash": "1151fe89f032bf870dcc924d40d5b70b2656d28ac77c4dd015e18caa62574c52",
+      "entryHash": "e4e5463e68801ed1b5f207f135c83b8028b21a9df62d533f18eba56530b90df0",
+      "pipelineVersion": 1,
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "durationSec": 9,
+      "totalFrames": 270,
+      "posterU": 0.5,
+      "files": {
+        "poster": {
+          "path": "/previews/mujer/plancha_lateral--derecha.webp",
+          "bytes": 8726
+        },
+        "webm": {
+          "path": "/previews/mujer/plancha_lateral--derecha.webm",
+          "bytes": 238295,
+          "codec": "vp9"
+        },
+        "mp4": {
+          "path": "/previews/mujer/plancha_lateral--derecha.mp4",
+          "bytes": 202492,
+          "codec": "avc"
+        }
+      }
+    }
+  }
+}

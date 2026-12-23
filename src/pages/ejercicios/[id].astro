@@ -1,0 +1,105 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { LOADS_BY_EXERCISE } from '@/data/plan/cargas';
+import { hasExerciseDefinition } from '@/features/ejercicios/definitionsIndex';
+import type { ExerciseStudioContent } from '@/features/ejercicios/schema';
+import StudioIsland from '@/features/motor3d/studio/StudioIsland';
+import { serverEnv } from '@/lib/env';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('ejercicios');
+  return entries.map((entry) => ({
+    params: { id: entry.data.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { data, body } = entry;
+
+const studioContent: ExerciseStudioContent = {
+  id: data.id,
+  orden: data.orden,
+  titulo: data.titulo,
+  tituloCorto: data.tituloCorto,
+  categoria: data.categoria,
+  contextos: [...data.contextos],
+  equipo: data.equipo,
+  musculos: data.musculos,
+  cue: data.cue,
+  consejos: [...data.consejos],
+  errores: data.errores.map((e) => ({ ...e })),
+  prescripciones: data.prescripciones.map((p) => ({ ...p })),
+  ...(data.variantes ? { variantes: data.variantes.map((v) => ({ ...v })) } : {}),
+  origen: data.origen,
+  descripcion: (body ?? '').trim(),
+  cargas: LOADS_BY_EXERCISE[data.id],
+};
+
+const hasSimulation = hasExerciseDefinition(data.id);
+const devToolsEnabled = serverEnv.devTools;
+---
+
+<BaseLayout
+  title={`${data.tituloCorto} — Estudio 3D`}
+  description={`${data.titulo}: ${data.cue} (${data.equipo} • ${data.musculos}).`}
+>
+  <div class="space-y-5">
+    <nav
+      aria-label="Ruta de navegación del ejercicio"
+      class="flex flex-wrap items-center gap-2 text-xs font-bold"
+    >
+      <a
+        href="/calendario"
+        class="text-teal-dark hover:text-navy focus-visible:outline-teal-dark rounded-md px-1.5 py-0.5 underline underline-offset-2 focus-visible:outline-2"
+      >
+        ← Volver al calendario
+      </a>
+      <span aria-hidden="true" class="text-slate-500">
+        •
+      </span>
+      <a
+        href="/guia/02-rutinas-fuerza-y-ejercicios"
+        class="text-teal-dark hover:text-navy focus-visible:outline-teal-dark rounded-md px-1.5 py-0.5 underline underline-offset-2 focus-visible:outline-2"
+      >
+        Guía de fuerza
+      </a>
+      <span aria-hidden="true" class="text-slate-500">
+        •
+      </span>
+      <a
+        href={`/comparar?a=${data.id}&modo=${data.errores.length > 0 ? 'error' : 'avatar'}`}
+        class="text-teal-dark hover:text-navy focus-visible:outline-teal-dark rounded-md px-1.5 py-0.5 underline underline-offset-2 focus-visible:outline-2"
+      >
+        ⚖️ Comparar en 3D
+      </a>
+    </nav>
+
+    <header class="bg-navy border-b-teal rounded-[var(--radius-card)] border-b-4 px-5 py-4 text-white shadow-[0_4px_14px_rgba(15,23,42,0.12)]">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h1 class="text-lg font-extrabold sm:text-2xl">{data.titulo}</h1>
+        <span class="rounded-full bg-slate-800 px-3 py-1 text-xs font-extrabold text-teal-300">
+          Estudio 3D
+        </span>
+      </div>
+      <p class="mt-1 text-xs font-semibold text-slate-200 sm:text-sm">
+        {data.equipo} • {data.musculos}
+      </p>
+    </header>
+
+    <StudioIsland
+      client:only="react"
+      content={studioContent}
+      hasSimulation={hasSimulation}
+      devToolsEnabled={devToolsEnabled}
+    >
+      <div
+        slot="fallback"
+        class="border-border bg-card flex h-[440px] items-center justify-center rounded-[var(--radius-card)] border-[1.5px]"
+      >
+        <p class="text-navy text-sm font-extrabold">Preparando Estudio 3D…</p>
+      </div>
+    </StudioIsland>
+  </div>
+</BaseLayout>

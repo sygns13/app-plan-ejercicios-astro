@@ -75,6 +75,28 @@ export function sampleExercise(
         poseKeySamples[rk.pose] = list;
       }
     }
+  } else {
+    for (let c = 0; c < cyclesSampled; c++) {
+      let segOffsetSec = 0;
+      for (const seg of definition.tempo.segments) {
+        const segDur = getTempoDurationSec(seg.tempo);
+        const resolvedKeys = resolveTimeline(seg.timeline, seg.tempo);
+        for (const rk of resolvedKeys) {
+          const uSafe = rk.at >= 1 ? 1 - 1e-6 : rk.at;
+          const tPose = c * durationSec + segOffsetSec + uSafe * segDur;
+          const frame = solveExerciseFrame(rawDefinition, skeleton, {
+            timeSec: tPose,
+            variantId: options.variantId,
+            faultId: options.faultId,
+            clampLimits: options.clampLimits,
+          });
+          const list = poseKeySamples[rk.pose] ?? [];
+          list.push({ index: -1 - list.length, frame });
+          poseKeySamples[rk.pose] = list;
+        }
+        segOffsetSec += segDur;
+      }
+    }
   }
 
   return {

@@ -1,0 +1,81 @@
+---
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { Banner, Card } from '@/components/ui';
+---
+
+<BaseLayout
+  title="Sin conexión"
+  description="Estás sin conexión a internet. Las guías y el atlas consultados siguen disponibles en caché; el calendario, perfil y progreso requieren conexión."
+>
+  <div class="mx-auto max-w-2xl space-y-5" data-testid="offline-page">
+    <header class="bg-navy border-b-coral rounded-[var(--radius-card)] border-b-4 px-5 py-5 text-white shadow-[0_4px_14px_rgba(15,23,42,0.12)]">
+      <p class="text-xs font-extrabold tracking-wider text-amber-300 uppercase">
+        Modo sin conexión
+      </p>
+      <h1 class="mt-1 text-xl font-extrabold sm:text-2xl">📡 Sin conexión a internet</h1>
+      <p class="mt-1.5 text-sm text-slate-200">
+        No se pudo conectar con el servidor en este momento. Revisa tu red e intenta nuevamente.
+      </p>
+    </header>
+
+    <Banner variant="warning" title="Funciones que requieren conexión:">
+      El calendario con checklist, el registro de progreso, tu perfil y el acceso a cuenta se
+      guardan directamente en el servidor y no operan sin conexión para evitar conflictos de datos.
+    </Banner>
+
+    <Card accent="teal" className="space-y-4">
+      <div>
+        <h2 class="text-navy text-base font-extrabold">¿Qué puedes hacer ahora?</h2>
+        <p class="text-muted mt-1 text-sm">
+          Las páginas de contenido que ya visitaste (guías, nutrición y atlas) permanecen
+          disponibles desde la caché local de la app.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap gap-2.5">
+        <button
+          id="btn-reintentar-conexion"
+          type="button"
+          class="bg-teal-dark hover:bg-navy focus-visible:outline-teal-dark inline-flex min-h-10 cursor-pointer items-center rounded-full px-5 py-2 text-sm font-extrabold text-white transition-colors focus-visible:outline-2"
+        >
+          🔄 Reintentar conexión
+        </button>
+        <a
+          href="/"
+          class="border-border bg-bg text-navy hover:border-teal-dark inline-flex min-h-10 items-center rounded-full border-[1.5px] px-4 py-2 text-sm font-bold no-underline transition-colors"
+        >
+          🏠 Ir al inicio
+        </a>
+        <a
+          href="/ejercicios"
+          class="border-border bg-bg text-navy hover:border-teal-dark inline-flex min-h-10 items-center rounded-full border-[1.5px] px-4 py-2 text-sm font-bold no-underline transition-colors"
+        >
+          🎬 Atlas 3D
+        </a>
+        <a
+          href="/guia/01-plan-12-semanas"
+          class="border-border bg-bg text-navy hover:border-teal-dark inline-flex min-h-10 items-center rounded-full border-[1.5px] px-4 py-2 text-sm font-bold no-underline transition-colors"
+        >
+          📚 Guía 01
+        </a>
+        <a
+          href="/nutricion"
+          class="border-border bg-bg text-navy hover:border-teal-dark inline-flex min-h-10 items-center rounded-full border-[1.5px] px-4 py-2 text-sm font-bold no-underline transition-colors"
+        >
+          🥗 Nutrición
+        </a>
+      </div>
+    </Card>
+  </div>
+
+  <script is:inline>
+    (function setupOfflineRetry() {
+      const btn = document.getElementById('btn-reintentar-conexion');
+      if (btn) {
+        btn.addEventListener('click', function () {
+          window.location.reload();
+        });
+      }
+    })();
+  </script>
+</BaseLayout>

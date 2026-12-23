@@ -1,0 +1,35 @@
+---
+import PreviewRenderApp from '@/features/motor3d/dev/PreviewRenderApp';
+import { isDevToolsAuthorized } from '@/features/motor3d/dev/poseLabUtils';
+import { serverEnv } from '@/lib/env';
+import '@/styles/global.css';
+
+export const prerender = false;
+
+if (!isDevToolsAuthorized(serverEnv.devTools)) {
+  return new Response('No encontrado', {
+    status: 404,
+    headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+  });
+}
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Renderizador de Previsualizaciones — DEV</title>
+  </head>
+  <body class="m-0 overflow-hidden bg-slate-950 p-0">
+    <PreviewRenderApp client:only="react">
+      <div
+        slot="fallback"
+        class="flex h-[480px] w-[640px] items-center justify-center bg-slate-900 font-mono text-xs text-slate-300"
+      >
+        Inicializando renderizador de previsualizaciones…
+      </div>
+    </PreviewRenderApp>
+  </body>
+</html>

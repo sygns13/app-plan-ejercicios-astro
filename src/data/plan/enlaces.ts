@@ -187,6 +187,7 @@ export const EXERCISE_CATALOG: readonly ExerciseCatalogItem[] = [
     category: 'core',
     contexts: ['F'],
     origin: 'legacy',
+    variants: ['f1_parcial', 'f2_75', 'f3_completo'],
   },
   {
     id: 'dead_bug',
@@ -228,7 +229,7 @@ export const EXERCISE_CATALOG: readonly ExerciseCatalogItem[] = [
     category: 'movilidad',
     contexts: ['CF'],
     origin: 'doc04',
-    variants: ['hombros', 'cadera', 'tobillos'],
+    variants: ['secuencia_completa', 'hombros', 'cadera', 'tobillos'],
   },
   {
     id: 'gato_camello',

@@ -22,6 +22,13 @@ errores:
 prescripciones:
   - contexto: F
     texto: 'Lunes (6A): 3×6-8 (F1) → 3×10-12 (F3) · Viernes (7, con Plancha): 3×8-10 · Descanso 60 s'
+variantes:
+  - id: f1_parcial
+    nombre: 'Fase 1 · Tope pared (parcial)'
+  - id: f2_75
+    nombre: 'Fase 2 · Recorrido 75 %'
+  - id: f3_completo
+    nombre: 'Fase 3 · Recorrido completo'
 origen: legacy
 ---
 

@@ -1,0 +1,54 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import { LOADS_BY_EXERCISE } from '@/data/plan/cargas';
+import Atlas from '@/features/ejercicios/Atlas';
+import type { AtlasExerciseItem } from '@/features/ejercicios/atlasUtils';
+
+const entries = await getCollection('ejercicios');
+const atlasItems: AtlasExerciseItem[] = entries
+  .slice()
+  .sort((a, b) => a.data.orden - b.data.orden)
+  .map(({ data }) => ({
+    id: data.id,
+    orden: data.orden,
+    titulo: data.titulo,
+    tituloCorto: data.tituloCorto,
+    categoria: data.categoria,
+    contextos: [...data.contextos],
+    equipo: data.equipo,
+    musculos: data.musculos,
+    cue: data.cue,
+    cargas: LOADS_BY_EXERCISE[data.id],
+    ...(data.variantes ? { variantes: data.variantes.map((v) => ({ ...v })) } : {}),
+    origen: data.origen,
+  }));
+---
+
+<BaseLayout
+  title="Atlas de Ejercicios 3D"
+  description="Catálogo completo de los 38 ejercicios del Plan Híbrido con previsualizaciones en video en bucle, cargas por fase, filtros por categoría y contexto, y acceso al Estudio 3D."
+>
+  <div class="space-y-5">
+    <header class="bg-navy border-b-teal rounded-[var(--radius-card)] border-b-4 px-5 py-4 text-white shadow-[0_4px_14px_rgba(15,23,42,0.12)]">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h1 class="text-lg font-extrabold sm:text-2xl">
+          🎬 Atlas de Ejercicios 3D ({atlasItems.length} simulaciones)
+        </h1>
+        <a
+          href="/comparar"
+          class="bg-teal-dark hover:bg-teal inline-flex items-center rounded-full px-3 py-1 text-xs font-extrabold text-white no-underline transition-colors"
+        >
+          ⚖️ Comparar lado a lado
+        </a>
+      </div>
+      <p class="mt-1 text-xs text-slate-200 sm:text-sm">
+        Previsualizaciones en bucle para fuerza, running, calentamiento, vuelta a la calma y hotel.
+        Pulsa cualquier tarjeta para abrir su Estudio 3D interactivo 360° con ángulos, errores y
+        voz.
+      </p>
+    </header>
+
+    <Atlas client:load items={atlasItems} />
+  </div>
+</BaseLayout>

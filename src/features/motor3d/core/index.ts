@@ -17,6 +17,7 @@ export * from './hands/wrap';
 export * from './limits/table';
 export * from './limits/clamp';
 export * from './measure/angles';
+export * from './measure/angleArcs';
 export * from './measure/contacts';
 export * from './muscles/regions';
 export * from './muscles/activation';

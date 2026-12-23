@@ -29,6 +29,7 @@ export const auth = betterAuth({
     window: 60,
     max: 100,
     customRules: {
+      '/get-session': false,
       '/sign-in/email': {
         window: 60,
         max: 5,

@@ -1,4 +1,5 @@
 /// <reference types="astro/client" />
+/// <reference types="@unplugin-pwa/core/info" />
 
 declare namespace App {
   interface Locals {

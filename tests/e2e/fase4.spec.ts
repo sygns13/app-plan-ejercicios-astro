@@ -123,13 +123,12 @@ test.describe('Fase 4 — Checklist en MySQL y Registro de Progreso', () => {
     }
 
     // 5. Simular fallo de red al marcar: debe revertir el check y mostrar "Sin conexión: no se guardó" (RF-CAL-07 / D14)
-    const marcarActionPattern = /\/_actions\/checklist\.marcar/;
-    await page.route(marcarActionPattern, (route) => route.abort());
+    await page.context().setOffline(true);
     await page.getByRole('checkbox', { name: 'Hecho' }).nth(1).click();
     await expect(page.getByText('Sin conexión: no se guardó')).toBeVisible();
     await expect(page.getByRole('checkbox', { name: 'Hecho' }).nth(1)).not.toBeChecked();
     await expect(page.getByText('Progreso de esta semana: 2 / 6 sesiones')).toBeVisible();
-    await page.unroute(marcarActionPattern);
+    await page.context().setOffline(false);
 
     // 6. Reiniciar checks con confirmación modal (RF-CAL-05)
     await page.getByRole('button', { name: 'Reiniciar checks' }).click();

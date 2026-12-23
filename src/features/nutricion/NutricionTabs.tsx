@@ -22,7 +22,7 @@ function GuideBoxGrid({ boxes }: { boxes: readonly GuideBoxData[] }) {
           key={box.title}
           className={`bg-bg border-border rounded-xl border border-l-4 p-4 sm:p-5 ${boxBorderClass[box.accent]}`}
         >
-          <h3 className="text-navy text-base font-extrabold">{box.title}</h3>
+          <h2 className="text-navy text-base font-extrabold">{box.title}</h2>
           <ul className="mt-3 list-disc space-y-2.5 pl-5 text-sm leading-relaxed">
             {box.items.map((item) => (
               <li key={item.lead}>
@@ -83,13 +83,13 @@ export function NutricionTabs() {
                   >
                     <td className="border-border block pb-2 md:table-cell md:border md:px-3 md:py-2.5 md:align-top">
                       <strong className="text-navy font-extrabold">{row.dayLabel}</strong>{' '}
-                      <span className="text-muted text-xs font-semibold">· {row.context}</span>
+                      <span className="text-xs font-semibold text-slate-600">· {row.context}</span>
                     </td>
                     <td
                       data-label="Desayuno"
                       className="border-border block py-1.5 md:table-cell md:border md:px-3 md:py-2.5 md:align-top"
                     >
-                      <span className="text-muted mr-1.5 text-xs font-bold uppercase md:hidden">
+                      <span className="mr-1.5 text-xs font-bold text-slate-600 uppercase md:hidden">
                         Desayuno:
                       </span>
                       {row.breakfast}
@@ -98,7 +98,7 @@ export function NutricionTabs() {
                       data-label="Almuerzo"
                       className="border-border block py-1.5 md:table-cell md:border md:px-3 md:py-2.5 md:align-top"
                     >
-                      <span className="text-muted mr-1.5 text-xs font-bold uppercase md:hidden">
+                      <span className="mr-1.5 text-xs font-bold text-slate-600 uppercase md:hidden">
                         Almuerzo:
                       </span>
                       {row.lunch}
@@ -107,7 +107,7 @@ export function NutricionTabs() {
                       data-label="Pre / Post Entreno"
                       className="border-border block py-1.5 md:table-cell md:border md:px-3 md:py-2.5 md:align-top"
                     >
-                      <span className="text-muted mr-1.5 text-xs font-bold uppercase md:hidden">
+                      <span className="mr-1.5 text-xs font-bold text-slate-600 uppercase md:hidden">
                         Pre / Post Entreno:
                       </span>
                       {row.periWorkout}
@@ -116,7 +116,7 @@ export function NutricionTabs() {
                       data-label="Cena Ligera"
                       className="border-border block pt-1.5 md:table-cell md:border md:px-3 md:py-2.5 md:align-top"
                     >
-                      <span className="text-muted mr-1.5 text-xs font-bold uppercase md:hidden">
+                      <span className="mr-1.5 text-xs font-bold text-slate-600 uppercase md:hidden">
                         Cena Ligera:
                       </span>
                       {row.dinner}

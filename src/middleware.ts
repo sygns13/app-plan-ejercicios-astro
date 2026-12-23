@@ -24,9 +24,14 @@ export const onRequest = defineMiddleware(async (context, next) => {
     return next();
   }
 
-  const sessionData = await auth.api.getSession({
-    headers: context.request.headers,
-  });
+  const cookieHeader = context.request.headers.get('cookie') ?? '';
+  const hasSessionCookie = cookieHeader.includes('better-auth.session_token');
+
+  const sessionData = hasSessionCookie
+    ? await auth.api.getSession({
+        headers: context.request.headers,
+      })
+    : null;
 
   context.locals.user = sessionData?.user ?? null;
   context.locals.session = sessionData?.session ?? null;
@@ -51,5 +56,19 @@ export const onRequest = defineMiddleware(async (context, next) => {
     }
   }
 
-  return next();
+  const response = await next();
+
+  if (
+    pathname === '/calendario' ||
+    pathname.startsWith('/calendario/') ||
+    pathname === '/progreso' ||
+    pathname.startsWith('/progreso/') ||
+    pathname === '/perfil' ||
+    pathname.startsWith('/perfil/') ||
+    pathname.startsWith('/cuenta/')
+  ) {
+    response.headers.set('Cache-Control', 'no-store');
+  }
+
+  return response;
 });

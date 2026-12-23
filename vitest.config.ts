@@ -11,8 +11,14 @@ export default defineConfig({
     fileParallelism: false,
     coverage: {
       provider: 'v8',
-      include: ['src/features/motor3d/core/**/*.ts'],
-      exclude: ['src/features/motor3d/core/types.ts', 'src/features/motor3d/core/index.ts'],
+      include: ['src/features/motor3d/core/**/*.ts', 'src/lib/**/*.ts'],
+      exclude: [
+        'src/features/motor3d/core/types.ts',
+        'src/features/motor3d/core/index.ts',
+        'src/lib/env.ts',
+        'src/lib/auth-client.ts',
+        'src/lib/db/schema/index.ts',
+      ],
       reporter: ['text', 'json-summary'],
       thresholds: {
         lines: 80,

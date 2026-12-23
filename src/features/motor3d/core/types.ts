@@ -191,6 +191,12 @@ export interface SolveState {
   side: Side;
   phase: TempoPhase;
   hipHeight: number;
+  skeleton?: SkeletonDefinition;
+  poseA?: string;
+  poseB?: string;
+  blendWeight?: number;
+  faultId?: string;
+  faultAmount?: number;
   boneWorldPositions: Partial<Record<HumanBone, Vec3>>;
   equipmentTransforms: Record<EquipmentId, EquipmentTransform>;
 }
@@ -198,8 +204,13 @@ export interface SolveState {
 export interface IKConstraint {
   chain: IKChainName;
   target: IKTarget | ((s: SolveState) => IKTarget);
-  pole: Vec3 | { relativeTo: HumanBone; offset: Vec3 };
+  pole: Vec3 | { relativeTo: HumanBone; offset: Vec3 } | ((s: SolveState) => Vec3);
   alignEnd?: 'ground' | 'grip' | 'surface';
+  headingHint?: Vec3 | ((s: SolveState) => Vec3);
+  groundYAtToes?: number | ((s: SolveState) => number);
+  heelLiftDeg?: number | ((s: SolveState) => number);
+  surfaceNormal?: Vec3 | ((s: SolveState) => Vec3);
+  fingerDirectionHint?: Vec3 | ((s: SolveState) => Vec3);
   weight?: number | ((u: number) => number);
 }
 
@@ -214,6 +225,7 @@ export type EquipmentDriver =
   | {
       kind: 'path';
       keys: Record<string, { position: Vec3; rotation?: EulerDeg }>;
+      faultKeys?: Record<string, Record<string, { position?: Vec3; rotation?: EulerDeg }>>;
       units?: 'H' | 'meters';
     }
   | {

@@ -2,6 +2,7 @@ import type {
   EquipmentId,
   EquipmentSpec,
   EquipmentTransform,
+  EulerDeg,
   ExerciseDefinition,
   FingerWrapDiagnostic,
   FrameResult,
@@ -26,7 +27,6 @@ import {
 import {
   IDENTITY_EULER,
   IDENTITY_QUAT,
-  WORLD_DOWN,
   WORLD_LEFT,
   WORLD_UP,
   addVec3,
@@ -53,12 +53,13 @@ import { solveTwoBoneIK } from './ik/twoBone';
 import { applyFootPlant } from './ik/footPlant';
 import { applyHandGripAlign, applyHandSurfaceAlign } from './ik/handAlign';
 import { applyLookAt } from './ik/lookAt';
-import { HANDLE_DIAMETERS_METERS, getHandPoseQuaternions } from './hands/library';
+import { getHandPoseQuaternions } from './hands/library';
 import { applyWorldCylinderHandWrap, computePalmGripLocalOffset } from './hands/wrap';
 import { clampSkeletonPose } from './limits/clamp';
 import { evaluateExerciseAngles } from './measure/angles';
 import { computeSkeletonContacts, type GroundPlaneSpec } from './measure/contacts';
 import { computeMuscleActivation } from './muscles/activation';
+import { buildEquipmentGrips } from '../equipment/grips';
 
 export interface SolveFrameOptions {
   /** Tiempo del ciclo en segundos (se ignora si se entrega `clockSnapshot`). */
@@ -105,137 +106,18 @@ function resolveGroundPlane(props?: readonly PropSpec[]): GroundPlaneSpec {
   };
 }
 
-function buildEquipmentGrips(
-  spec: EquipmentSpec,
-  worldPos: Vec3,
-  worldQuat: Quat,
-): Record<string, GripFrame> {
-  const transformPoint = (localPt: Vec3): Vec3 =>
-    addVec3(worldPos, rotateVec3ByQuat(localPt, worldQuat));
-  const transformDir = (localDir: Vec3): Vec3 =>
-    normalizeVec3(rotateVec3ByQuat(localDir, worldQuat));
-
-  if (spec.type === 'dumbbell') {
-    const radius = (spec.params.handleDiameter ?? HANDLE_DIAMETERS_METERS.dumbbell) / 2;
-    const handleHalfLen = (spec.params.handleLength ?? 0.13) / 2;
-    const axis = transformDir(WORLD_UP); // eje local +Y = mango de la mancuerna
-    const defaultPalm = transformDir(WORLD_DOWN);
-    return {
-      center: {
-        position: worldPos,
-        axis,
-        palmDirection: defaultPalm,
-        radius,
-      },
-      // Agarre en copa bajo el disco superior (Sentadilla Copa)
-      cupLeft: {
-        position: transformPoint([0.038, handleHalfLen * 0.65, 0]),
-        axis,
-        palmDirection: transformDir(normalizeVec3([-1, 0.35, 0])),
-        radius,
-      },
-      cupRight: {
-        position: transformPoint([-0.038, handleHalfLen * 0.65, 0]),
-        axis,
-        palmDirection: transformDir(normalizeVec3([1, 0.35, 0])),
-        radius,
-      },
-    };
-  }
-
-  if (spec.type === 'barbell') {
-    const radius = (spec.params.handleDiameter ?? HANDLE_DIAMETERS_METERS.barbell) / 2;
-    const halfSpan = spec.params.gripHalfWidth ?? 0.26;
-    const barAxis = transformDir(WORLD_LEFT); // eje de derecha (-X) a izquierda (+X)
-    const pronePalm = transformDir([0, 0, -1]);
-    const supinePalm = transformDir([0, 0, 1]);
-    return {
-      left: {
-        position: transformPoint([halfSpan, 0, 0]),
-        axis: barAxis,
-        palmDirection: pronePalm,
-        radius,
-      },
-      right: {
-        position: transformPoint([-halfSpan, 0, 0]),
-        axis: barAxis,
-        palmDirection: pronePalm,
-        radius,
-      },
-      supineLeft: {
-        position: transformPoint([halfSpan, 0, 0]),
-        axis: barAxis,
-        palmDirection: supinePalm,
-        radius,
-      },
-      supineRight: {
-        position: transformPoint([-halfSpan, 0, 0]),
-        axis: barAxis,
-        palmDirection: supinePalm,
-        radius,
-      },
-    };
-  }
-
-  if (spec.type === 'ezbar') {
-    const radius = (spec.params.handleDiameter ?? HANDLE_DIAMETERS_METERS.ezbar) / 2;
-    const halfSpan = spec.params.gripHalfWidth ?? 0.18;
-    const camberRad = degToRad(spec.params.camberDeg ?? 22);
-    // Tramo angulado semi-supino: pulgares ligeramente inclinados
-    const leftAxisLocal: Vec3 = [Math.cos(camberRad), 0, -Math.sin(camberRad)];
-    const rightAxisLocal: Vec3 = [Math.cos(camberRad), 0, Math.sin(camberRad)];
-    const semiSupineLeftPalm = transformDir(normalizeVec3([-Math.sin(camberRad), 0.7, 0.7]));
-    const semiSupineRightPalm = transformDir(normalizeVec3([Math.sin(camberRad), 0.7, 0.7]));
-    return {
-      left: {
-        position: transformPoint([halfSpan, 0, 0]),
-        axis: transformDir(leftAxisLocal),
-        palmDirection: semiSupineLeftPalm,
-        radius,
-      },
-      right: {
-        position: transformPoint([-halfSpan, 0, 0]),
-        axis: transformDir(rightAxisLocal),
-        palmDirection: semiSupineRightPalm,
-        radius,
-      },
-    };
-  }
-
-  if (spec.type === 'abwheel') {
-    const radius = (spec.params.handleDiameter ?? HANDLE_DIAMETERS_METERS.abwheel) / 2;
-    const halfSpan = spec.params.gripHalfWidth ?? 0.13;
-    const axleAxis = transformDir(WORLD_LEFT);
-    const palmDown = transformDir(WORLD_DOWN);
-    return {
-      left: {
-        position: transformPoint([halfSpan, 0, 0]),
-        axis: axleAxis,
-        palmDirection: palmDown,
-        radius,
-      },
-      right: {
-        position: transformPoint([-halfSpan, 0, 0]),
-        axis: axleAxis,
-        palmDirection: palmDown,
-        radius,
-      },
-    };
-  }
-
-  // mat (colchoneta)
-  return {};
-}
-
 function evaluateSingleEquipment(
   spec: EquipmentSpec,
+  skeleton: SkeletonDefinition,
   fk: ForwardKinematicsResult,
-  hipHeight: number,
   poseAName: string,
   poseBName: string,
   blendWeight: number,
   mirrored: boolean,
+  faultId?: string,
+  faultAmount = 0,
 ): EquipmentTransform {
+  const hipHeight = skeleton.hipHeight;
   const driver = spec.driver;
   let worldPos: Vec3;
   let worldQuat: Quat;
@@ -250,8 +132,26 @@ function evaluateSingleEquipment(
   } else if (driver.kind === 'path') {
     const scale = (driver.units ?? 'H') === 'H' ? hipHeight : 1;
     const fallbackKey = Object.values(driver.keys)[0] ?? { position: [0, 0, 0] as Vec3 };
-    const keyA = driver.keys[poseAName] ?? fallbackKey;
-    const keyB = driver.keys[poseBName] ?? keyA;
+    const resolveKeyWithFault = (
+      poseName: string,
+      base: { position: Vec3; rotation?: EulerDeg },
+    ) => {
+      const fOv = faultId && faultAmount > 0 ? driver.faultKeys?.[faultId]?.[poseName] : undefined;
+      if (!fOv) return base;
+      const amt = clampScalar(faultAmount, 0, 1);
+      const pos = fOv.position ? lerpVec3(base.position, fOv.position, amt) : base.position;
+      let rot = base.rotation;
+      if (fOv.rotation) {
+        const qBase = base.rotation ? eulerDegToQuat(base.rotation) : IDENTITY_QUAT;
+        const qFault = eulerDegToQuat(fOv.rotation);
+        rot = quatToEulerDeg(slerpQuat(qBase, qFault, amt));
+      }
+      return { position: pos, ...(rot ? { rotation: rot } : {}) };
+    };
+    const rawKeyA = driver.keys[poseAName] ?? fallbackKey;
+    const rawKeyB = driver.keys[poseBName] ?? rawKeyA;
+    const keyA = resolveKeyWithFault(poseAName, rawKeyA);
+    const keyB = resolveKeyWithFault(poseBName, rawKeyB);
 
     const pA = scaleVec3(mirrored ? mirrorVec3Sagittal(keyA.position) : keyA.position, scale);
     const pB = scaleVec3(mirrored ? mirrorVec3Sagittal(keyB.position) : keyB.position, scale);
@@ -275,10 +175,15 @@ function evaluateSingleEquipment(
     // attach
     const targetBone = mirrored ? MIRROR_BONE_MAP[driver.to] : driver.to;
     const scale = driver.units === 'H' ? hipHeight : 1;
-    const localOffset = scaleVec3(
-      mirrored ? mirrorVec3Sagittal(driver.offset) : driver.offset,
-      scale,
-    );
+    const isZeroOffset = driver.offset[0] === 0 && driver.offset[1] === 0 && driver.offset[2] === 0;
+    let localOffset: Vec3;
+    if (isZeroOffset && (targetBone === 'leftHand' || targetBone === 'rightHand')) {
+      const handSide = targetBone === 'leftHand' ? 'left' : 'right';
+      const handleRadius = (spec.params.handleDiameter ?? 0.03) / 2;
+      localOffset = computePalmGripLocalOffset(skeleton, handSide, handleRadius);
+    } else {
+      localOffset = scaleVec3(mirrored ? mirrorVec3Sagittal(driver.offset) : driver.offset, scale);
+    }
     const localQuat = driver.rotation
       ? eulerDegToQuat(mirrored ? mirrorEulerDegSagittal(driver.rotation) : driver.rotation)
       : IDENTITY_QUAT;
@@ -309,7 +214,14 @@ function resolvePropPointWorld(prop: PropSpec | undefined, localPoint: Vec3): Ve
   return addVec3(prop.position, rotateVec3ByQuat(localPoint, q));
 }
 
-function resolvePoleWorld(pole: IKConstraint['pole'], fk: ForwardKinematicsResult): Vec3 {
+function resolvePoleWorld(
+  pole: IKConstraint['pole'],
+  fk: ForwardKinematicsResult,
+  solveState: SolveState,
+): Vec3 {
+  if (typeof pole === 'function') {
+    return pole(solveState);
+  }
   if (Array.isArray(pole)) {
     return pole;
   }
@@ -374,12 +286,14 @@ export function solveExerciseFrame(
   for (const eqSpec of definition.equipment) {
     const eqTr = evaluateSingleEquipment(
       eqSpec,
+      skeleton,
       fk,
-      skeleton.hipHeight,
       timelineEval.poseA,
       timelineEval.poseB,
       timelineEval.weight,
       snap.mirrored,
+      activeFault?.id,
+      faultAmount,
     );
     equipmentMap[eqTr.id] = eqTr;
   }
@@ -419,6 +333,12 @@ export function solveExerciseFrame(
       side: snap.side,
       phase: snap.phase,
       hipHeight: skeleton.hipHeight,
+      skeleton,
+      poseA: timelineEval.poseA,
+      poseB: timelineEval.poseB,
+      blendWeight: timelineEval.weight,
+      ...(activeFault ? { faultId: activeFault.id } : {}),
+      faultAmount,
       boneWorldPositions: fk.worldPositions,
       equipmentTransforms: equipmentMap,
     };
@@ -427,7 +347,7 @@ export function solveExerciseFrame(
       typeof constraint.target === 'function' ? constraint.target(solveState) : constraint.target;
 
     const chainInfo = IK_CHAIN_BONES[constraint.chain];
-    const poleWorld = resolvePoleWorld(constraint.pole, fk);
+    const poleWorld = resolvePoleWorld(constraint.pole, fk, solveState);
     let targetWorld: Vec3 = fk.worldPositions[chainInfo.end];
     let resolvedGrip: GripFrame | undefined;
     let resolvedSurfaceNormal: Vec3 = groundNormal;
@@ -500,16 +420,42 @@ export function solveExerciseFrame(
 
     // Orientación del efector final (pie o mano)
     if (chainInfo.kind === 'leg' && constraint.alignEnd === 'ground') {
+      const resolvedHeading =
+        typeof constraint.headingHint === 'function'
+          ? constraint.headingHint(solveState)
+          : constraint.headingHint;
+      const resolvedGroundY =
+        typeof constraint.groundYAtToes === 'function'
+          ? constraint.groundYAtToes(solveState)
+          : (constraint.groundYAtToes ?? groundPlane.origin?.[1] ?? 0);
+      const resolvedHeelLift =
+        typeof constraint.heelLiftDeg === 'function'
+          ? constraint.heelLiftDeg(solveState)
+          : constraint.heelLiftDeg;
       fk = applyFootPlant(skeleton, chainInfo.side, fk, {
         surfaceNormal: groundNormal,
-        groundYAtToes: groundPlane.origin?.[1] ?? 0,
+        groundYAtToes: resolvedGroundY,
+        ...(resolvedHeelLift !== undefined ? { heelLiftDeg: resolvedHeelLift } : {}),
+        ...(resolvedHeading ? { headingHint: resolvedHeading } : {}),
         weight,
       });
     } else if (chainInfo.kind === 'arm') {
       if (constraint.alignEnd === 'grip' && resolvedGrip) {
         fk = applyHandGripAlign(skeleton, chainInfo.side, fk, resolvedGrip, { weight });
       } else if (constraint.alignEnd === 'surface') {
-        fk = applyHandSurfaceAlign(skeleton, chainInfo.side, fk, resolvedSurfaceNormal, undefined, {
+        const finalNormal =
+          constraint.surfaceNormal !== undefined
+            ? typeof constraint.surfaceNormal === 'function'
+              ? constraint.surfaceNormal(solveState)
+              : constraint.surfaceNormal
+            : resolvedSurfaceNormal;
+        const fingerDir =
+          constraint.fingerDirectionHint !== undefined
+            ? typeof constraint.fingerDirectionHint === 'function'
+              ? constraint.fingerDirectionHint(solveState)
+              : constraint.fingerDirectionHint
+            : undefined;
+        fk = applyHandSurfaceAlign(skeleton, chainInfo.side, fk, finalNormal, fingerDir, {
           weight,
         });
       }
@@ -521,14 +467,24 @@ export function solveExerciseFrame(
     if (eqSpec.driver.kind === 'attach') {
       const eqTr = evaluateSingleEquipment(
         eqSpec,
+        skeleton,
         fk,
-        skeleton.hipHeight,
         timelineEval.poseA,
         timelineEval.poseB,
         timelineEval.weight,
         snap.mirrored,
       );
       equipmentMap[eqTr.id] = eqTr;
+      const targetBone = snap.mirrored ? MIRROR_BONE_MAP[eqSpec.driver.to] : eqSpec.driver.to;
+      if (targetBone === 'leftHand' || targetBone === 'rightHand') {
+        const handSide = targetBone === 'leftHand' ? 'left' : 'right';
+        if (!activeCylinderGripBySide[handSide] && eqTr.grips.center) {
+          activeCylinderGripBySide[handSide] = {
+            equipmentId: eqTr.id,
+            grip: eqTr.grips.center,
+          };
+        }
+      }
     }
   }
 

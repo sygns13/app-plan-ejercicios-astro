@@ -10,6 +10,7 @@ dist/
 
 # Pruebas y reportes
 test-results/
+.capturas/
 playwright-report/
 blob-report/
 coverage/
@@ -18,6 +19,7 @@ coverage/
 .DS_Store
 Thumbs.db
 npm-debug.log*
+debug.log
 
 
 assets-src/avatares/UniversalBaseCharacters-Standard.zip

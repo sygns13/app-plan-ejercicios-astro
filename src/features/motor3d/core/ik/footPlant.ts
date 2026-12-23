@@ -76,9 +76,9 @@ export function applyFootPlant(
 
   let qFootWorldTarget = quatFromBasis(left, up, orthoFwd);
 
-  // Si hay despegue de talón (elevación de talones / propulsión de running), inclinar en flexión plantar
-  let heelLiftDeg = clampScalar(options.heelLiftDeg ?? 0, 0, 50);
-  if (heelLiftDeg === 0 && options.groundYAtToes !== undefined) {
+  // Si hay despegue de talón (elevación de talones, zancadas, planchas o running), inclinar el pie respecto al suelo
+  let heelLiftDeg = options.heelLiftDeg !== undefined ? clampScalar(options.heelLiftDeg, 0, 85) : 0;
+  if (options.heelLiftDeg === undefined && options.groundYAtToes !== undefined) {
     const ankleY = fk.worldPositions[footBone][1];
     const restAnkleY =
       -(skeleton.bones[toesBone]?.localOffset[1] ?? -0.055) +

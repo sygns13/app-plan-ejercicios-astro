@@ -60,7 +60,7 @@ export const HAND_POSE_LIBRARY: Record<HandPoseId, HandPoseSpec> = {
     little: { mcp: 78, pip: 90, dip: 62, spread: -4 },
   },
   plana: {
-    thumb: { cmcOpposition: 4, cmcFlex: -6, mcp: 0, ip: 0 },
+    thumb: { cmcOpposition: -16, cmcFlex: -14, mcp: -8, ip: -8 },
     index: { mcp: -3, pip: 0, dip: 0, spread: 8 },
     middle: { mcp: -3, pip: 0, dip: 0, spread: 2 },
     ring: { mcp: -3, pip: 0, dip: 0, spread: -3 },

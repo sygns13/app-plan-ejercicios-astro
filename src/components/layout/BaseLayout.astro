@@ -1,5 +1,6 @@
 ---
 import { ClientRouter } from 'astro:transitions';
+import { pwaInfo } from 'virtual:pwa-info';
 import '../../styles/global.css';
 import Footer from './Footer.astro';
 import Header from './Header.astro';
@@ -17,6 +18,9 @@ const {
 
 const currentPath = Astro.url.pathname;
 const fullTitle = title.includes('Plan Híbrido') ? title : `${title} — Plan Híbrido 12 Semanas`;
+const manifestHref =
+  pwaInfo?.webManifest.href ?? (import.meta.env.PROD ? '/manifest.webmanifest' : null);
+const registerSwInProd = import.meta.env.PROD;
 ---
 
 <!doctype html>
@@ -30,6 +34,8 @@ const fullTitle = title.includes('Plan Híbrido') ? title : `${title} — Plan H
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Plan Híbrido 3D" />
     <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    {manifestHref && <link rel="manifest" href={manifestHref} />}
     <title>{fullTitle}</title>
     <ClientRouter />
   </head>
@@ -50,5 +56,18 @@ const fullTitle = title.includes('Plan Híbrido') ? title : `${title} — Plan H
     <Footer />
 
     <MobileNav currentPath={currentPath} />
+
+    {registerSwInProd && <script is:inline>
+      (function registerPlanHibridoSW() {
+        if (typeof window === 'undefined' || !('serviceWorker' in navigator)) return;
+        if (window.__planHibridoSwRegistered) return;
+        window.__planHibridoSwRegistered = true;
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function () {
+            // Ignorar si el navegador deshabilita Service Workers en contexto restringido
+          });
+        });
+      })();
+    </script>}
   </body>
 </html>

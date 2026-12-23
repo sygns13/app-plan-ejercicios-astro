@@ -17,6 +17,8 @@ prescripciones:
   - contexto: CF
     texto: 'Calentamiento Fuerza: 2 min (hombros 10+10, cadera 10 c/lado, tobillos 10 c/lado)'
 variantes:
+  - id: secuencia_completa
+    nombre: 'Secuencia completa (3 segmentos)'
   - id: hombros
     nombre: 'Círculos de hombros'
   - id: cadera

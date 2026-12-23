@@ -157,6 +157,7 @@ test.describe('Fase 2 — Guías MDX, Nutrición y Calendario', () => {
     const deloadTab = page.getByRole('tab', { name: /Descargas Musculares/ });
     await expect(deloadTab).toHaveAttribute('aria-selected', 'true');
     await expect(page.getByText(/Semana 4 \(Fin Fase 1\)/)).toBeVisible();
+    await page.waitForTimeout(220);
 
     await assertCleanAccessibility(page);
   });
